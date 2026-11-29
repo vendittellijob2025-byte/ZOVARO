@@ -120,7 +120,7 @@ const cases = [
   ["Lace Tint Pen for Seamless Natural Hairline", "Beauty"],
   ["UNice Skin Melt HD Lace Body Wave Human Hair Wig Camera Ready Styling", "Beauty"],
   ["Vitajuwel Via Heat Tea Strainer", "Home & Living"],
-  ["Rexing Installation Service", "Other"],
+  ["Rexing Installation Service", "Automotive"],
   ["Patchology Rose Hydrating Under Eye Masks - 5Pair", "Beauty"],
   ["Biotherm Blue Peptides Eyes & Lips Contour Reshaper Eye Cream", "Beauty"],
   ["Covergirl Perfect Blend Eyeliner | Black Brown", "Beauty"],
