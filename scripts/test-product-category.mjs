@@ -402,7 +402,7 @@ assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "Siła nawyku. Dlaczeg
 assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "8x Końcówka dla Dzieci do Szczoteczki Oral-B głowice do szczoteczek", sourceCategory: "Food & Grocery" }), "Health & Wellness");
 assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "CD Lotto (Majkowski/Rychlicki/Szpura) Elite Feline", sourceCategory: "Pets" }), "Books & Media");
 assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "Littlest Pet Shop Panoramiczna kolorowanka", sourceCategory: "Pets" }), "Books & Media");
-assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "Best Seller [Value $315 Gift Card] UNice Women's Day Special Offer", sourceCategory: "Fashion" }), "Other");
+assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "Best Seller [Value $315 Gift Card] UNice Women's Day Special Offer", sourceCategory: "Fashion" }), "Beauty");
 assert.equal(categoryFor({ name: "UNice" }, { title: "[Random Color] High-elastic blend hugs your head comfortably without slipping or sliding", sourceCategory: "Sports" }), "Fashion");
 assert.equal(categoryFor({ name: "eCosmetics.com" }, { title: "Vitajuwel Via Glass Bottle - Fitness", sourceCategory: "Sports" }), "Home & Living");
 assert.equal(categoryFor({ name: "Abelssoft Int", parentCategory: "Electronics" }, {
@@ -410,7 +410,7 @@ assert.equal(categoryFor({ name: "Abelssoft Int", parentCategory: "Electronics" 
 }), "Office & Technology");
 assert.equal(categoryFor({ name: "UNice", parentCategory: "Beauty" }, {
   title: "UNice Surprise Box Gift Set"
-}), "Other");
+}), "Beauty");
 
 
 const autoCases = [
