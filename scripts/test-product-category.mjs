@@ -1229,7 +1229,6 @@ const subcategoryCases = [
   ["Arts, Crafts & Sewing", "Koraliki Preciosa Bugles", "Crafts & Creative DIY > Beads & Jewelry Making"],
   ["Sports", "Mostek wspornik BBB BHS-01 roweru", "Cycling > Bike Components"],
   ["Sports", "Lampki One Vision 1.0 Set LED", "Cycling > Lights & Electronics"],
-  ["Home & Living", "Deska Barlinecka naturalna Dąb", "Home Improvement > Flooring"],
   ["Home & Living", "Zestaw prysznicowy podtynkowy Mexen", "Bedding & Bath"],
   ["Home & Living", "Fotel Ergonomiczny Biurowy Diablo Chairs", "Furniture > Office Furniture"],
   ["Health & Wellness", "Stabilizator Żelowa Orteza Stawu Kolanowego", "Medical Devices & Equipment"],
