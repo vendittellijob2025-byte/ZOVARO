@@ -7,6 +7,7 @@ let activeResults = [];
 let activeResultsPage = 1;
 let activeResultsTitle = "Popular Discoveries";
 let activeResultsMeta = "";
+let activeSortMode = "default";
 
 const esc = s =>
   String(s).replace(
@@ -630,6 +631,51 @@ function renderCategories() {
   }).join("") : '<p class="category-empty">New verified product categories are being added. Please check back soon.</p>';
 }
 
+// Price sorting keeps currencies in separate alphabetical groups. ZOVARO is
+// international, so comparing raw USD/EUR/GBP numbers as if they were equal
+// would mislead shoppers without a live FX conversion.
+function sortCatalogProducts(items, mode) {
+  const source = Array.isArray(items) ? [...items] : [];
+  const originalOrder = new Map(source.map((product, index) => [String(product.id), index]));
+  const amount = product => {
+    const value = Number(product?.price);
+    return Number.isFinite(value) ? value : Number.POSITIVE_INFINITY;
+  };
+  const currency = product => String(product?.currency || "USD").toUpperCase();
+  if (mode === "price-asc" || mode === "price-desc") {
+    return source.sort((a, b) => {
+      const currencyOrder = currency(a).localeCompare(currency(b));
+      if (currencyOrder) return currencyOrder;
+      const delta = amount(a) - amount(b);
+      return (mode === "price-desc" ? -delta : delta)
+        || (originalOrder.get(String(a.id)) - originalOrder.get(String(b.id)));
+    });
+  }
+  if (mode === "discount-desc") {
+    return source.sort((a, b) => {
+      const discount = product => {
+        const raw = String(product?.discount ?? "").replace("%", "").trim();
+        const value = Number(raw);
+        return Number.isFinite(value) ? value : 0;
+      };
+      return discount(b) - discount(a)
+        || (originalOrder.get(String(a.id)) - originalOrder.get(String(b.id)));
+    });
+  }
+  return source;
+}
+
+const catalogSortControl = $("#sortSelect");
+if (catalogSortControl && !catalogSortControl.dataset.bound) {
+  catalogSortControl.addEventListener("change", () => {
+    activeSortMode = catalogSortControl.value || "default";
+    activeResults = sortCatalogProducts(activeResults, activeSortMode);
+    activeResultsPage = 1;
+    renderResultPage(false);
+  });
+  catalogSortControl.dataset.bound = "true";
+}
+
 function renderResultPage(append = false) {
   const grid = $("#trendingGrid");
   const start = (activeResultsPage - 1) * PRODUCT_PAGE_SIZE;
@@ -686,6 +732,9 @@ function showResults(
   activeResultsPage = 1;
   activeResultsTitle = title;
   activeResultsMeta = meta;
+  const sortControl = $("#sortSelect");
+  activeSortMode = sortControl?.value || "default";
+  activeResults = sortCatalogProducts(activeResults, activeSortMode);
 
   const resultsTitle = $("#resultsTitle");
   if (resultsTitle) resultsTitle.textContent = activeResultsTitle;
