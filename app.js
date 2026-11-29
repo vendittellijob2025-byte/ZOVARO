@@ -643,7 +643,11 @@ function sortCatalogProducts(items, mode) {
   const source = Array.isArray(items) ? [...items] : [];
   const originalOrder = new Map(source.map((product, index) => [String(product.id), index]));
   const amount = product => {
-    const value = Number(product?.price);
+    const raw = product?.price;
+    if (raw === null || raw === undefined || String(raw).trim() === "") {
+      return Number.POSITIVE_INFINITY;
+    }
+    const value = Number(raw);
     return Number.isFinite(value) ? value : Number.POSITIVE_INFINITY;
   };
   const currency = product => String(product?.currency || "USD").toUpperCase();
