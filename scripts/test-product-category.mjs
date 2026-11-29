@@ -517,6 +517,7 @@ assert.equal(subcategoryFor("Office & Technology", { title: "Abelssoft AntiLogge
 
 
 const subcategoryCases = [
+  ["Fashion", "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps", "Shoes > Heels"],
   ["Gaming", "PlayStation 5 Slim Console", "Consoles > PlayStation"],
   ["Gaming", "Xbox Series X Console", "Consoles > Xbox"],
   ["Electronics", "Anker Nano Power Bank (5K, MagGo, Slim) Sky Blue", "Phones & Tablets > Power Banks & Portable Chargers"],
