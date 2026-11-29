@@ -1,0 +1,39 @@
+name: ZOVARO - Catalog category regression tests
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "lib/product-category.js"
+      - "data/category-tree.json"
+      - "scripts/test-product-category.mjs"
+      - "scripts/validate-product-category-rules.mjs"
+      - ".github/workflows/catalog-category-pr-tests.yml"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: catalog-category-pr-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  category-regression:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout pull request
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.head.sha }}
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - name: Check classifier syntax
+        run: node --check lib/product-category.js
+      - name: Validate canonical category roots and collision examples
+        run: node scripts/validate-product-category-rules.mjs
+      - name: Run product category and subcategory regression tests
+        run: node scripts/test-product-category.mjs
