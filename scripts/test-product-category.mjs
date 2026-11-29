@@ -350,6 +350,26 @@ const cases = [
   ["Galmet Bojler Tower 300L Sgw(s) 26-308000N", "Appliances"],
   ["Suwmiarka Trojpunktowa Limit 4-45mm 23940109", "Industrial & Scientific"],
   ["Aculief Akupresura Lagodzi napiecie stres 3 Szt", "Health & Wellness"],
+  ["Abelssoft File Organizer 2025 Organize your computer", "Office & Technology"],
+  ["Rexing 4-Port Tesla Docking Station", "Automotive"],
+  ["Portable TV for the Kitchen 14 USB HDMI Antenna", "TVs & Home Cinema"],
+  ["Konner & Sohnen KS 3000 3000 W Petrol Generator", "Energy, Solar & Electric Mobility"],
+  ["Electronic Kitchen Scale Glass GlasScale Precise Touch", "Appliances"],
+  ["eufy FamiLock S3 Max", "Security & Safety"],
+  ["eufy Permanent Outdoor Lights E22 150ft", "Home & Living"],
+  ["Satel Alarm Wireless System Perfecta 16 LTE", "Security & Safety"],
+  ["Lampa camping Ledlenser ML6 Connect WL Bluetooth", "Sports"],
+  ["HP 653 Black Ink 5 ml 3YM75AE", "Office & Technology"],
+  ["Pioneer MVH-S120UB Radio samochodowe MP3 Flac", "Automotive"],
+  ["Anker Soundcore Work Typeless AI Note Taker Voice Dictation", "Office & Technology"],
+  ["Nutrafol Defense DHT Support Nutraceutical 60Ct", "Health & Wellness"],
+  ["ISSA Hybrid Replacement Brush Head Cobalt Blue", "Health & Wellness"],
+  ["PEACH 2 Peach Hair Removal Device", "Health & Wellness"],
+  ["FAQ Ritual Jar", "Beauty"],
+  ["CNP Laboratory Derma Answer Active Boost PDRN Ampule", "Beauty"],
+  ["Skin1004 Madagascar Centella PDRN 1.5 Cream", "Beauty"],
+  ["Czarnohora Red M Troll Mapy Wig", "Books & Media"],
+  ["Braided bobbin cord 3mm 100m Rose gold", "Arts, Crafts & Sewing"],
   ["Wielka Kolekcja Komiksow Marvela 142 Thor", "Books & Media"],
   ["Olejek zapachowy Zapach Swiat Boze Narodzenie", "Home & Living"],
   ["8 gwiazdek Naszywka Termo Haftowana 100x35mm", "Fashion"],
@@ -597,7 +617,7 @@ assert.equal(categoryFor({ name: "Amore Mall" }, { title: "TWO SLASH FOUR Glaze 
 assert.equal(categoryFor({ name: "Amore Mall" }, { title: "TWO SLASH FOUR Strobing Face Cube 2 Purple", sourceCategory: "Health & Wellness" }), "Beauty");
 assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "Papier scrapbookingu P13 The Garden of Books", sourceCategory: "Books & Media" }), "Arts, Crafts & Sewing");
 assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "Medisept Velox Spray 5 L Tea Tonic", sourceCategory: "Sports" }), "Health & Wellness");
-assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "Satel Perfecta 16 LTE Alarm Bezprzewodowy", sourceCategory: "Pets" }), "Electronics");
+assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "Satel Perfecta 16 LTE Alarm Bezprzewodowy", sourceCategory: "Pets" }), "Security & Safety");
 assert.equal(categoryFor({ name: "Rexing" }, { title: "Rexing B1 (Black) Night Vision Goggles Binoculars", sourceCategory: "Electronics" }), "Sports");
 assert.equal(categoryFor({ name: "Rexing" }, { title: "Rexing Adhesive Mount for V2 Pro AI", sourceCategory: "Electronics" }), "Automotive");
 assert.equal(categoryFor({ name: "Rexing" }, { title: "Rexing Type-C GPS Module — 115200 Baud", sourceCategory: "Electronics" }), "Automotive");
