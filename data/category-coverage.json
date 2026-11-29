@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:12:36.136Z",
+  "generatedAt": "2026-11-29T21:17:54.107Z",
   "selectedProductCount": 21820,
   "inventoryProductCount": 198631,
   "uniqueAdvertiserCount": 25,
@@ -157,14 +157,14 @@
     },
     {
       "name": "Appliances",
-      "productCount": 13,
+      "productCount": 14,
       "unclassifiedProductCount": 1,
       "browseTree": [
         {
           "name": "Kitchen Appliances",
           "path": "Kitchen Appliances",
-          "productCount": 5,
-          "directProductCount": 3,
+          "productCount": 6,
+          "directProductCount": 4,
           "children": [
             {
               "name": "Coffee Machines",
@@ -379,7 +379,7 @@
     },
     {
       "name": "Arts, Crafts & Sewing",
-      "productCount": 1879,
+      "productCount": 1880,
       "unclassifiedProductCount": 5,
       "browseTree": [
         {
@@ -421,8 +421,8 @@
         {
           "name": "Crafts & Creative DIY",
           "path": "Crafts & Creative DIY",
-          "productCount": 275,
-          "directProductCount": 190,
+          "productCount": 276,
+          "directProductCount": 191,
           "children": [
             {
               "name": "Beads & Jewelry Making",
@@ -531,7 +531,7 @@
     },
     {
       "name": "Automotive",
-      "productCount": 1843,
+      "productCount": 1845,
       "unclassifiedProductCount": 0,
       "browseTree": [
         {
@@ -580,14 +580,14 @@
         {
           "name": "Car Accessories",
           "path": "Car Accessories",
-          "productCount": 1261,
+          "productCount": 1262,
           "directProductCount": 1254,
           "children": [
             {
               "name": "Interior Accessories",
               "path": "Car Accessories > Interior Accessories",
-              "productCount": 0,
-              "directProductCount": 0,
+              "productCount": 1,
+              "directProductCount": 1,
               "children": []
             },
             {
@@ -889,14 +889,14 @@
         {
           "name": "Vehicle Electronics",
           "path": "Vehicle Electronics",
-          "productCount": 105,
+          "productCount": 106,
           "directProductCount": 0,
           "children": [
             {
               "name": "Car Audio",
               "path": "Vehicle Electronics > Car Audio",
-              "productCount": 0,
-              "directProductCount": 0,
+              "productCount": 1,
+              "directProductCount": 1,
               "children": []
             },
             {
@@ -1832,7 +1832,7 @@
     {
       "name": "Beauty",
       "productCount": 1791,
-      "unclassifiedProductCount": 519,
+      "unclassifiedProductCount": 479,
       "browseTree": [
         {
           "name": "Beauty Accessories & Tools",
@@ -1866,7 +1866,7 @@
         {
           "name": "Bath & Body",
           "path": "Bath & Body",
-          "productCount": 71,
+          "productCount": 72,
           "directProductCount": 70,
           "children": [
             {
@@ -1907,8 +1907,8 @@
             {
               "name": "Deodorants",
               "path": "Bath & Body > Deodorants",
-              "productCount": 0,
-              "directProductCount": 0,
+              "productCount": 1,
+              "directProductCount": 1,
               "children": []
             }
           ]
@@ -1980,7 +1980,7 @@
         {
           "name": "Skincare",
           "path": "Skincare",
-          "productCount": 187,
+          "productCount": 225,
           "directProductCount": 17,
           "children": [
             {
@@ -1993,8 +1993,8 @@
             {
               "name": "Body Skincare",
               "path": "Skincare > Body Skincare",
-              "productCount": 2,
-              "directProductCount": 2,
+              "productCount": 4,
+              "directProductCount": 4,
               "children": []
             },
             {
@@ -2021,8 +2021,8 @@
             {
               "name": "Sun Protection & Tanning",
               "path": "Skincare > Sun Protection & Tanning",
-              "productCount": 42,
-              "directProductCount": 42,
+              "productCount": 43,
+              "directProductCount": 43,
               "children": []
             },
             {
@@ -2035,8 +2035,8 @@
             {
               "name": "Face Skincare",
               "path": "Skincare > Face Skincare",
-              "productCount": 9,
-              "directProductCount": 9,
+              "productCount": 20,
+              "directProductCount": 20,
               "children": []
             },
             {
@@ -2049,15 +2049,15 @@
             {
               "name": "Moisturizers",
               "path": "Skincare > Moisturizers",
-              "productCount": 17,
-              "directProductCount": 17,
+              "productCount": 42,
+              "directProductCount": 42,
               "children": []
             },
             {
               "name": "Serums & Essences",
               "path": "Skincare > Serums & Essences",
-              "productCount": 86,
-              "directProductCount": 86,
+              "productCount": 85,
+              "directProductCount": 85,
               "children": []
             },
             {
@@ -2321,21 +2321,21 @@
         {
           "name": "Gift Sets & Vouchers",
           "path": "Gift Sets & Vouchers",
-          "productCount": 21,
-          "directProductCount": 21,
+          "productCount": 22,
+          "directProductCount": 22,
           "children": []
         }
       ]
     },
     {
       "name": "Books & Media",
-      "productCount": 2247,
+      "productCount": 2248,
       "unclassifiedProductCount": 726,
       "browseTree": [
         {
           "name": "Books",
           "path": "Books",
-          "productCount": 418,
+          "productCount": 419,
           "directProductCount": 94,
           "children": [
             {
@@ -2390,8 +2390,8 @@
             {
               "name": "Travel & Geography",
               "path": "Books > Travel & Geography",
-              "productCount": 7,
-              "directProductCount": 7,
+              "productCount": 8,
+              "directProductCount": 8,
               "children": []
             }
           ]
@@ -2647,13 +2647,13 @@
     },
     {
       "name": "Electronics",
-      "productCount": 423,
-      "unclassifiedProductCount": 52,
+      "productCount": 401,
+      "unclassifiedProductCount": 6,
       "browseTree": [
         {
           "name": "Phones & Tablets",
           "path": "Phones & Tablets",
-          "productCount": 83,
+          "productCount": 85,
           "directProductCount": 0,
           "children": [
             {
@@ -2794,8 +2794,8 @@
             {
               "name": "Chargers & Cables",
               "path": "Phones & Tablets > Chargers & Cables",
-              "productCount": 0,
-              "directProductCount": 0,
+              "productCount": 1,
+              "directProductCount": 1,
               "children": []
             },
             {
@@ -2815,8 +2815,8 @@
             {
               "name": "Batteries & Power Supplies",
               "path": "Phones & Tablets > Batteries & Power Supplies",
-              "productCount": 3,
-              "directProductCount": 3,
+              "productCount": 4,
+              "directProductCount": 4,
               "children": []
             },
             {
@@ -2831,7 +2831,7 @@
         {
           "name": "Computers",
           "path": "Computers",
-          "productCount": 48,
+          "productCount": 51,
           "directProductCount": 23,
           "children": [
             {
@@ -2973,8 +2973,8 @@
             {
               "name": "Computer Components",
               "path": "Computers > Computer Components",
-              "productCount": 7,
-              "directProductCount": 0,
+              "productCount": 9,
+              "directProductCount": 2,
               "children": [
                 {
                   "name": "Graphics Cards",
@@ -3037,8 +3037,8 @@
             {
               "name": "Storage & Memory",
               "path": "Computers > Storage & Memory",
-              "productCount": 9,
-              "directProductCount": 9,
+              "productCount": 10,
+              "directProductCount": 10,
               "children": []
             },
             {
@@ -3103,7 +3103,7 @@
         {
           "name": "Audio",
           "path": "Audio",
-          "productCount": 170,
+          "productCount": 176,
           "directProductCount": 75,
           "children": [
             {
@@ -3123,8 +3123,8 @@
             {
               "name": "Speakers",
               "path": "Audio > Speakers",
-              "productCount": 0,
-              "directProductCount": 0,
+              "productCount": 1,
+              "directProductCount": 1,
               "children": []
             },
             {
@@ -3137,15 +3137,15 @@
             {
               "name": "Home Audio",
               "path": "Audio > Home Audio",
-              "productCount": 0,
-              "directProductCount": 0,
+              "productCount": 2,
+              "directProductCount": 2,
               "children": []
             },
             {
               "name": "Audio Accessories",
               "path": "Audio > Audio Accessories",
-              "productCount": 6,
-              "directProductCount": 6,
+              "productCount": 9,
+              "directProductCount": 9,
               "children": []
             }
           ]
@@ -3224,7 +3224,7 @@
         {
           "name": "Smart Home",
           "path": "Smart Home",
-          "productCount": 4,
+          "productCount": 1,
           "directProductCount": 0,
           "children": [
             {
@@ -3251,8 +3251,8 @@
             {
               "name": "Sensors & Alarms",
               "path": "Smart Home > Sensors & Alarms",
-              "productCount": 4,
-              "directProductCount": 4,
+              "productCount": 1,
+              "directProductCount": 1,
               "children": []
             },
             {
@@ -3267,7 +3267,7 @@
         {
           "name": "Wearable Technology",
           "path": "Wearable Technology",
-          "productCount": 17,
+          "productCount": 33,
           "directProductCount": 0,
           "children": [
             {
@@ -3294,8 +3294,8 @@
             {
               "name": "Wearable Accessories",
               "path": "Wearable Technology > Wearable Accessories",
-              "productCount": 17,
-              "directProductCount": 17,
+              "productCount": 33,
+              "directProductCount": 33,
               "children": []
             }
           ]
@@ -3347,7 +3347,7 @@
     },
     {
       "name": "Energy, Solar & Electric Mobility",
-      "productCount": 10,
+      "productCount": 12,
       "unclassifiedProductCount": 0,
       "browseTree": [
         {
@@ -3468,14 +3468,14 @@
         {
           "name": "Power Generation",
           "path": "Power Generation",
-          "productCount": 0,
+          "productCount": 2,
           "directProductCount": 0,
           "children": [
             {
               "name": "Generators",
               "path": "Power Generation > Generators",
-              "productCount": 0,
-              "directProductCount": 0,
+              "productCount": 2,
+              "directProductCount": 2,
               "children": []
             }
           ]
@@ -3484,7 +3484,7 @@
     },
     {
       "name": "Fashion",
-      "productCount": 1764,
+      "productCount": 1760,
       "unclassifiedProductCount": 160,
       "browseTree": [
         {
@@ -3732,7 +3732,7 @@
         {
           "name": "Shoes",
           "path": "Shoes",
-          "productCount": 986,
+          "productCount": 982,
           "directProductCount": 55,
           "children": [
             {
@@ -3766,8 +3766,8 @@
             {
               "name": "Heels",
               "path": "Shoes > Heels",
-              "productCount": 339,
-              "directProductCount": 339,
+              "productCount": 335,
+              "directProductCount": 335,
               "children": []
             },
             {
@@ -4821,13 +4821,13 @@
     },
     {
       "name": "Health & Wellness",
-      "productCount": 1128,
+      "productCount": 1131,
       "unclassifiedProductCount": 314,
       "browseTree": [
         {
           "name": "Nutrition",
           "path": "Nutrition",
-          "productCount": 291,
+          "productCount": 293,
           "directProductCount": 0,
           "children": [
             {
@@ -4897,8 +4897,8 @@
             {
               "name": "Vitamins, Minerals & Supplements",
               "path": "Nutrition > Vitamins, Minerals & Supplements",
-              "productCount": 247,
-              "directProductCount": 149,
+              "productCount": 249,
+              "directProductCount": 151,
               "children": [
                 {
                   "name": "Multivitamins",
@@ -5296,14 +5296,14 @@
         {
           "name": "Oral Hygiene",
           "path": "Oral Hygiene",
-          "productCount": 185,
+          "productCount": 186,
           "directProductCount": 40,
           "children": [
             {
               "name": "Toothbrushes",
               "path": "Oral Hygiene > Toothbrushes",
-              "productCount": 110,
-              "directProductCount": 110,
+              "productCount": 111,
+              "directProductCount": 111,
               "children": []
             },
             {
@@ -5619,7 +5619,7 @@
     {
       "name": "Home & Living",
       "productCount": 1672,
-      "unclassifiedProductCount": 118,
+      "unclassifiedProductCount": 117,
       "browseTree": [
         {
           "name": "Furniture",
@@ -5917,7 +5917,7 @@
         {
           "name": "Lighting",
           "path": "Lighting",
-          "productCount": 2,
+          "productCount": 3,
           "directProductCount": 0,
           "children": [
             {
@@ -5944,8 +5944,8 @@
             {
               "name": "Outdoor Lighting",
               "path": "Lighting > Outdoor Lighting",
-              "productCount": 0,
-              "directProductCount": 0,
+              "productCount": 1,
+              "directProductCount": 1,
               "children": []
             }
           ]
@@ -6385,13 +6385,13 @@
     },
     {
       "name": "Office & Technology",
-      "productCount": 50,
+      "productCount": 58,
       "unclassifiedProductCount": 0,
       "browseTree": [
         {
           "name": "Office Supplies",
           "path": "Office Supplies",
-          "productCount": 2,
+          "productCount": 5,
           "directProductCount": 0,
           "children": [
             {
@@ -6425,8 +6425,8 @@
             {
               "name": "Printer Supplies",
               "path": "Office Supplies > Printer Supplies",
-              "productCount": 0,
-              "directProductCount": 0,
+              "productCount": 3,
+              "directProductCount": 3,
               "children": []
             }
           ]
@@ -6434,7 +6434,7 @@
         {
           "name": "Software",
           "path": "Software",
-          "productCount": 48,
+          "productCount": 49,
           "directProductCount": 0,
           "children": [
             {
@@ -6454,8 +6454,8 @@
             {
               "name": "Utilities",
               "path": "Software > Utilities",
-              "productCount": 47,
-              "directProductCount": 47,
+              "productCount": 48,
+              "directProductCount": 48,
               "children": []
             },
             {
@@ -6477,7 +6477,7 @@
         {
           "name": "Office Electronics",
           "path": "Office Electronics",
-          "productCount": 0,
+          "productCount": 4,
           "directProductCount": 0,
           "children": [
             {
@@ -6504,8 +6504,8 @@
             {
               "name": "Conference Equipment",
               "path": "Office Electronics > Conference Equipment",
-              "productCount": 0,
-              "directProductCount": 0,
+              "productCount": 4,
+              "directProductCount": 4,
               "children": []
             }
           ]
@@ -7233,20 +7233,20 @@
     },
     {
       "name": "Security & Safety",
-      "productCount": 22,
+      "productCount": 28,
       "unclassifiedProductCount": 0,
       "browseTree": [
         {
           "name": "Home & Business Security",
           "path": "Home & Business Security",
-          "productCount": 22,
+          "productCount": 28,
           "directProductCount": 2,
           "children": [
             {
               "name": "Alarm Systems",
               "path": "Home & Business Security > Alarm Systems",
-              "productCount": 3,
-              "directProductCount": 3,
+              "productCount": 8,
+              "directProductCount": 8,
               "children": []
             },
             {
@@ -7266,8 +7266,8 @@
             {
               "name": "Access Control",
               "path": "Home & Business Security > Access Control",
-              "productCount": 17,
-              "directProductCount": 17,
+              "productCount": 18,
+              "directProductCount": 18,
               "children": []
             },
             {
@@ -8188,7 +8188,7 @@
     },
     {
       "name": "Sports",
-      "productCount": 1838,
+      "productCount": 1840,
       "unclassifiedProductCount": 320,
       "browseTree": [
         {
@@ -8484,7 +8484,7 @@
         {
           "name": "Hunting",
           "path": "Hunting",
-          "productCount": 23,
+          "productCount": 24,
           "directProductCount": 0,
           "children": [
             {
@@ -8497,8 +8497,8 @@
             {
               "name": "Hunting Accessories",
               "path": "Hunting > Hunting Accessories",
-              "productCount": 10,
-              "directProductCount": 10,
+              "productCount": 11,
+              "directProductCount": 11,
               "children": []
             },
             {
@@ -8607,7 +8607,7 @@
         {
           "name": "Camping & Outdoor",
           "path": "Camping & Outdoor",
-          "productCount": 3,
+          "productCount": 4,
           "directProductCount": 2,
           "children": [
             {
@@ -8641,8 +8641,8 @@
             {
               "name": "Hiking Gear",
               "path": "Camping & Outdoor > Hiking Gear",
-              "productCount": 1,
-              "directProductCount": 1,
+              "productCount": 2,
+              "directProductCount": 2,
               "children": []
             }
           ]
@@ -10744,14 +10744,14 @@
     },
     {
       "name": "TVs & Home Cinema",
-      "productCount": 200,
+      "productCount": 201,
       "unclassifiedProductCount": 0,
       "browseTree": [
         {
           "name": "Televisions",
           "path": "Televisions",
-          "productCount": 60,
-          "directProductCount": 60,
+          "productCount": 61,
+          "directProductCount": 61,
           "children": [
             {
               "name": "OLED TVs",
@@ -10885,20 +10885,20 @@
     "Food Delivery & Restaurant Orders",
     "Real Estate"
   ],
-  "otherProductCount": 1307,
+  "otherProductCount": 1306,
   "unknownCategories": [
     {
       "name": "Other",
-      "count": 1307
+      "count": 1306
     }
   ],
   "categoryQuality": {
     "taxonomyNodeCount": 1484,
-    "usedTaxonomyNodeCount": 402,
-    "emptyTaxonomyNodeCount": 1082,
-    "productsWithKnownSubcategory": 16845,
+    "usedTaxonomyNodeCount": 414,
+    "emptyTaxonomyNodeCount": 1070,
+    "productsWithKnownSubcategory": 16933,
     "productsWithInvalidSubcategory": 0,
-    "productsWithoutSubcategory": 4975,
+    "productsWithoutSubcategory": 4887,
     "unclassifiedByCategory": [
       {
         "category": "Industrial & Scientific",
@@ -10910,7 +10910,7 @@
       },
       {
         "category": "Beauty",
-        "count": 519
+        "count": 479
       },
       {
         "category": "Sports",
@@ -10926,7 +10926,7 @@
       },
       {
         "category": "Home & Living",
-        "count": 118
+        "count": 117
       },
       {
         "category": "Toys & Games",
@@ -10935,10 +10935,6 @@
       {
         "category": "Tools & DIY",
         "count": 84
-      },
-      {
-        "category": "Electronics",
-        "count": 52
       },
       {
         "category": "Babies",
@@ -10969,6 +10965,10 @@
         "count": 7
       },
       {
+        "category": "Electronics",
+        "count": 6
+      },
+      {
         "category": "Arts, Crafts & Sewing",
         "count": 5
       },
@@ -10982,8 +10982,8 @@
       }
     ],
     "classificationStatusCounts": {
-      "needs_classification": 4975,
-      "provisional": 16845
+      "needs_classification": 4887,
+      "provisional": 16933
     },
     "amazonReference": {
       "productsWithBrowsePath": 0,
@@ -11021,7 +11021,7 @@
       },
       {
         "path": "Fashion > Shoes > Heels",
-        "productCount": 339
+        "productCount": 335
       },
       {
         "path": "Fashion > Accessories > Wigs & Hair Extensions",
@@ -11077,7 +11077,7 @@
       },
       {
         "path": "Arts, Crafts & Sewing > Crafts & Creative DIY",
-        "productCount": 190
+        "productCount": 191
       },
       {
         "path": "Home & Living > Kitchen & Dining > Drinkware",
@@ -11089,7 +11089,7 @@
       },
       {
         "path": "Health & Wellness > Nutrition > Vitamins, Minerals & Supplements",
-        "productCount": 149
+        "productCount": 151
       },
       {
         "path": "Industrial & Scientific > 3D Printing & Additive Manufacturing > 3D Printer Accessories",
@@ -11108,11 +11108,11 @@
         "productCount": 112
       },
       {
-        "path": "Books & Media > Books > Children's Books",
-        "productCount": 110
+        "path": "Health & Wellness > Oral Hygiene > Toothbrushes",
+        "productCount": 111
       },
       {
-        "path": "Health & Wellness > Oral Hygiene > Toothbrushes",
+        "path": "Books & Media > Books > Children's Books",
         "productCount": 110
       },
       {
@@ -11164,12 +11164,12 @@
         "productCount": 89
       },
       {
-        "path": "Beauty > Skincare > Serums & Essences",
+        "path": "Books & Media > Books > Education & Reference",
         "productCount": 86
       },
       {
-        "path": "Books & Media > Books > Education & Reference",
-        "productCount": 86
+        "path": "Beauty > Skincare > Serums & Essences",
+        "productCount": 85
       },
       {
         "path": "Sports > Fishing > Fishing Tackle",
@@ -11205,7 +11205,7 @@
       },
       {
         "path": "TVs & Home Cinema > Televisions",
-        "productCount": 60
+        "productCount": 61
       },
       {
         "path": "Toys & Games > Building & Construction",
@@ -11240,11 +11240,11 @@
         "productCount": 50
       },
       {
-        "path": "Fashion > Shoes > Formal Shoes",
-        "productCount": 47
+        "path": "Office & Technology > Software > Utilities",
+        "productCount": 48
       },
       {
-        "path": "Office & Technology > Software > Utilities",
+        "path": "Fashion > Shoes > Formal Shoes",
         "productCount": 47
       },
       {
@@ -11265,6 +11265,10 @@
       },
       {
         "path": "Beauty > Skincare > Sun Protection & Tanning",
+        "productCount": 43
+      },
+      {
+        "path": "Beauty > Skincare > Moisturizers",
         "productCount": 42
       },
       {
@@ -11298,6 +11302,10 @@
       {
         "path": "Home & Living > Furniture > Living Room Furniture",
         "productCount": 34
+      },
+      {
+        "path": "Electronics > Wearable Technology > Wearable Accessories",
+        "productCount": 33
       },
       {
         "path": "Automotive > Rims & Tires > Car Tires",
@@ -11360,15 +11368,15 @@
         "productCount": 23
       },
       {
+        "path": "Beauty > Gift Sets & Vouchers",
+        "productCount": 22
+      },
+      {
         "path": "Home & Living > Bedding & Bath",
         "productCount": 22
       },
       {
         "path": "Fashion > Clothing > Jeans & Trousers",
-        "productCount": 21
-      },
-      {
-        "path": "Beauty > Gift Sets & Vouchers",
         "productCount": 21
       },
       {
@@ -11382,20 +11390,12 @@
       {
         "path": "Babies > Hygiene & Wellness > Baby Skin Care",
         "productCount": 21
-      },
-      {
-        "path": "Musical Instruments & Studio > Instruments > Strings",
-        "productCount": 20
-      },
-      {
-        "path": "Home & Living > Furniture > Outdoor Furniture",
-        "productCount": 20
       }
     ],
     "otherByAdvertiser": [
       {
         "advertiser": "Allegro.pl",
-        "productCount": 1307
+        "productCount": 1306
       }
     ],
     "otherExamples": [
@@ -12752,16 +12752,6 @@
     ],
     "missingSubcategoryExamples": [
       {
-        "title": "Abelssoft File Organizer 2025 | Organize your computer",
-        "brand": "Abelssoft",
-        "advertiser": "Abelssoft Int",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "Automatically sorts images, documents, videos & more into predefined folders. This means you always have the certainty that all files can be found at any time.",
-        "category": "Electronics"
-      },
-      {
         "title": "Tv Series Tarot, instr.pl",
         "brand": "Lo Scarabeo",
         "advertiser": "Allegro.pl",
@@ -12769,56 +12759,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Electronics",
         "description": "Tv Series Tarot, instr.pl",
-        "category": "Electronics"
-      },
-      {
-        "title": "Rexing 4-Port Tesla Docking Station",
-        "brand": "Rexing USA",
-        "advertiser": "Rexing",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "Tesla Docking Station | Tesla Model 3/Y | USB/USB-C | 27W | Quick Charge | LED Indicator | Over-Heat Over-Volt Protection Tesla Docking Station - Sleek, thin adapter custom designe",
-        "category": "Electronics"
-      },
-      {
-        "title": "Electronic kitchen scale Glass GlasScale Precise Touch LED panel",
-        "brand": "Transa Electronics",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h2>Waga kuchenna elektroniczna SZKLANA GlasScale PRECYZYJNA DOTYKOWY PANEL LED</h2><p><b>Waga kuchenna szklana Transa Electronics®</b> to <b>praktyczne</b> i <b>niezwykle</b> pomo",
-        "category": "Electronics"
-      },
-      {
-        "title": "Portable TV for the Kitchen 14 USB Hdmi Antenna",
-        "brand": "Sonax",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>TELEWIZOR PRZENOŚNY 14\" DVB-T MPEG-4</h1><p><b>+ ANTENA MAGNESOWA GRATIS</b></p><p><b>Antena dołączona do telewizora umożliwia odbiór kanałów telewizyjnych w bliskiej odległośc",
-        "category": "Electronics"
-      },
-      {
-        "title": "Könner & Söhnen Ks 3000 3000 W petrol generator",
-        "brand": "Könner & Söhnen",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>Agregat prądotwórczy Könner &amp; Söhnen KS 3000</h1><p>Generator benzynowy <b>KS 3000</b> niemieckiej marki <b>Könner &amp; Söhnen</b> to doskonały wybór do awaryjnego lub sta",
-        "category": "Electronics"
-      },
-      {
-        "title": "Hybrid generator set Könner & Söhnen 7.5 kW 8.0 kW Ks 10000E G",
-        "brand": "Könner & Söhnen",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>Agregat prądotwórczy hybrydowy (LPG / benzyna) KS&nbsp;10000E G</h1><p>Generatory hybrydowe marki <b>«Könner &amp; Söhnen»</b> serii <b>DUAL FUEL t</b>o obecnie najbardziej pop",
         "category": "Electronics"
       },
       {
@@ -12832,16 +12772,6 @@
         "category": "Books & Media"
       },
       {
-        "title": "Strap 2 Pieces For Huawei Watch Gt GT2 GT2E GT2PRO GT3 GT4 GT5 46MM",
-        "brand": "nieznany producent",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>INCLUDES TWO SILICONE STRAPS!</h1><h1>SET OF TWO !!!</h1><h1>SILICONE REPLACEMENT STRAP</h1><p>Intended use:</p><h1>Smartwatch</h1><ul><li>HUAWEI WATCH GT 46mm</li",
-        "category": "Electronics"
-      },
-      {
         "title": "TensorFlow. 13 practical projects",
         "brand": "Helion",
         "advertiser": "Allegro.pl",
@@ -12852,206 +12782,6 @@
         "category": "Electronics"
       },
       {
-        "title": "Pasek Nylon Do Samsung Gear S3 Galaxy Watch 46 3 45",
-        "brand": "Samsung",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>Nylonowy pasek do zegarków:</h1><ol><li><b>Samsung Gear S3 Frontier</b></li><li><b>Samsung Gear S3 Classic</b></li><li><b>Samsung Galaxy Watch 46mm</b></li><li><b>Samsung Galax",
-        "category": "Electronics"
-      },
-      {
-        "title": "Ładowarka Usb Samsung Galaxy Watch Active (Tech-Band)",
-        "brand": "Tech-Band",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>KABEL USB + PODSTAWKA</h1><h1>ŁADOWARKA Tech-Band</h1><h1>do Samsung Galaxy Watch Active</h1><h2>Informacje o produkcie:</h2><ul><li>zamiennik (<b>Tech-Band</b>)</li><li>kolor ",
-        "category": "Electronics"
-      },
-      {
-        "title": "Ładowarka Usb do Samsung Galaxy Watch Active 2 40mm (Tech-Band)",
-        "brand": "Tech-Band",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>KABEL USB + PODSTAWKA</h1><h1>ŁADOWARKA Tech-Band</h1><h1>do Samsung Galaxy Watch Active 2 40mm</h1><h2>Informacje o produkcie:</h2><ul><li>zamiennik (<b>Tech-Band</b>)</li><li",
-        "category": "Electronics"
-      },
-      {
-        "title": "Ładowarka Usb do Samsung Galaxy Watch Active 2 40mm (Tech-Band)",
-        "brand": "Tech-Band",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>KABEL USB + PODSTAWKA</h1><h1>ŁADOWARKA Tech-Band</h1><h1>do Samsung Galaxy Watch Active 2 40mm</h1><h2>Informacje o produkcie:</h2><ul><li>zamiennik (<b>Tech-Band</b>)</li><li",
-        "category": "Electronics"
-      },
-      {
-        "title": "Ładowarka Usb do Samsung Galaxy Watch Active 2 44mm (Tech-Band)",
-        "brand": "Tech-Band",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>KABEL USB + PODSTAWKA</h1><h1>ŁADOWARKA Tech-Band</h1><h1>do Samsung Galaxy Watch Active 2 44mm</h1><h2>Informacje o produkcie:</h2><ul><li>zamiennik (<b>Tech-Band</b>)</li><li",
-        "category": "Electronics"
-      },
-      {
-        "title": "Samsung Gear S3 Frontier Classic Silicone Strap (Tech-Band)",
-        "brand": "Tech-Band",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h2>Silikonowy Pasek Samsung Gear S3 Frontier / Classic (Tech-Band)</h2><h2>SAMSUNG GEAR S3 FRONTIER oraz CLASSIC | SZEROKOŚĆ 22mm | ROZMIAR L |&nbsp; TECH-BAND |</h2><h1>✅ TECH-BA",
-        "category": "Electronics"
-      },
-      {
-        "title": "Samsung Gear S3 Frontier Classic Silicone Strap (Tech-Band)",
-        "brand": "Tech-Band",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h2>Silikonowy Pasek Samsung Gear S3 Frontier / Classic (Tech-Band)</h2><h2>SAMSUNG GEAR S3 FRONTIER oraz CLASSIC | SZEROKOŚĆ 22mm | ROZMIAR L |&nbsp; TECH-BAND |</h2><h1>✅ TECH-BA",
-        "category": "Electronics"
-      },
-      {
-        "title": "Pasek do Samsung Galaxy Watch Active 2 40mm, Rozmiar S (Tech-Band)",
-        "brand": "Tech-Band",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h2>Pasek do Samsung Galaxy Watch Active 2 40mm, Rozmiar S (Tech-Band)</h2><h2>SAMSUNG GALAXY WATCH ACTIVE 2 40mm | SZEROKOŚĆ 20mm | ROZMIAR S |&nbsp; TECH-BAND |</h2><h1>✅ TECH-BA",
-        "category": "Electronics"
-      },
-      {
-        "title": "Pasek Samsung Galaxy Watch Active 2 40mm Rozmiar S",
-        "brand": "Tech-Band",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>TECH-BAND SIMILAR SAMSUNG</h1><h1>DESIGN GALAXY WATCH ACTIVE 2 40 MM</h1><h1>ROZMIAR \"S\"</h1><p>PASEK PRZEZNACZONY DO MODELU SAMSUNG GALAXY ACTIVE 2 40 mm</p><p>Silikonowy pase",
-        "category": "Electronics"
-      },
-      {
-        "title": "Pasek Samsung Galaxy Watch Active 2 44mm Rozmiar S",
-        "brand": "Tech-Band",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>TECH-BAND SIMILAR SAMSUNG</h1><h1>DESIGN GALAXY WATCH ACTIVE 2 44 MM</h1><h1>ROZMIAR \"S\"</h1><p>PASEK PRZEZNACZONY DO MODELU SAMSUNG GALAXY ACTIVE 2 44 mm</p><p>Silikonowy pase",
-        "category": "Electronics"
-      },
-      {
-        "title": "soundcore 1 Black",
-        "brand": "Soundcore",
-        "advertiser": "Soundcore",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "Bulk Headphones, Earbuds &amp; Speakers for Business\n\nAstonishing Sound: Breathtaking stereo sound with deep bass is delivered with exceptional clarity and zero distortion by two h",
-        "category": "Electronics"
-      },
-      {
-        "title": "Pasek do Samsung Galaxy Watch Active 2 40MM",
-        "brand": "Tech-Band",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>TECH-BAND SIMILAR SAMSUNG</h1><h1>DESIGN GALAXY WATCH ACTIVE 2 40 MM</h1><h1>ROZMIAR L</h1><h2>PASEK PRZEZNACZONY DO MODELU SAMSUNG GALAXY ACTIVE 2 40 MM</h2><p>Silikonowy pase",
-        "category": "Electronics"
-      },
-      {
-        "title": "Anker soundcore Work × Typeless | AI Note Taker & Voice Dictation Pearl White / 8 GB",
-        "brand": "Soundcore",
-        "advertiser": "Soundcore",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "Business Audio &amp; Team Gifts. Click for Volume Pricing &gt;&gt;&gt; \n\n\nTwo Modes in One: AI Note-Taking Mode records, transcribes, and summarizes meetings. Dictation Mode, power",
-        "category": "Electronics"
-      },
-      {
-        "title": "Pasek do Samsung Galaxy Watch Active 2 44MM",
-        "brand": "Tech-Band",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>TECH-BAND SIMILAR SAMSUNG</h1><h1>DESIGN GALAXY WATCH ACTIVE 2 44 MM</h1><h1>ROZMIAR L</h1><h2>PASEK PRZEZNACZONY DO MODELU SAMSUNG GALAXY ACTIVE 2 44 MM</h2><p>Silikonowy pase",
-        "category": "Electronics"
-      },
-      {
-        "title": "Anker soundcore Work × Typeless | AI Note Taker & Voice Dictation Midnight Black / 8 GB",
-        "brand": "Soundcore",
-        "advertiser": "Soundcore",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "Business Audio &amp; Team Gifts. Click for Volume Pricing &gt;&gt;&gt; \n\n\nTwo Modes in One: AI Note-Taking Mode records, transcribes, and summarizes meetings. Dictation Mode, power",
-        "category": "Electronics"
-      },
-      {
-        "title": "Pasek do Samsung Galaxy Watch Active 2 44MM",
-        "brand": "Tech-Band",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>TECH-BAND SIMILAR SAMSUNG</h1><h1>DESIGN GALAXY WATCH ACTIVE 2 44 MM</h1><h1>ROZMIAR L</h1><h2>PASEK PRZEZNACZONY DO MODELU SAMSUNG GALAXY ACTIVE 2 44 MM</h2><p>Silikonowy pase",
-        "category": "Electronics"
-      },
-      {
-        "title": "Anker soundcore Work × Typeless | AI Note Taker & Voice Dictation Pearl White / 64 GB",
-        "brand": "Soundcore",
-        "advertiser": "Soundcore",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "Business Audio &amp; Team Gifts. Click for Volume Pricing &gt;&gt;&gt; \n\n\nTwo Modes in One: AI Note-Taking Mode records, transcribes, and summarizes meetings. Dictation Mode, power",
-        "category": "Electronics"
-      },
-      {
-        "title": "Silver Steel Bracelet Samsung Galaxy Watch Active 2 40mm (Tech-Band)",
-        "brand": "Tech-Band",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h2>Srebrna Stalowa Bransoleta Samsung Galaxy Watch Active 2 40mm (Tech-Band)</h2><h2>SAMSUNG GALAXY WATCH ACTIVE 2 40mm | BRANSOLETA STALOWA | SZEROKOŚĆ 20mm | TECH-BAND |</h2><h1",
-        "category": "Electronics"
-      },
-      {
-        "title": "eufy FamiLock S3 Max",
-        "brand": "Soundcore",
-        "advertiser": "Soundcore",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "Palm Vein Unlocking: Advanced Security with 99.9% Accuracy. Achieve recognition in just 0.6 seconds with cutting-edge, forgery-proof palm vein recognition. This next-gen security f",
-        "category": "Electronics"
-      },
-      {
-        "title": "Brown Bracelet for Samsung Galaxy Watch 42mm",
-        "brand": "Tech-Band",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>TECH-BAND SIMILAR SAMSUNG</h1><h1>DESIGN GALAXY WATCH 42mm</h1><h2>BRANSOLETA MAGNETYCZNA PRZEZNACZONA DO MODELU SAMSUNG GALAXY WATCH 42mm</h2><p>Bransoleta stalowa (magnetyczn",
-        "category": "Electronics"
-      },
-      {
         "title": "High performance Python. Effective programming",
         "brand": "Helion",
         "advertiser": "Allegro.pl",
@@ -13059,7 +12789,7 @@
         "googleProductCategory": "",
         "sourceCategory": "Electronics",
         "description": "<h1>Wysoko wydajny Python. Efektywne programowanie w praktyce. Wydanie II</h1><p>Autorzy:&#xa0;<b>Micha Gorelick, Ian Ozsvald</b></p><p>Wydawca:&#xa0;<b>Helion</b></p><p>Rok wydani",
-        "category": "Electronics"
+        "category": "Books & Media"
       },
       {
         "title": "Nakamichi Velcro tie for organizing 5m cables",
@@ -13069,126 +12799,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Electronics",
         "description": "<h1>NAKAMICHI HQ Premium Velcro tape for cable management</h1><h2>1 piece (roll) - up to 5 meters long!</h2><h2>Nakamichi Velcro tape for cable management. A must-have",
-        "category": "Electronics"
-      },
-      {
-        "title": "Anker soundcore Work × Typeless | AI Note Taker & Voice Dictation Midnight Black / 64 GB",
-        "brand": "Soundcore",
-        "advertiser": "Soundcore",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "Business Audio &amp; Team Gifts. Click for Volume Pricing &gt;&gt;&gt; \n\n\nTwo Modes in One: AI Note-Taking Mode records, transcribes, and summarizes meetings. Dictation Mode, power",
-        "category": "Electronics"
-      },
-      {
-        "title": "eufy Permanent Outdoor Lights E22, 150ft White, 150ft",
-        "brand": "Soundcore",
-        "advertiser": "Soundcore",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "Triple-LED Design with Upgraded Lighting: The lights incorporate a triple-LED design, combining RGB, warm, and cool white LEDs. This setup provides up to 90 lumens of brightness an",
-        "category": "Electronics"
-      },
-      {
-        "title": "Powerful LED Flashlight XHP160 6000LM 800M 2x 26650",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>Super jasna latarka JamieFire.</h1><h1>Latarka LED z najnowszą diodą typu XHP160.</h1><h1>UWAGA!!!</h1><h1>Diody typu XHP160 są to obecnie najmocniejsze diody nowej generacji.<",
-        "category": "Electronics"
-      },
-      {
-        "title": "Satel Alarm Wireless System Perfecta 16 Lte 4 Detectors MPD-310 Application",
-        "brand": "Satel",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>Bezprzewodowy system alarmowy oparty na centrali Satel Perfecta 16 LTE z 4 czujkami MPD-310</h1><p><b>W zestawie:</b></p><ul><li>centrala alarmowa Satel Perfecta 16 LTE - 1 szt",
-        "category": "Electronics"
-      },
-      {
-        "title": "Lampa camping Ledlenser ML6 Connect Wl Bluetooth",
-        "brand": "Ledlenser",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<p></p><p></p><p></p><p><b>ML6 Connect Warm Light</b> zdalnie sterowana latarka Campingowa z ciepłą barwą światła.</p><p>Została ona wyposażona w diodę o maksymalnej sile 750lm. Mi",
-        "category": "Electronics"
-      },
-      {
-        "title": "Perfecta 16 Lte Set Wrl Alarm Set 6 Bosch Sms Sensors Siren Application",
-        "brand": "Satel",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>Hybrydowy system alarmowy oparty na centrali Satel Perfecta 16 LTE z modułem bezprzewodowym i 6 czujkami Bosch</h1><p><b>W zestawie:</b></p><ul><li>centrala alarmowa Satel Perf",
-        "category": "Electronics"
-      },
-      {
-        "title": "New Asus F541M 30PIN LCD ribbon cable",
-        "brand": "ASUS",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>Nowa taśma matrycy do ASUS</h1><ul><li><b>Przeznaczenie:</b> Laptop</li><li><b>Marka:</b> ASUS</li><li><b>Stan produktu:</b> Nowy</li></ul><h2>Dedykowana do laptopów: ASUS F541",
-        "category": "Electronics"
-      },
-      {
-        "title": "Sponges Covers for Sennheiser PX100 PX200 MM100",
-        "brand": "moXomi",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<p><b>At today's auction I would like to offer you a pair of sponges (2 pieces) for headphones!!</b></p><p><b>Specification:</b></p><ul><li><b>made of soft foam giving an idea",
-        "category": "Electronics"
-      },
-      {
-        "title": "Sennheiser Cushion Covers for PX100 PX200 MM100",
-        "brand": "moXomi",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<p><b>At today's auction I would like to offer you a pair of sponges (2 pieces) for Creative JAM headphones!!</b></p><p><b>Specification:</b></p><ul><li><b>made of soft foam",
-        "category": "Electronics"
-      },
-      {
-        "title": "Original Battery Dell YRDD6 Inspiron 5482 5491 5493 5590 5593 2026",
-        "brand": "Dell",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>⭐⭐⭐⭐⭐ New Dell Laptop Battery ORIGINAL FROM AUTHORIZED DELL PARTNER</h1><h2>⭐⭐⭐⭐⭐ Battery DELL TYPE YRDD6 11.4V 42Wh 3C Latitude Vostro Inspiron</h2><p>Highest quality",
-        "category": "Electronics"
-      },
-      {
-        "title": "Duracell 2x Powerful Alkaline Batteries LR14 C R14",
-        "brand": "Duracell",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Babies",
-        "description": "<h1>2x DURACELL ALKALINE BATTERIES LR14 / C / R14</h1>\n<p>Duracell offers a wide selection of batteries for electronic devices that require a reliable source of energy.</p>\n<p><b>",
-        "category": "Electronics"
-      },
-      {
-        "title": "Hp 653 Black Ink 5 ml 3YM75AE",
-        "brand": "HP",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Home & Living",
-        "description": "<h2>HP 653 Black Ink 5 ml 3YM75AE</h2><ul><li><b>Printer manufacturer:</b> HP</li><li><b>Color:</b> Black</li><li><b>Capacity [ml]:</b> 5</l",
         "category": "Electronics"
       },
       {
@@ -13202,86 +12812,6 @@
         "category": "Electronics"
       },
       {
-        "title": "Cable 2RCA cable 2 Rca Cinch Prolink Exclusive 1.8m",
-        "brand": "Pro-Link",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>Kabel Prolink Exclusive OFC</h1><h1>2 RCA - 2 RCA (Cinch) 1,8 m</h1><p>Kabel 2xRCA Prolink Exclusive TCV 4270 to <b>wysokiej jakości kabel</b> audio, idealny do podłączenia dom",
-        "category": "Electronics"
-      },
-      {
-        "title": "Memory Card 64GB microSD Goodram adapter",
-        "brand": "Goodram",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>KARTA PAMIĘCI 64GB microSD Goodram + adapter</h1><h2>Parametry produktu:</h2><ul><li>Producent:&nbsp;<b>GoodRam</b></li><li>Pojemność:&nbsp;<b>64 GB</b></li><li>Prędkość odczyt",
-        "category": "Electronics"
-      },
-      {
-        "title": "Portable radio Ltc Retro Sona Bt Aux microSD Usb",
-        "brand": "LTC",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h2>Radio przenośne LTC Retro Sona BT AUX microSD USB</h2><h1>LTC Sona czarne LXLTC2028C (71153)</h1><ul><li>Nowoczesne rozwiązania w obudowie retro</li><li>Tuner wbudowany w urząd",
-        "category": "Electronics"
-      },
-      {
-        "title": "Portable Radio Ltc Retro Nida Bt Usb MP3 Sd",
-        "brand": "LTC",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h2>LTC Retro Nida BT Portable Radio USB MP3 SD</h2><h1>LTC Retro LXLTC2027 (71152)</h1><ul><li>Compact radio with a retro style</li><li>WB tuner",
-        "category": "Electronics"
-      },
-      {
-        "title": "Pioneer MVH-S120UB Radio samochodowe MP3 Flac Usb Aux Mosfet 4x50W Red",
-        "brand": "Pioneer",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>PIONEER MVH-S120UB następca modelu MVH-S100UB</h1><p>Odtwarzacz nowej generacji o rozmiarze 1 DIN z funkcją RDS, złączem USB i wejściem Aux.</p><h2>Poczuj moc.</h2><p>Zaprojekt",
-        "category": "Electronics"
-      },
-      {
-        "title": "DC power extension cable 5m WGT-5.5/2.1",
-        "brand": "Zintronic",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "<h1>Przedłużacz zasilania DC 5m WGT-5.5/2.1</h1><h2>Opis Produktu</h2><ul><li>Przewód służący do przedłużenia kabla zasilającego między urządzeniem a zasilaczem</li><li>Długość prz",
-        "category": "Electronics"
-      },
-      {
-        "title": "LUNA™ 4 body Peach Perfect",
-        "brand": "FOREO",
-        "advertiser": "Foreo",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "It's time for a firmer and smoother you, with the ultimate body cleansing device. Cleanse, massage and exfoliate skin while boosting circulation and relaxing muscle tension points.",
-        "category": "Beauty"
-      },
-      {
-        "title": "iGoggles protective glasses for solarium Uva Uvb",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "<h1>❗iGoggles Okulary Ochronne Do Solarium UVA UVB❗</h1>\n<h2>✅ Wysokiej jakości okularki przeznaczone do używania podczas opalania na solarium lub słońcu</h2>\n<h2>✅ Posiadają oznac",
-        "category": "Beauty"
-      },
-      {
         "title": "BEAR™ Fuchsia",
         "brand": "FOREO",
         "advertiser": "Foreo",
@@ -13289,16 +12819,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Beauty",
         "description": "BEAR™ is the world's first FDA-cleared medical microcurrent device with Anti-Shock System™. It's also the most effective microcurrent facial device available - clinically proven. I",
-        "category": "Beauty"
-      },
-      {
-        "title": "Vichy Homme Antyperspirant w Kulce 72h 50 ml",
-        "brand": "Vichy",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "<h1>Vichy Homme Deodorantantyperspirant roll-on przeciw nadmiernej potliwości 50ml 72h</h1><p>Antyperspirant w kulce Vichy Homme nie dopuszcza do nadmiernego pocenia, jednocześnie ",
         "category": "Beauty"
       },
       {
@@ -13332,36 +12852,6 @@
         "category": "Beauty"
       },
       {
-        "title": "[US Only] UNice Plus VIP (90 Days)",
-        "brand": "UNice",
-        "advertiser": "UNice",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "[US Only] UNice Plus VIP (90 Days)",
-        "category": "Beauty"
-      },
-      {
-        "title": "Manuka Honey",
-        "brand": "FOREO",
-        "advertiser": "Foreo",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "Farm to Face collection UFO™ activated mask",
-        "category": "Beauty"
-      },
-      {
-        "title": "Nutrafol +Defense Dht Support Nutraceutical 60Ct",
-        "brand": "Nutrafol",
-        "advertiser": "eCosmetics.com",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "Nutrafol +Defense Dht Support Nutraceutical Capsule Is A Daily Supplement Formulated To Support Healthy Hair Growth And Help Maintain Stronger, Fuller-Looking Hair. Its Blend Of Bo",
-        "category": "Beauty"
-      },
-      {
         "title": "ISSA™ mini Hybrid Mango Tango",
         "brand": "FOREO",
         "advertiser": "Foreo",
@@ -13369,16 +12859,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Beauty",
         "description": "The mini version of the iconic ISSA™ hybrid brush head. Durable and ultra-hygienic PBT polymer bristles are ideal for heavier plaque buildup, while silicone bristles remain gentle ",
-        "category": "Beauty"
-      },
-      {
-        "title": "Nutrafol +Longevity Cellular Metabolism Nutraceutical 30Ct",
-        "brand": "Nutrafol",
-        "advertiser": "eCosmetics.com",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "Nutrafol +Longevity Cellular Metabolism Nutraceutical Pack (1-Month Supply | 30 Capsules) Elevate Your Daily Hair Wellness Routine With A 1-Month Supply Of Nutrafol +Longevity Cell",
         "category": "Beauty"
       },
       {
@@ -13452,26 +12932,6 @@
         "category": "Beauty"
       },
       {
-        "title": "CNP LABORATORY - Derma+ Answer Active Boost 1:1 PDRN Ampule - 15ml",
-        "brand": "CNP LABORATORY",
-        "advertiser": "Stylevana Affiliate Program",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "Ampolla Active Boost para una piel súper nutrida y vitalidad. La línea Derma Answer incorpora la experiencia de CNP en el cuidado de la piel. Ayuda a mejorar la elasticidad y las c",
-        "category": "Beauty"
-      },
-      {
-        "title": "ESPADA BHA+PHA Blemish Solution",
-        "brand": "FOREO",
-        "advertiser": "Foreo",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "It’s no secret that clear and calm skin makes you feel more confident. ESPADA BHA+PHA Blemish Solution quickly targets blemishes on the surface of your skin - for a spotlessly clea",
-        "category": "Beauty"
-      },
-      {
         "title": "BEAR™ mini Pearl Pink",
         "brand": "FOREO",
         "advertiser": "Foreo",
@@ -13479,16 +12939,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Beauty",
         "description": "Designed for younger skin, to help target initial signs of aging &amp; prevent more mature signs of aging. The world's first FDA-cleared medical microcurrent device with Anti-Shock",
-        "category": "Beauty"
-      },
-      {
-        "title": "SKIN1004 - Madagascar Centella PDRN 1.5 Cream - 30ml",
-        "brand": "SKIN1004",
-        "advertiser": "Stylevana Affiliate Program",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "SKIN1004 - Madagascar Centella PDRN 1.5 Cream - 30ml",
         "category": "Beauty"
       },
       {
@@ -13502,16 +12952,6 @@
         "category": "Beauty"
       },
       {
-        "title": "Abib - PDRN Intensive Creme 1.5 Tube - 75ml",
-        "brand": "Abib",
-        "advertiser": "Stylevana Affiliate Program",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "FOCUSED SKIN TURNOVER CARE Designed to help support skin turnover, this cream provides intensive care for skin damaged by external stress. With daily use, it helps promote a health",
-        "category": "Beauty"
-      },
-      {
         "title": "UFO™ Pearl Pink",
         "brand": "FOREO",
         "advertiser": "Foreo",
@@ -13519,36 +12959,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Beauty",
         "description": "The ultimate top-shelf beauty accessory, UFO™ is the world’s first-ever smart facial treatment device. Fit for all skin tones, types, and ages, UFO™ will help you target specific s",
-        "category": "Beauty"
-      },
-      {
-        "title": "Czarnohora edited by M. Troll Maps Wig Powystawowy",
-        "brand": "Ruthenus",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "<ul><li>Tytuł: CZARNOHORA</li><li>Autor: dr Mateusz TROLL (red.) IGiGP UJ</li><li>Format: 23 x 23 cm</li><li>Objętość: 144 strony, w tym dwie rozkładane tablice ze zdjęciami sateli",
-        "category": "Books & Media"
-      },
-      {
-        "title": "ISSA™ Tongue Cleaner Cool Black",
-        "brand": "FOREO",
-        "advertiser": "Foreo",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "Created to complete an entire oral care routine. Comfortably and effectively removes food residue and bacteria buildup on the tongue for fresher breath and better overall oral hygi",
-        "category": "Beauty"
-      },
-      {
-        "title": "Braided bobbin cord 3mm 100m Rose gold",
-        "brand": "Bobbiny",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "<h1>Sznurek pleciony bawełniany Bobbiny Junior / Różowe złoto / Blush / 3 mm / 100 m </h1>\n<p>Bobbinowe sznurki bawełniane to naturalne, oryginalne, certyfikowane sznurki wykonane ",
         "category": "Beauty"
       },
       {
@@ -13579,16 +12989,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Beauty",
         "description": "<h1>Vichy Deo Anti-Transpirant 48H</h1>\n<p>antyperspirant</p>\n<p>Vichy Deo Anti - Transpirant 48H - antyperspirant zapobiegający powstawaniu białych i żółtych plam</p>\n<p>Innowacyj",
-        "category": "Beauty"
-      },
-      {
-        "title": "SKIN1004 - Madagascar Centella PDRN 1.5 Cream - 30ml (2ea) Set",
-        "brand": "SKIN1004",
-        "advertiser": "Stylevana Affiliate Program",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "SKIN1004 - Madagascar Centella PDRN 1.5 Cream - 30ml (2ea) Set",
         "category": "Beauty"
       },
       {
@@ -13632,16 +13032,6 @@
         "category": "Beauty"
       },
       {
-        "title": "Abib - PDRN Intensive Creme 1.5 Tube (1ea) X Rice Probiotics Overnight Mask Barrier Jelly (1ea) Set",
-        "brand": "Abib",
-        "advertiser": "Stylevana Affiliate Program",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "Abib - PDRN Intensive Creme 1.5 Tube (1ea) X Rice Probiotics Overnight Mask Barrier Jelly (1ea) Set",
-        "category": "Beauty"
-      },
-      {
         "title": "UFO™ 3 mini Bundle",
         "brand": "FOREO",
         "advertiser": "Foreo",
@@ -13649,16 +13039,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Beauty",
         "description": "Turn 20-minute masking into 90-second results with the device that proves speed beats sacrifice. UFO™ 3 mini combines Thermo-therapy, full-spectrum LED, and T-Sonic™ massage creati",
-        "category": "Beauty"
-      },
-      {
-        "title": "Abib - PDRN Intensive Creme 1.5 Tube (1ea) X PDRN Collagen Lip Mask Glazed Jelly (1ea) Set",
-        "brand": "Abib",
-        "advertiser": "Stylevana Affiliate Program",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "Abib - PDRN Intensive Creme 1.5 Tube (1ea) X PDRN Collagen Lip Mask Glazed Jelly (1ea) Set",
         "category": "Beauty"
       },
       {
@@ -13712,16 +13092,6 @@
         "category": "Beauty"
       },
       {
-        "title": "Abib - PDRN Intensive Creme 1.5 Tube (1ea) X Glutathione Kojic Acid Eye Patch Vita Jelly (1ea) Set",
-        "brand": "Abib",
-        "advertiser": "Stylevana Affiliate Program",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "Abib - PDRN Intensive Creme 1.5 Tube (1ea) X Glutathione Kojic Acid Eye Patch Vita Jelly (1ea) Set",
-        "category": "Beauty"
-      },
-      {
         "title": "Sand & Sky Tasmanian Spring Water - Hydration Boost Cream Decollete & Neck Cream 2.1Oz",
         "brand": "Sand & Sky",
         "advertiser": "eCosmetics.com",
@@ -13762,16 +13132,6 @@
         "category": "Beauty"
       },
       {
-        "title": "Abib - PDRN Intensive Creme 1.5 Tube (1ea) X PDRN Retinal Eye Patch Glow Jelly (1ea) Set",
-        "brand": "Abib",
-        "advertiser": "Stylevana Affiliate Program",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "Abib - PDRN Intensive Creme 1.5 Tube (1ea) X PDRN Retinal Eye Patch Glow Jelly (1ea) Set",
-        "category": "Beauty"
-      },
-      {
         "title": "Green Tea",
         "brand": "FOREO",
         "advertiser": "Foreo",
@@ -13799,16 +13159,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Beauty",
         "description": "New classic lipstick that effortlessly but delicately glides over the lips, presenting sophisticated colors and luxurious glow.",
-        "category": "Beauty"
-      },
-      {
-        "title": "Abib - PDRN Intensive Creme 1.5 Tube (1ea) X PDRN Volume Fill-It Booster 2.5 Tube (1ea) Set",
-        "brand": "Abib",
-        "advertiser": "Stylevana Affiliate Program",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "Abib - PDRN Intensive Creme 1.5 Tube (1ea) X PDRN Volume Fill-It Booster 2.5 Tube (1ea) Set",
         "category": "Beauty"
       },
       {
@@ -13982,16 +13332,6 @@
         "category": "Beauty"
       },
       {
-        "title": "FAQ™ P1 Manuka Honey Primer 30ml",
-        "brand": "FAQSwiss",
-        "advertiser": "Foreo",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "Made with real manuka honey, this nutrient-rich primer softens skin and enhances elasticity for a naturally radiant complexion.",
-        "category": "Beauty"
-      },
-      {
         "title": "Beauty Formulas Active Szczoteczki Orange 0,45mm",
         "brand": "ACTIVE",
         "advertiser": "Allegro.pl",
@@ -14009,16 +13349,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Beauty",
         "description": "An anti-aging wrinkle serum that offers a definite wrinkle care effect of the high-content retinol ingredient",
-        "category": "Beauty"
-      },
-      {
-        "title": "SKIN1004 - Madagascar Centella PDRN 1.5 Cream - 30ml",
-        "brand": "SKIN1004",
-        "advertiser": "Stylevana Affiliate Program",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "SKIN1004 - Madagascar Centella PDRN 1.5 Cream - 30ml",
         "category": "Beauty"
       },
       {
@@ -14059,16 +13389,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Beauty",
         "description": "Trending Lip Stain, Fixing Tint. Hydro-Matte Lip Stain with Weightless, Lasting Wear",
-        "category": "Beauty"
-      },
-      {
-        "title": "Abib - PDRN Intensive Creme 1.5 Tube - 75ml",
-        "brand": "Abib",
-        "advertiser": "Stylevana Affiliate Program",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Beauty",
-        "description": "FOCUSED SKIN TURNOVER CARE Designed to help support skin turnover, this cream provides intensive care for skin damaged by external stress. With daily use, it helps promote a health",
         "category": "Beauty"
       },
       {
@@ -14242,13 +13562,693 @@
         "category": "Beauty"
       },
       {
-        "title": "SKIN1004 - Madagascar Centella PDRN 1.5 Cream - 30ml (2ea) Set",
-        "brand": "SKIN1004",
+        "title": "Kate Somerville +Retinol Vitamin C Moisturizer Decollete & Neck Cream 1.7 Oz",
+        "brand": "Kate Somerville",
+        "advertiser": "eCosmetics.com",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Ecosmetics Is An Authorized Retailer Of Kate Somerville. Step Into Radiant And Healthy-Looking Complexion With Our Lightweight And Luxe +Retinol Vitamin C Moisturiser. This Transfo",
+        "category": "Beauty"
+      },
+      {
+        "title": "FOREO Gift Box Small",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Make this gifting season special with FOREO gift boxes, available in two sizes: small and big. Pick your favorite skincare products and add the final touch to your present with the",
+        "category": "Beauty"
+      },
+      {
+        "title": "Beauty Formulas Pasta Sensitive Gentle Whitening",
+        "brand": "Beauty Formulas",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "<h1>Beauty Formulas Pasta Do Zębów Gentle Whitening </h1><h1>Beauty Formulas Sensitive Gentle Whitening Pasta do zębów wybielająca 100ml</h1> <p>Specjalna formuła pasty z kojącym a",
+        "category": "Beauty"
+      },
+      {
+        "title": "Hera Sensual Nude Balm 3.5g 470 HAZELWOOD",
+        "brand": "HERA",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "A moisturizing lip balm, enriched with ceramides that offers intense nourishment to the lips.",
+        "category": "Beauty"
+      },
+      {
+        "title": "IRIS™ Magenta",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Ophthalmologist approved as an effective &amp; safe eye care treatment, IRIS™ combines ancient Asian lymphatic-drainage techniques with alternating T-Sonic™ technology, to refresh ",
+        "category": "Beauty"
+      },
+      {
+        "title": "Beauty Formulas Pasta Sensitive Gentle Whitening",
+        "brand": "Beauty Formulas",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "<h1>Beauty Formulas Pasta Do Zębów Gentle Whitening </h1><h1>Beauty Formulas Sensitive Gentle Whitening Pasta do zębów wybielająca 100ml</h1> <p>Specjalna formuła pasty z kojącym a",
+        "category": "Beauty"
+      },
+      {
+        "title": "La Roche-Posay Effaclar Mat Daily Face Moisturizer For Oily Skin 1.35 Oz",
+        "brand": "La Roche-Posay",
+        "advertiser": "eCosmetics.com",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "La Roche-Posay's Effaclar Mat Daily Face Moisturizer For Oily Skin Delivers A Refreshed, Naturally Matte Complexion. Utilizing Sebulyse Technology, It Manages Shine And Reduces The",
+        "category": "Beauty"
+      },
+      {
+        "title": "UFO™ 2 Black",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Going to a spa can be lovely. It can also be expensive, and time-consuming. Featuring a combo of 5 of the most popular spa treatments in one device, UFO™ 2 leaves your skin rejuven",
+        "category": "Beauty"
+      },
+      {
+        "title": "ETUDE Fixing Tint 14 Rose Lilac",
+        "brand": "ETUDE",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Trending Lip Stain, Fixing Tint. Hydro-Matte Lip Stain with Weightless, Lasting Wear",
+        "category": "Beauty"
+      },
+      {
+        "title": "ILLIYOON Ceramide Ato Lotion 350ML*2 (Double)",
+        "brand": "ILLIYOON",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Mild moisturizing lotion which strengthens skin moisture barrier and provides soothing effects",
+        "category": "Beauty"
+      },
+      {
+        "title": "BEAR™ 2 Evergreen",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "The only anti-aging device to feature 4 revolutionary types of microcurrent and Anti-Shock System™, BEAR™ 2 is designed to lift, firm and tone the face and neck - for a tighter and",
+        "category": "Beauty"
+      },
+      {
+        "title": "Fluff Face Roller Roller do masażu twarzy Ametyst",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "<h1>Fluff Roller do masażu twarzy Ametyst</h1><p>Masaż twarzy to, znany od wieków w kulturach wschodnich, sposób na młody wygląd. Produkty do masażu na bazie kamieni półszlachetnyc",
+        "category": "Beauty"
+      },
+      {
+        "title": "[Exclusive] ILLIYOON Ceramide Ato Lotion & Cream Duo(350ml/68ml*2/200ml)",
+        "brand": "ILLIYOON",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Mild moisturizing lotion which strengthens skin moisture barrier and provides soothing effects",
+        "category": "Beauty"
+      },
+      {
+        "title": "L'oreal Paris Revitalift Anti-Wrinkle + Firming Face & Neck Cream 1.7 Oz",
+        "brand": "L'Oreal Paris",
+        "advertiser": "eCosmetics.com",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "L'oreal's Revitalift Anti-Wrinkle + Firming Face & Neck Cream Turns Back The Clock With Its Dermatologist-Tested Blend. Featuring The Powerful Duo Of Pro-Retinol A And Centella Asi",
+        "category": "Beauty"
+      },
+      {
+        "title": "LUNA™ 4 go Pistachio",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Compact &amp; lightweight, LUNA™ 4 go offers a deep in-pore cleanse and firming massage on-the-go. Clinically proven to remove 99% of dirt, oil, and makeup residue - giving you a r",
+        "category": "Beauty"
+      },
+      {
+        "title": "Fluff Face Roller do masażu twarzy Biały Jadeit",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "<h1>Fluff Roller do masażu twarzy Biały Jadeit</h1><p>Masaż twarzy to, znany od wieków w kulturach wschodnich, sposób na młody wygląd. Produkty do masażu na bazie kamieni półszlach",
+        "category": "Beauty"
+      },
+      {
+        "title": "ETUDE Fixing Tint 13 Melange Rose",
+        "brand": "ETUDE",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Trending Lip Stain, Fixing Tint. Hydro-Matte Lip Stain with Weightless, Lasting Wear",
+        "category": "Beauty"
+      },
+      {
+        "title": "LUNA™ 3 for Sensitive Skin",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "2-in-1 cleansing and firming. Powered by T-Sonic™ pulsations. Perfectly tailored to your skin. The iconic LUNA™ 3 is made of velvety soft silicone that is bacteria-resistant, and 3",
+        "category": "Beauty"
+      },
+      {
+        "title": "Fluff Face Roller do masażu twarzy Różowy Kwarc",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "<h1>Fluff Roller do masażu twarzy Różowy Kwarc</h1><p>Masaż twarzy to, znany od wieków w kulturach wschodnich, sposób na młody wygląd. Produkty do masażu na bazie kamieni półszlach",
+        "category": "Beauty"
+      },
+      {
+        "title": "ETUDE Ginger Sugar Overnight Lip Mask 23g",
+        "brand": "ETUDE",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "- Ginger + Orange Oil PHelps supply energy to the skin and relaxes the body and mind - Sugar + Shea Butter Gently cares for dead skin cells and forms a moisturizing film around the",
+        "category": "Beauty"
+      },
+      {
+        "title": "LUNA™ play smart 2 Lemon Squeezy",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Experience the world’s most intelligent facial cleansing device! Made of ultra-soft, bacteria-resistant silicone that is 35x more hygienic than nylon bristles. 24k gold skin sensor",
+        "category": "Beauty"
+      },
+      {
+        "title": "American Beauty (DVD)",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "<h1>American Beauty (Złota Kolekcja Hollywood 03) (booklet) [DVD]</h1><h2>American Beauty</h2><p><b>Seria:</b> Złota Kolekcja Hollywood</p><p><b>Kraj:</b> USA</p><p><b>Rok produkcj",
+        "category": "Beauty"
+      },
+      {
+        "title": "LUNA™ play smart 2 Midnight Magic",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Experience the world’s most intelligent facial cleansing device! Made of ultra-soft, bacteria-resistant silicone that is 35x more hygienic than nylon bristles. 24k gold skin sensor",
+        "category": "Beauty"
+      },
+      {
+        "title": "ETUDE Lip & Eye Remover 100ML",
+        "brand": "ETUDE",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Over 3.2 Million Sold* Point Makeup Remover That Stays True to the Basics! *Cumulative online and offline sales figures since 2016 - Easily Removes Pigmented Makeup! Gently and tho",
+        "category": "Beauty"
+      },
+      {
+        "title": "peripera - Ink Pocket Shadow Palette (Soda Cafe Version) - 1.6g x 3, 1.3g x 1 - 06 Signature is Mute",
+        "brand": "peripera",
         "advertiser": "Stylevana Affiliate Program",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Beauty",
-        "description": "SKIN1004 - Madagascar Centella PDRN 1.5 Cream - 30ml (2ea) Set",
+        "description": "La paleta de cuatro colores incluye base, brillo, sombreado y colores puntuales. Mezcla y combina para adaptarse a tu estado de ánimo. El polvo fino se adhiere suavemente para una ",
+        "category": "Beauty"
+      },
+      {
+        "title": "LUNA™ play plus 2 Minty Cool!",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Combining ultra-hygienic silicone and 8,000 T-Sonic™ pulsations per minute, this tiny but mighty device removes up to 99% of dirt, oil, sweat, and makeup residue in just 1 minute. ",
+        "category": "Beauty"
+      },
+      {
+        "title": "ETUDE Fixing Tint 06 Soft Walnut",
+        "brand": "ETUDE",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Trending Lip Stain, Fixing Tint. Hydro-Matte Lip Stain with Weightless, Lasting Wear",
+        "category": "Beauty"
+      },
+      {
+        "title": "peripera - All Take Mood Like Palette - 3.5g X 1, 1.5g X 2, 0.8g X 7, 0.6g X 1 - 01 Prestige Pink",
+        "brand": "peripera",
+        "advertiser": "Stylevana Affiliate Program",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Una paleta de sombras de ojos multipropósito que consta de tonos complementarios para crear una apariencia personalizable.",
+        "category": "Beauty"
+      },
+      {
+        "title": "LUNA™ 4 Combination Skin",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Are you ready to experience the gentlest and most effective cleanse of your life? LUNA™ 4 removes 99% of dirt, oil and makeup residue while promoting circulation, lymphatic drainag",
+        "category": "Beauty"
+      },
+      {
+        "title": "ETUDE Fixing Tint 11 Rose Blending",
+        "brand": "ETUDE",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Trending Lip Stain, Fixing Tint. Hydro-Matte Lip Stain with Weightless, Lasting Wear",
+        "category": "Beauty"
+      },
+      {
+        "title": "Strivectin Re-Quench Water Cream Hyaluronic + Electrolyte Moisturizer Face Moisturizer 1.7 Oz",
+        "brand": "StriVectin",
+        "advertiser": "eCosmetics.com",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Ecosmetics Is An Authorized Retailer Of Strivectin Discover High-Performance, Oil-Free Hydration Two Powerful Hydrators Combine In One Lightweight, Oil-Free Water Cream Moisturizer",
+        "category": "Beauty"
+      },
+      {
+        "title": "LUNA™ play smart 2 Cherry Up",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Experience the world’s most intelligent facial cleansing device! Made of ultra-soft, bacteria-resistant silicone that is 35x more hygienic than nylon bristles. 24k gold skin sensor",
+        "category": "Beauty"
+      },
+      {
+        "title": "Recepta na sukces w biznesie beauty Klaudia Krab",
+        "brand": "OSM Consult",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "<h2>Recepta na sukces w biznesie beauty - Klaudia Krabes-Czarnacka</h2>\n<p>Wydawnictwo: Do It Now</p>\n<p><b>Dzięki tej książce dowiesz się jak:</b></p> \n<p>- zbudować zyskowny bizn",
+        "category": "Beauty"
+      },
+      {
+        "title": "IOPE UV Shield Tone Up Sun 50ML",
+        "brand": "IOPE",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "IOPE High-performance anti-aging skincare sunscreen",
+        "category": "Beauty"
+      },
+      {
+        "title": "Pyunkang Yul - 1/3 Cotton Pad - 160pcs",
+        "brand": "Pyunkang Yul",
+        "advertiser": "Stylevana Affiliate Program",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "The beauty pad helps save your toner by preventing the pads to absorb excessive toner.Perfect for applying liquid skincare products.Material: sponge pulp",
+        "category": "Beauty"
+      },
+      {
+        "title": "LUNA™ 5 LED",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "The Swedish device that turns every cleanse into a facial. While T-Sonic™ pulsations cleanse - clinically proven to remove 99% of dirt, oil &amp; makeup residue - your skin bathes ",
+        "category": "Beauty"
+      },
+      {
+        "title": "Sesderma Sensyses Cleanser Ros Płyn do demakijażu oczyszczania skóry 200 ml",
+        "brand": "sesderma",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "<p><b>SESDERMA Sensyses Cleanser Ros - Płyn do demakijażu, 200 ml</b></p><p><b>Wskazania:</b></p><p>Wskazany w oczyszczaniu skóry wrażliwej skłonnej do zaczerwienień.</p><p><b>Właś",
+        "category": "Beauty"
+      },
+      {
+        "title": "[10ea SET] INNISFREE ENERGY MASK ROSE",
+        "brand": "innisfree",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Mild daily sheet mask filled with the freshness of the ingredients intact For immediate hydration of tired skin. To hydrate and soothe skin that has fluctuating conditions. For ski",
+        "category": "Beauty"
+      },
+      {
+        "title": "unicharm - Silcot 1/3 Cotton Pads - 32PCS",
+        "brand": "unicharm",
+        "advertiser": "Stylevana Affiliate Program",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "The puff is covered with a double-layer structure sheet, with super-fine long fibers (",
+        "category": "Beauty"
+      },
+      {
+        "title": "INNISFREE ENERGY MASK GREEN TEA",
+        "brand": "innisfree",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Mild daily sheet mask filled with the freshness of the ingredients intact For immediate hydration of tired skin. To hydrate and soothe skin that has fluctuating conditions. For ski",
+        "category": "Beauty"
+      },
+      {
+        "title": "Esthetic House - CP-1 3 Seconds Hair Ringer (Hair Fill-Up Ampoule) - 170ml",
+        "brand": "Esthetic House",
+        "advertiser": "Stylevana Affiliate Program",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "*Cuidado en el hogar: ¡Tratamiento de salón profesional en el hogar! * All-Hair Mask-In-One CP-1 Relleno de cabello de 3 segundos *Tecnología de autocalentamiento: la solución de t",
+        "category": "Beauty"
+      },
+      {
+        "title": "Ahava Deadsea Osmoter Concentrate Supreme Hydration Cream Face Moisturizer 1.7 Oz",
+        "brand": "AHAVA",
+        "advertiser": "eCosmetics.com",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Ecosmetics Is An Authorized Retailer Of Ahava This Innovative Cream Is Based On Ahava's Exclusively Patented Dsocâ¢ Technology: A Triple Concentration Of Osmoterâ¢, Our Signature",
+        "category": "Beauty"
+      },
+      {
+        "title": "LUNA™ 3 plus for Normal Skin",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Indulge your skin in a spa-worthy heated facial cleanse and massage, from the comfort of home. Expertly engineered with T-Sonic™ pulsations, and velvety soft silicone that is bacte",
+        "category": "Beauty"
+      },
+      {
+        "title": "Baxter Of California Super Shape Skin Recharge Cream Face Moisturizer 1.7 Oz",
+        "brand": "Baxter Of California",
+        "advertiser": "eCosmetics.com",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Ecosmetics Is An Authorized Retailer Of Baxter Of California The New Must-Have Anti-Aging Cream For Men. This Relaunch Of Baxter Of California's Original Star Product Combines Age-",
+        "category": "Beauty"
+      },
+      {
+        "title": "HERA Rouge Classy 47 MAUVE CHIC",
+        "brand": "HERA",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "New classic lipstick that effortlessly but delicately glides over the lips, presenting sophisticated colors and luxurious glow.",
+        "category": "Beauty"
+      },
+      {
+        "title": "Dynamising Water - Clarins Perfumed Care Water Spray 100 ml",
+        "brand": "Clarins",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Eau De Soin Parfumée Spray 100 ml : Clarins Eau Dynamisante - Clarins brand perfumes and colognes for women and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "BEAR™ 2 Body Bundle",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Unveil your most sculpted self with this anti-cellulite duo: BEAR™ 2 body and SUPERCHARGED™ Firming Body Serum. BEAR™ 2 body tones and firms skin to help smooth away the look of di",
+        "category": "Beauty"
+      },
+      {
+        "title": "HERA Rouge Classy 479 CITY BROWN",
+        "brand": "HERA",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "New classic lipstick that effortlessly but delicately glides over the lips, presenting sophisticated colors and luxurious glow.",
+        "category": "Beauty"
+      },
+      {
+        "title": "FAQ™ Silicone Cleaning Spray",
+        "brand": "FAQSwiss",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Created expressly for FAQ™’s silicone devices, this cleaning spray provides an extra element of hygiene to your skincare routine. Completely free of alcohol and parabens, FAQ™ Sili",
+        "category": "Beauty"
+      },
+      {
+        "title": "ETUDE Cloud Filter Cushion Special Set 15g + 5g #19 Porcelain Cloud Cushion",
+        "brand": "ETUDE",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Unbeatable Brightness of Cloud Filter Cushion The color master, ETUDE's extraordinary NEW shades With Blue cover power, it looks like you've used a filter -Flawessly! Unrivaled Lig",
+        "category": "Beauty"
+      },
+      {
+        "title": "Clinique Superdefense Night Recovery Moisturizer - Very Dry To Dry Combination Skin 1.7 Oz",
+        "brand": "Clinique",
+        "advertiser": "eCosmetics.com",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Clinique's Superdefense Night Recovery Moisturizer - Very Dry To Dry Combination Skin Nurtures And Renews The Skin During Sleep. This Lightweight Night Cream Delivers Intense Hydra",
+        "category": "Beauty"
+      },
+      {
+        "title": "LUNA™ 4 mini Edition",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "The Swedish device that turned facial cleansing into a 1-minute ritual, surrounded by the 11 formulas it was made to prep skin for. LUNA™ 4 mini clears away 99% of dirt, oil &amp; ",
+        "category": "Beauty"
+      },
+      {
+        "title": "HERA Rouge Classy 224 LADY CORAL",
+        "brand": "HERA",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "New classic lipstick that effortlessly but delicately glides over the lips, presenting sophisticated colors and luxurious glow.",
+        "category": "Beauty"
+      },
+      {
+        "title": "[Deal] Pyunkang Yul  - 1/3 Cotton Pad 160pcs - 160pc",
+        "brand": "Pyunkang Yul",
+        "advertiser": "Stylevana Affiliate Program",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "[Deal] Pyunkang Yul  - 1/3 Cotton Pad 160pcs - 160pc",
+        "category": "Beauty"
+      },
+      {
+        "title": "FAQ™ 221",
+        "brand": "FAQSwiss",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Your hands are the biggest culprit when it comes to giving away your age. This ultra-lightweight and wireless hand mask features 8 different wavelengths of LED light, including red",
+        "category": "Beauty"
+      },
+      {
+        "title": "AYUNCHE Pro the Bond Enhancer 100ml",
+        "brand": "AYUNCHE",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "At-home pre-shampoo treatment for severely damaged hair. \r\nEnhancer-Shampoo-Mask routine provides an added coating effect that protects hair and manages it even after coloring, per",
+        "category": "Beauty"
+      },
+      {
+        "title": "Ptisenbon - Tartine Et Chocolat Spray Eau De Senteur 100 ml",
+        "brand": "Tartine Et Chocolat",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Eau De Senteur Spray 100 ml : Tartine Et Chocolat Ptisenbon - Perfumes and colognes for women from the Tartine Et Chocolat brand and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Sisley Paris Neck Cream The Enriched Formula 1.6 Oz",
+        "brand": "Sisley Paris",
+        "advertiser": "eCosmetics.com",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Sisley Paris's Neck Cream The Enriched Formula Provides Exceptional Anti-Aging Care For The Delicate Neck Area. It Delivers An Immediate Tightening Effect And Offers Lasting Firmne",
+        "category": "Beauty"
+      },
+      {
+        "title": "Sulwhasoo Overnight Vitalizing Mask New PI 120ML",
+        "brand": "Sulwhasoo",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Nourishing/Radiance Care Sleeping Mask The Korean traditional herbal sleeping mask that supplies moisture and nourishment for skin to restore its natural radiance on the next day T",
+        "category": "Beauty"
+      },
+      {
+        "title": "Pyunkang Yul 1/3 Cotton Pad 160pcs (10ea) Set",
+        "brand": "Pyunkang Yul",
+        "advertiser": "Stylevana Affiliate Program",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Pyunkang Yul 1/3 Cotton Pad 160pcs (10ea) Set",
+        "category": "Beauty"
+      },
+      {
+        "title": "UFO™ 3 Pearl Pink",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Experience supple, smooth, and radiant skin every single day. This heating and cooling face mask device with full-spectrum LED, including red LED light therapy, deeply hydrates, ma",
+        "category": "Beauty"
+      },
+      {
+        "title": "[10ea SET] INNISFREE ENERGY MASK ACAI BERRY",
+        "brand": "innisfree",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Mild daily sheet mask filled with the freshness of the ingredients intact For immediate hydration of tired skin. To hydrate and soothe skin that has fluctuating conditions. For ski",
+        "category": "Beauty"
+      },
+      {
+        "title": "Pyunkang Yul 1/3 Cotton Pad 160pcs (6ea) Set",
+        "brand": "Pyunkang Yul",
+        "advertiser": "Stylevana Affiliate Program",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Pyunkang Yul 1/3 Cotton Pad 160pcs (6ea) Set",
+        "category": "Beauty"
+      },
+      {
+        "title": "Sisley Paris Velvet Nourishing Cream Face Moisturizer 1.6 Oz",
+        "brand": "Sisley Paris",
+        "advertiser": "eCosmetics.com",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Sisley Paris's Velvet Nourishing Cream Brings Deep Hydration And Soothing Care To Very Dry-To-Dry Skin Types. With Saffron Flowers And A Blend Of Oils Rich In Omega 6, 7, And 9, It",
+        "category": "Beauty"
+      },
+      {
+        "title": "LUNA™ 4 plus Normal Skin",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Introducing the only facial cleansing device with clinical-grade anti-aging treatments – targeted microcurrent, NIR &amp; red LED light therapy. Indulge your skin in a gentle heate",
+        "category": "Beauty"
+      },
+      {
+        "title": "Pyunkang Yul 1/3 Cotton Pad 160pcs (3ea) Set",
+        "brand": "Pyunkang Yul",
+        "advertiser": "Stylevana Affiliate Program",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Pyunkang Yul 1/3 Cotton Pad 160pcs (3ea) Set",
+        "category": "Beauty"
+      },
+      {
+        "title": "Ahava Mineral Mud Clearing Facial Mask 1.7 Oz",
+        "brand": "AHAVA",
+        "advertiser": "eCosmetics.com",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "Ecosmetics Is An Authorized Retailer Of Ahava Ideal For Oily Skin, This Skin-Loving Mask Is Based On Osmoterâ¢, Our Signature Blend Of Dead Sea Minerals And The World-Famous Dead ",
+        "category": "Beauty"
+      },
+      {
+        "title": "UFO™ mini Fuchsia",
+        "brand": "FOREO",
+        "advertiser": "Foreo",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "UFO™ mini is the perfect at-home beauty device that will transform your complexion in two minutes or less. Supporting the majority of UFO™ functions, UFO™ mini features LED Light T",
+        "category": "Beauty"
+      },
+      {
+        "title": "AMORE SEONGSU Brush 06_Eye Shawdow Angle Brush",
+        "brand": "AMORE SEONGSU",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Beauty",
+        "description": "An anti-aging wrinkle serum that offers a definite wrinkle care effect of the high-content retinol ingredient",
         "category": "Beauty"
       }
     ]
@@ -14518,7 +14518,7 @@
     }
   },
   "focusedProductCoverage": {
-    "televisions": 60,
+    "televisions": 61,
     "smartphones": 64,
     "playstationConsoles": 95,
     "gamingConsoles": 179,
