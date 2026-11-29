@@ -7,6 +7,8 @@ const cases = [
   // Brand/model words are weak evidence: classify by what the product actually is.
   // Wigs and extensions follow the explicit Beauty > Hair Care browse taxonomy.
   ["BRUNO MARC CrossFlex Lite Polish Men's Non Slip Smart Casual Oxfords", "Fashion"],
+  ["DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps", "Fashion"],
+  ["DREAM PAIRS Classic Chelsea Ankle Booties", "Fashion"],
   ["Anker Nano Power Bank (5K, MagGo, Slim) Sky Blue", "Electronics"],
   ["Espoir Fresh Setting Powder", "Beauty"],
   ["OSULLOC Samdayeon Original Milk Tea (10 sticks)", "Food & Grocery"],
@@ -147,6 +149,15 @@ const cases = [
   ["Palmers Hair Food Formula", "Beauty", { advertiser: { name: "eCosmetics.com" } }],
   ["NuFace Trinity Pro Facial Toning Kit", "Beauty"],
   ["Glamnetic Handheld UV LED Lamp", "Beauty"],
+  ["Givenchy Black T-Shirt Photographic Negative Cotton - S", "Fashion", { advertiser: { name: "eCosmetics.com" } }],
+  ["Givenchy Black Hoodie Photographic Negative Fleece", "Fashion", { advertiser: { name: "eCosmetics.com" } }],
+  ["Pavise UV Camera", "Beauty"],
+  ["Trailer Wiring Harness", "Automotive"],
+  ["Rexing 48A Tesla Extension Cord", "Automotive"],
+  ["Rexing J1772 32A Extension Cable", "Automotive"],
+  ["Rexing NACS to CCS Adapter for EVs", "Automotive"],
+  ["Innisfree Special Care Mask-Foot", "Beauty"],
+  ["Cool Water Game - Davidoff Desodorante 75 ml", "Beauty"],
   ["Millefiori Icon Classic Car Air Freshener", "Automotive"],
   ["Voluspa 3 Wick Decorative Tin Candle | Gardenia Colonia 12Oz", "Home & Living"],
   ["Acqua Di Parma Luce Di Colonia Diffuser - 6Oz", "Home & Living"],
@@ -506,6 +517,7 @@ assert.equal(subcategoryFor("Office & Technology", { title: "Abelssoft AntiLogge
 
 
 const subcategoryCases = [
+  ["Fashion", "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps", "Shoes > Heels"],
   ["Gaming", "PlayStation 5 Slim Console", "Consoles > PlayStation"],
   ["Gaming", "Xbox Series X Console", "Consoles > Xbox"],
   ["Electronics", "Anker Nano Power Bank (5K, MagGo, Slim) Sky Blue", "Phones & Tablets > Power Banks & Portable Chargers"],
