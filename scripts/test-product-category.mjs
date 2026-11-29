@@ -795,8 +795,8 @@ const subcategoryCases = [
   ["Luxury & Prestige", "Original Oil Painting by Collector", "Fine Art & Collectibles > Original Paintings"]
 ];
 const subcategoryFailures = [];
-for (const [category, title, expected] of subcategoryCases) {
-  const actual = subcategoryFor(category, { title, englishTitle: title });
+for (const [category, title, expected, context = {}] of subcategoryCases) {
+  const actual = subcategoryFor(category, { title, englishTitle: title, ...context });
   if (actual !== expected) subcategoryFailures.push({ category, title, expected, actual });
   assert.equal(treeHasPath(category, expected), true, "Missing browse-tree path: " + category + " > " + expected + " (" + title + ")");
 }
