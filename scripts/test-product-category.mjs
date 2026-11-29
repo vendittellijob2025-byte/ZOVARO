@@ -7,6 +7,8 @@ const cases = [
   // Brand/model words are weak evidence: classify by what the product actually is.
   // Wigs and extensions follow the explicit Beauty > Hair Care browse taxonomy.
   ["BRUNO MARC CrossFlex Lite Polish Men's Non Slip Smart Casual Oxfords", "Fashion"],
+  ["DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps", "Fashion"],
+  ["DREAM PAIRS Classic Chelsea Ankle Booties", "Fashion"],
   ["Anker Nano Power Bank (5K, MagGo, Slim) Sky Blue", "Electronics"],
   ["Espoir Fresh Setting Powder", "Beauty"],
   ["OSULLOC Samdayeon Original Milk Tea (10 sticks)", "Food & Grocery"],
