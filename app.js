@@ -4,6 +4,7 @@ const $$ = s => [...document.querySelectorAll(s)];
 
 const PRODUCT_PAGE_SIZE = 36;
 let activeResults = [];
+let sourceResults = [];
 let activeResultsPage = 1;
 let activeResultsTitle = "Popular Discoveries";
 let activeResultsMeta = "";
@@ -655,7 +656,7 @@ const catalogSortControl = $("#sortSelect");
 if (catalogSortControl && !catalogSortControl.dataset.bound) {
   catalogSortControl.addEventListener("change", () => {
     activeSortMode = catalogSortControl.value || "default";
-    activeResults = sortCatalogProducts(activeResults, activeSortMode);
+    activeResults = sortCatalogProducts(sourceResults, activeSortMode);
     activeResultsPage = 1;
     renderResultPage(false);
   });
@@ -714,13 +715,13 @@ function showResults(
   title = "Popular Discoveries",
   meta = ""
 ) {
-  activeResults = Array.isArray(items) ? items : [];
+  sourceResults = Array.isArray(items) ? [...items] : [];
   activeResultsPage = 1;
   activeResultsTitle = title;
   activeResultsMeta = meta;
   const sortControl = $("#sortSelect");
   activeSortMode = sortControl?.value || "default";
-  activeResults = sortCatalogProducts(activeResults, activeSortMode);
+  activeResults = sortCatalogProducts(sourceResults, activeSortMode);
 
   const resultsTitle = $("#resultsTitle");
   if (resultsTitle) resultsTitle.textContent = activeResultsTitle;
