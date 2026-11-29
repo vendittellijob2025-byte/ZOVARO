@@ -1183,8 +1183,14 @@ footer{
 /* Compact, clean category cards: image behind a readable category name */
 #categoryGrid.shop-categories{
   display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
+  grid-template-columns:repeat(5,minmax(0,1fr));
   gap:12px;
+}
+@media(max-width:1100px){
+  #categoryGrid.shop-categories{grid-template-columns:repeat(4,minmax(0,1fr));}
+}
+@media(max-width:900px){
+  #categoryGrid.shop-categories{grid-template-columns:repeat(3,minmax(0,1fr));}
 }
 #categoryGrid button.category{
   position:relative;
@@ -1238,12 +1244,8 @@ footer{
   text-shadow:0 1px 5px rgba(0,0,0,.65);
 }
 #categoryGrid button.category:hover .category-image{transform:scale(1.025);}
-#categoryGrid .category-node{display:flex;flex-direction:column;gap:7px;min-width:0;}
+#categoryGrid .category-node{display:flex;flex-direction:column;gap:0;min-width:0;}
 #categoryGrid .category-node>.category{width:100%;}
-#categoryGrid .category-browse{align-self:flex-start;border:0;background:transparent;color:#70dfff;font-size:11px;font-weight:700;padding:3px 5px;cursor:pointer;text-align:left;}
-#categoryGrid .category-browse:hover{color:#fff;text-decoration:underline;}
-#categoryGrid .category-products{align-self:flex-start;border:0;background:transparent;color:#d9f1ff;font-size:11px;font-weight:700;padding:3px 5px;cursor:pointer;text-align:left;}
-#categoryGrid .category-products:hover{color:#fff;text-decoration:underline;}
 @media(max-width:760px){
   #categoryGrid.shop-categories{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
   #categoryGrid button.category{height:104px;min-height:104px;padding:11px 12px;}
@@ -1448,7 +1450,7 @@ footer{
 html,body{width:100%;max-width:100%;overflow-x:clip;}
 .page,.view,#buyProductsView,#categoryGrid{width:100%;max-width:100%;min-width:0;}
 .page{padding-left:clamp(12px,3.5vw,18px);padding-right:clamp(12px,3.5vw,18px);}
-#categoryGrid.shop-categories{width:100%;min-width:0;grid-template-columns:repeat(4,minmax(0,1fr));}
+#categoryGrid.shop-categories{width:100%;min-width:0;}
 #categoryGrid .category-node{width:100%;max-width:100%;min-width:0;}
 #categoryGrid button.category,#categoryGrid button.category-back{width:100%;max-width:100%;min-width:0;}
 #categoryGrid .category-count{max-width:100%;overflow-wrap:anywhere;}
@@ -1460,7 +1462,6 @@ html,body{width:100%;max-width:100%;overflow-x:clip;}
   #categoryGrid .category-node{min-width:0;}
   #categoryGrid button.category{height:clamp(88px,25vw,112px);min-height:clamp(88px,25vw,112px);padding:10px;overflow:hidden;}
   #categoryGrid button.category strong{font-size:clamp(12px,3.5vw,15px);line-height:1.15;overflow-wrap:anywhere;}
-  #categoryGrid .category-products,#categoryGrid .category-browse{max-width:100%;white-space:normal;overflow-wrap:anywhere;}
   .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;}
   .product-info{padding:10px;}
 }
@@ -1867,15 +1868,15 @@ html,body{width:100%;max-width:100%;overflow-x:clip;}
       </option>
 
       <option value="price-asc">
-        Price: Low to High
+        Price: Low to High (grouped by currency)
       </option>
 
       <option value="price-desc">
-        Price: High to Low
+        Price: High to Low (grouped by currency)
       </option>
 
       <option value="discount-desc">
-        Biggest Discount
+        Biggest Discount First
       </option>
 
     </select>
@@ -2999,6 +3000,10 @@ document
   <span class="zv-ad-kicker">ZOVARO WORLDWIDE · ADVERTISING SERVICE</span>
   <h2 id="zvAdTitle">Promote your business worldwide.</h2>
   <p class="zv-ad-copy">Promote products, services, shops, restaurants, professional activities, property sales and rentals through ZOVARO Worldwide. Choose a monthly or annual advertising plan and send us your request. We will review the content, campaign details and publication arrangements with you.</p>
+  <ul class="zv-ad-copy zv-ad-inclusions">
+    <li>One promotional video publication every day across ZOVARO's TikTok and Instagram channels.</li>
+    <li>One advertising banner on the ZOVARO website.</li>
+  </ul>
   <div class="zv-ad-plans" aria-label="Advertising prices">
     <div class="zv-ad-plan"><strong>US$9.99</strong><span>Per month · monthly plan</span></div>
     <div class="zv-ad-plan"><strong>US$99.00</strong><span>12 months · paid once</span></div>
