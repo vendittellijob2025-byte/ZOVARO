@@ -533,6 +533,23 @@ assert.equal(subcategoryFor("Office & Technology", { title: "Abelssoft AntiLogge
 
 
 const subcategoryCases = [
+  ["Beauty", "White Diamonds - Elizabeth Taylor Cajas de regalo 100 ML", "Fragrances & Perfumes", { advertiserName: "Sobelia" }],
+  ["Beauty", "Inspire - Christina Aguilera Aceite, loción y crema corporales 200 ml", "Bath & Body", { advertiserName: "Sobelia" }],
+  ["Beauty", "INNISFREE No-Sebum Moisture Powder", "Makeup > Face Makeup"],
+  ["Beauty", "INNISFREE Retinol Cica Repair Ampoule 30ML", "Skincare > Serums & Essences"],
+  ["Beauty", "AYUNCHE Airy Veil Curl Volume Fixer 150ml", "Hair Care > Hair Care Products"],
+  ["Books & Media", "Historia Powszechna Wiek XIX Andrzej Chwalba", "Books"],
+  ["Books & Media", "Toy Story 4 (DVD) Disney Pixar", "Movies & TV > DVD"],
+  ["Sports", "Wędka Ryobi Arctica cast 1,83 m 12-30g Pike", "Fishing > Fishing Rods"],
+  ["Tools & DIY", "Makita Młot Udarowy HR5202C", "Power Tools"],
+  ["Electronics", "Soundcore Work Adjustable Wearable Bracelet for soundcore Work AI Voice Recorder", "Audio > Audio Accessories"],
+  ["Automotive", "Rexing Installation Service", "Vehicle Electronics > Dash Cameras"],
+  ["Automotive", "FRP Spring Seat Upgrade Kit", "Motorcycles, Accessories & Parts"],
+  ["Fashion", "BRUNO MARC Men s Comfortable Flip Flops", "Shoes > Sandals"],
+  ["Toys & Games", "1:22,5 Tor łukowy 15 st. skala G Piko G-R5 35215", "Model Kits"],
+  ["Industrial & Scientific", "HP ASA 1,75mm Filament 1KG - Schwarz", "3D Printing & Additive Manufacturing > 3D Printer Filament"],
+  ["Industrial & Scientific", "Tablero de Bambú Natural de 8x8x1/8'' (10PCS)", "3D Printing & Additive Manufacturing > Laser Engraving Materials"],
+
   ["Fashion", "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps", "Shoes > Heels"],
   ["Gaming", "PlayStation 5 Slim Console", "Consoles > PlayStation"],
   ["Gaming", "Xbox Series X Console", "Consoles > Xbox"],
