@@ -260,7 +260,7 @@ const cases = [
   ["Rexing NACS to CCS Adapter for EVs", "Automotive"],
   ["Innisfree Special Care Mask-Foot", "Beauty"],
   ["Cool Water Game - Davidoff Desodorante 75 ml", "Beauty"],
-  ["Millefiori Icon Classic Car Air Freshener", "Automotive"],
+  ["Millefiori Icon Classic Car Air Freshener", "Automotive"],,
   ["Voluspa 3 Wick Decorative Tin Candle | Gardenia Colonia 12Oz", "Home & Living"],
   ["Acqua Di Parma Luce Di Colonia Diffuser - 6Oz", "Home & Living"],
   ["Brocchi Travel Toiletry Bag | Black", "Fashion"],
@@ -989,7 +989,7 @@ const subcategoryCases = [
   ["Luxury & Prestige", "Private Jet Charter", "Yacht & Aviation Charter > Private Jets & Business Aviation"],
   ["Luxury & Prestige", "Luxury Villa for Sale", "Exclusive Villas & Real Estate > Luxury Villas for Sale"],
   ["Luxury & Prestige", "Luxury Villa for Rent", "Luxury Stays & Property Rentals > Luxury Villas & Chalets for Rent"],
-  ["Luxury & Prestige", "Original Oil Painting by Collector", "Fine Art & Collectibles > Original Paintings"]
+  ["Luxury & Prestige", "Original Oil Painting by Collector", "Fine Art & Collectibles > Original Paintings"],
 
   ["Sports", "Koszyk zanetowy do dalekich rzutow 40g, rakieta", "Fishing > Fishing Tackle"],
   ["Sports", "Spokey Koszulka do biegania termiczna Becool 60", "Sports Apparel > Sports Clothing"],
