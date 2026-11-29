@@ -604,13 +604,17 @@ assert.equal(categoryFor({ name: "General Retailer" }, { title: "Etui na Ramię 
 assert.equal(categoryFor({ name: "General Retailer" }, { title: "BRUNO MARC CrossFlex Lite Polish Men’s Non Slip Smart Casual Oxfords" }), "Fashion");
 console.log("Product primary-category and hierarchy tests passed (" + (cases.length + 3 + autoCases.length * 2 + departmentCases.length * 2) + " checks).");
 
-assert.equal(visualCategoryOverride({status:"possible_mismatch",visualAction:"reclassify",detectedCategory:"Beauty",confidence:0.62,margin:0.21},{title:"Mystery Product 123",advertiserName:"General Retailer",sourceCategory:"Other"}),"Beauty");
+assert.equal(visualCategoryOverride({status:"possible_mismatch",visualAction:"reclassify",detectedCategory:"Beauty",confidence:0.84,margin:0.25},{title:"Mystery Product 123",advertiserName:"General Retailer",sourceCategory:"Other"}),"Beauty");
+assert.equal(visualCategoryOverride({status:"possible_mismatch",visualAction:"reclassify",detectedCategory:"Beauty",confidence:0.79,margin:0.30},{title:"Mystery Product 123",advertiserName:"General Retailer",sourceCategory:"Other"}),null);
+assert.equal(visualCategoryOverride({status:"possible_mismatch",visualAction:"reclassify",detectedCategory:"Beauty",confidence:0.90,margin:0.19},{title:"Mystery Product 123",advertiserName:"General Retailer",sourceCategory:"Other"}),null);
 assert.equal(visualCategoryOverride({status:"possible_mismatch",visualAction:"reclassify",detectedCategory:"Toys & Games",confidence:0.95,margin:0.50},{title:"Be. Professional Flat Iron",advertiserName:"eCosmetics.com",sourceCategory:"Toys & Games"}),null);
 assert.equal(visualCategoryOverride({status:"possible_mismatch",visualAction:"reclassify",detectedCategory:"Beauty",confidence:0.95,margin:0.50},{title:"[US Only] $100 OFF Coupon",advertiserName:"UNice"}),null);
 assert.equal(visualCategoryOverride({status:"possible_mismatch",visualAction:"review",detectedCategory:"Beauty",confidence:0.62,margin:0.21},{title:"Mystery Product 123",advertiserName:"General Retailer"}),null);
 assert.equal(visualCategoryOverride({status:"possible_mismatch",visualAction:"reclassify",detectedCategory:"Beauty",confidence:0.30,margin:0.03},{title:"Mystery Product 123",advertiserName:"General Retailer"}),null);
 assert.equal(visualSubcategoryOverride({detectedCategory:"Beauty",visualSubcategoryAction:"apply",visualSubcategoryPath:"Makeup > Lip Makeup",visualSubcategoryConfidence:0.71,visualSubcategoryMargin:0.42},"Beauty"),"Makeup > Lip Makeup");
 assert.equal(visualSubcategoryOverride({detectedCategory:"Beauty",visualSubcategoryAction:"apply",visualSubcategoryPath:"Makeup > Lip Makeup",visualSubcategoryConfidence:0.71,visualSubcategoryMargin:0.42},"Fashion"),null);
+assert.equal(visualSubcategoryOverride({detectedCategory:"Beauty",visualSubcategoryAction:"apply",visualSubcategoryPath:"Makeup > Lip Makeup",visualSubcategoryConfidence:0.54,visualSubcategoryMargin:0.30},"Beauty"),null);
+assert.equal(visualSubcategoryOverride({detectedCategory:"Beauty",visualSubcategoryAction:"apply",visualSubcategoryPath:"Makeup > Lip Makeup",visualSubcategoryConfidence:0.80,visualSubcategoryMargin:0.14},"Beauty"),null);
 assert.equal(subcategoryFor("Beauty", { title: "Jaguar Vision Sport - 3.4 oz.", advertiserName: "The Fragrance Outlet" }), "Fragrances & Perfumes");
 assert.equal(subcategoryFor("Home & Living", { title: "Vitajuwel Via Glass Bottle - Fitness" }), "Kitchen & Dining > Drinkware");
 assert.equal(subcategoryFor("Fashion", { title: "[Random Color] High-elastic blend hugs your head comfortably without slipping or sliding", advertiserName: "UNice" }), "Accessories > Hair Accessories");
