@@ -264,7 +264,7 @@ const cases = [
   ["Divine Youth Oil by L'Occitane for Unisex", "Beauty", { advertiser: { name: "L'Occitane" } }],
   ["Clinique Smart Custom-Repair Eye Treatment", "Beauty", { advertiser: { name: "eCosmetics.com" } }],
   ["Instant Firmx Temporary Face Tightener Cream", "Beauty", { advertiser: { name: "eCosmetics.com" } }],
-  ["Rexing Hard Travel Case Replacement", "Travel"],
+  ["Rexing Hard Travel Case Replacement", "Automotive"],
   ["Millefiori Icon Classic Car Air Freshener", "Automotive"]
 ];
 
