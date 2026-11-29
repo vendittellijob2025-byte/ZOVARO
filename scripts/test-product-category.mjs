@@ -590,7 +590,7 @@ const subcategoryCases = [
   ["Home & Living", "Wypełnienie pudełka prezentowego ze zdjęciami", "Home Décor > Decorative Objects"],
   ["Health & Wellness", "Poduszka rozgrzewająca Beurer HK Comfort 100W", "First Aid & Wound Care > Hot & Cold Therapies"],
   ["Health & Wellness", "Filtr gąbkowy CPAP Prisma Line (2 sztuki)", "Medical Devices & Equipment > Respiratory Care & CPAP Supplies"],
-  ["Health & Wellness", "Codeage Grass Fed Beef Liver Capsules 180Ct", "Nutrition > Vitamins, Minerals & Supplements"],
+  ["Health & Wellness", "Codeage Grass Fed Beef Liver Capsules 180Ct", "Nutrition > Vitamins, Minerals & Supplements > Herbal Supplements"],
   ["Health & Wellness", "Cliganic Mosquito Repellent Bracelets", "Bath & Body > Insect Repellents"],
   ["Industrial & Scientific", "Maska Maseczka Ochronna Filtrująca FFP2 N95", "Workwear & PPE > Respiratory Protection"],
   ["Industrial & Scientific", "Erko Wycinak okrągły Wo 48,5", "Industrial Machinery > Manufacturing Equipment"],
