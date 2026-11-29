@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T07:21:21.538Z",
+  "generatedAt": "2026-11-29T13:29:14.146Z",
   "selectedProductCount": 21052,
   "inventoryProductCount": 200140,
   "uniqueAdvertiserCount": 25,
@@ -379,8 +379,8 @@
     },
     {
       "name": "Arts, Crafts & Sewing",
-      "productCount": 1867,
-      "unclassifiedProductCount": 73,
+      "productCount": 1794,
+      "unclassifiedProductCount": 0,
       "browseTree": [
         {
           "name": "Art Supplies",
@@ -531,7 +531,7 @@
     },
     {
       "name": "Automotive",
-      "productCount": 1843,
+      "productCount": 1844,
       "unclassifiedProductCount": 0,
       "browseTree": [
         {
@@ -580,8 +580,8 @@
         {
           "name": "Car Accessories",
           "path": "Car Accessories",
-          "productCount": 1253,
-          "directProductCount": 1233,
+          "productCount": 1256,
+          "directProductCount": 1236,
           "children": [
             {
               "name": "Interior Accessories",
@@ -1047,7 +1047,7 @@
         {
           "name": "Car Parts",
           "path": "Car Parts",
-          "productCount": 175,
+          "productCount": 173,
           "directProductCount": 0,
           "children": [
             {
@@ -1067,8 +1067,8 @@
             {
               "name": "Engine & Engine Parts",
               "path": "Car Parts > Engine & Engine Parts",
-              "productCount": 6,
-              "directProductCount": 6,
+              "productCount": 4,
+              "directProductCount": 4,
               "children": []
             },
             {
@@ -1219,8 +1219,8 @@
     },
     {
       "name": "Babies",
-      "productCount": 460,
-      "unclassifiedProductCount": 71,
+      "productCount": 459,
+      "unclassifiedProductCount": 70,
       "browseTree": [
         {
           "name": "Baby Clothing",
@@ -1831,8 +1831,8 @@
     },
     {
       "name": "Beauty",
-      "productCount": 1850,
-      "unclassifiedProductCount": 546,
+      "productCount": 1932,
+      "unclassifiedProductCount": 606,
       "browseTree": [
         {
           "name": "Beauty Accessories & Tools",
@@ -1866,8 +1866,8 @@
         {
           "name": "Bath & Body",
           "path": "Bath & Body",
-          "productCount": 66,
-          "directProductCount": 65,
+          "productCount": 83,
+          "directProductCount": 82,
           "children": [
             {
               "name": "Body Wash & Shower Gel",
@@ -1980,7 +1980,7 @@
         {
           "name": "Skincare",
           "path": "Skincare",
-          "productCount": 163,
+          "productCount": 157,
           "directProductCount": 38,
           "children": [
             {
@@ -2056,8 +2056,8 @@
             {
               "name": "Serums & Essences",
               "path": "Skincare > Serums & Essences",
-              "productCount": 82,
-              "directProductCount": 82,
+              "productCount": 76,
+              "directProductCount": 76,
               "children": []
             },
             {
@@ -2072,8 +2072,8 @@
         {
           "name": "Fragrances & Perfumes",
           "path": "Fragrances & Perfumes",
-          "productCount": 565,
-          "directProductCount": 565,
+          "productCount": 576,
+          "directProductCount": 576,
           "children": [
             {
               "name": "Women's Fragrance",
@@ -2640,8 +2640,8 @@
     },
     {
       "name": "Electronics",
-      "productCount": 437,
-      "unclassifiedProductCount": 60,
+      "productCount": 430,
+      "unclassifiedProductCount": 54,
       "browseTree": [
         {
           "name": "Phones & Tablets",
@@ -3046,8 +3046,8 @@
         {
           "name": "Cameras & Photography",
           "path": "Cameras & Photography",
-          "productCount": 30,
-          "directProductCount": 27,
+          "productCount": 29,
+          "directProductCount": 26,
           "children": [
             {
               "name": "Digital Cameras",
@@ -3477,13 +3477,13 @@
     },
     {
       "name": "Fashion",
-      "productCount": 1759,
+      "productCount": 1995,
       "unclassifiedProductCount": 208,
       "browseTree": [
         {
           "name": "Clothing",
           "path": "Clothing",
-          "productCount": 141,
+          "productCount": 144,
           "directProductCount": 0,
           "children": [
             {
@@ -3496,8 +3496,8 @@
             {
               "name": "T-Shirts & Tops",
               "path": "Clothing > T-Shirts & Tops",
-              "productCount": 75,
-              "directProductCount": 75,
+              "productCount": 76,
+              "directProductCount": 76,
               "children": []
             },
             {
@@ -3531,8 +3531,8 @@
             {
               "name": "Sweatshirts & Hoodies",
               "path": "Clothing > Sweatshirts & Hoodies",
-              "productCount": 0,
-              "directProductCount": 0,
+              "productCount": 2,
+              "directProductCount": 2,
               "children": []
             },
             {
@@ -3725,7 +3725,7 @@
         {
           "name": "Shoes",
           "path": "Shoes",
-          "productCount": 984,
+          "productCount": 1217,
           "directProductCount": 60,
           "children": [
             {
@@ -3759,8 +3759,8 @@
             {
               "name": "Heels",
               "path": "Shoes > Heels",
-              "productCount": 44,
-              "directProductCount": 44,
+              "productCount": 277,
+              "directProductCount": 277,
               "children": []
             },
             {
@@ -4814,13 +4814,13 @@
     },
     {
       "name": "Health & Wellness",
-      "productCount": 1108,
-      "unclassifiedProductCount": 328,
+      "productCount": 1104,
+      "unclassifiedProductCount": 327,
       "browseTree": [
         {
           "name": "Nutrition",
           "path": "Nutrition",
-          "productCount": 277,
+          "productCount": 274,
           "directProductCount": 0,
           "children": [
             {
@@ -4833,7 +4833,7 @@
             {
               "name": "Sports Supplements",
               "path": "Nutrition > Sports Supplements",
-              "productCount": 41,
+              "productCount": 38,
               "directProductCount": 10,
               "children": [
                 {
@@ -4853,8 +4853,8 @@
                 {
                   "name": "Pre-Workout",
                   "path": "Nutrition > Sports Supplements > Pre-Workout",
-                  "productCount": 18,
-                  "directProductCount": 18,
+                  "productCount": 15,
+                  "directProductCount": 15,
                   "children": []
                 },
                 {
@@ -8174,8 +8174,8 @@
     },
     {
       "name": "Sports",
-      "productCount": 1811,
-      "unclassifiedProductCount": 359,
+      "productCount": 1809,
+      "unclassifiedProductCount": 358,
       "browseTree": [
         {
           "name": "Sports Apparel",
@@ -8665,14 +8665,14 @@
         {
           "name": "Cycling",
           "path": "Cycling",
-          "productCount": 367,
+          "productCount": 366,
           "directProductCount": 3,
           "children": [
             {
               "name": "Bicycles",
               "path": "Cycling > Bicycles",
-              "productCount": 361,
-              "directProductCount": 361,
+              "productCount": 360,
+              "directProductCount": 360,
               "children": []
             },
             {
@@ -10855,20 +10855,20 @@
     "Food Delivery & Restaurant Orders",
     "Real Estate"
   ],
-  "otherProductCount": 1778,
+  "otherProductCount": 1546,
   "unknownCategories": [
     {
       "name": "Other",
-      "count": 1778
+      "count": 1546
     }
   ],
   "categoryQuality": {
     "taxonomyNodeCount": 1480,
-    "usedTaxonomyNodeCount": 358,
-    "emptyTaxonomyNodeCount": 1122,
-    "productsWithKnownSubcategory": 15543,
+    "usedTaxonomyNodeCount": 359,
+    "emptyTaxonomyNodeCount": 1121,
+    "productsWithKnownSubcategory": 15797,
     "productsWithInvalidSubcategory": 0,
-    "productsWithoutSubcategory": 5509,
+    "productsWithoutSubcategory": 5255,
     "unclassifiedByCategory": [
       {
         "category": "Industrial & Scientific",
@@ -10876,7 +10876,7 @@
       },
       {
         "category": "Beauty",
-        "count": 546
+        "count": 606
       },
       {
         "category": "Books & Media",
@@ -10884,11 +10884,11 @@
       },
       {
         "category": "Sports",
-        "count": 359
+        "count": 358
       },
       {
         "category": "Health & Wellness",
-        "count": 328
+        "count": 327
       },
       {
         "category": "Fashion",
@@ -10903,20 +10903,16 @@
         "count": 111
       },
       {
-        "category": "Arts, Crafts & Sewing",
-        "count": 73
-      },
-      {
         "category": "Babies",
-        "count": 71
-      },
-      {
-        "category": "Electronics",
-        "count": 60
+        "count": 70
       },
       {
         "category": "Food & Grocery",
         "count": 56
+      },
+      {
+        "category": "Electronics",
+        "count": 54
       },
       {
         "category": "Travel",
@@ -10944,8 +10940,8 @@
       }
     ],
     "classificationStatusCounts": {
-      "needs_classification": 5509,
-      "provisional": 15543
+      "needs_classification": 5255,
+      "provisional": 15797
     },
     "amazonReference": {
       "productsWithBrowsePath": 0,
@@ -10959,7 +10955,7 @@
       },
       {
         "path": "Automotive > Car Accessories",
-        "productCount": 1233
+        "productCount": 1236
       },
       {
         "path": "Arts, Crafts & Sewing > Sewing & Textiles",
@@ -10975,7 +10971,7 @@
       },
       {
         "path": "Beauty > Fragrances & Perfumes",
-        "productCount": 565
+        "productCount": 576
       },
       {
         "path": "Home & Living > Home Décor",
@@ -10983,7 +10979,7 @@
       },
       {
         "path": "Sports > Cycling > Bicycles",
-        "productCount": 361
+        "productCount": 360
       },
       {
         "path": "Beauty > Hair Care > Wigs & Hair Extensions",
@@ -11000,6 +10996,10 @@
       {
         "path": "Sports > Padel",
         "productCount": 278
+      },
+      {
+        "path": "Fashion > Shoes > Heels",
+        "productCount": 277
       },
       {
         "path": "Musical Instruments & Studio > Instruments",
@@ -11122,7 +11122,7 @@
         "productCount": 85
       },
       {
-        "path": "Beauty > Skincare > Serums & Essences",
+        "path": "Beauty > Bath & Body",
         "productCount": 82
       },
       {
@@ -11139,15 +11139,15 @@
       },
       {
         "path": "Fashion > Clothing > T-Shirts & Tops",
-        "productCount": 75
+        "productCount": 76
+      },
+      {
+        "path": "Beauty > Skincare > Serums & Essences",
+        "productCount": 76
       },
       {
         "path": "Babies > Baby Clothing > Baby Bodysuits",
         "productCount": 68
-      },
-      {
-        "path": "Beauty > Bath & Body",
-        "productCount": 65
       },
       {
         "path": "Pets > Cats",
@@ -11192,10 +11192,6 @@
       {
         "path": "Travel > Maps & Guides > Wall Maps",
         "productCount": 46
-      },
-      {
-        "path": "Fashion > Shoes > Heels",
-        "productCount": 44
       },
       {
         "path": "Sports > Tennis > Tennis Shoes",
@@ -11262,16 +11258,16 @@
         "productCount": 28
       },
       {
-        "path": "Electronics > Cameras & Photography",
-        "productCount": 27
-      },
-      {
         "path": "Musical Instruments & Studio > Instrument Accessories > Strings & Reeds",
         "productCount": 27
       },
       {
         "path": "Health & Wellness > Oral Hygiene > Mouthwash",
         "productCount": 27
+      },
+      {
+        "path": "Electronics > Cameras & Photography",
+        "productCount": 26
       },
       {
         "path": "Automotive > Motorcycles, Accessories & Parts",
@@ -11334,10 +11330,6 @@
         "productCount": 18
       },
       {
-        "path": "Health & Wellness > Nutrition > Sports Supplements > Pre-Workout",
-        "productCount": 18
-      },
-      {
         "path": "Automotive > Car Parts > Lighting",
         "productCount": 18
       },
@@ -11352,6 +11344,10 @@
       {
         "path": "Electronics > Wearable Technology > Wearable Accessories",
         "productCount": 16
+      },
+      {
+        "path": "Security & Safety > Home & Business Security > Access Control",
+        "productCount": 16
       }
     ],
     "otherByAdvertiser": [
@@ -11361,18 +11357,18 @@
       },
       {
         "advertiser": "Sobelia",
-        "productCount": 552
-      },
-      {
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productCount": 162
+        "productCount": 468
       },
       {
         "advertiser": "Amore Mall",
-        "productCount": 21
+        "productCount": 20
       },
       {
         "advertiser": "UNice",
+        "productCount": 15
+      },
+      {
+        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
         "productCount": 15
       },
       {
@@ -11397,15 +11393,6 @@
       }
     ],
     "otherExamples": [
-      {
-        "title": "Cool Water Game - Davidoff Desodorante 75 ml",
-        "brand": "Davidoff",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Desodorante 75 ml : Davidoff Cool Water Game y mucho más en Sobelia"
-      },
       {
         "title": "Rexing Installation Service",
         "brand": "Rexing",
@@ -11504,15 +11491,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "<h1>OFERUJĘ DO SPRZEDAŻY KSIĄŻKĘ&#xa0; pt.:</h1><h1>WAMPIRE KNIGHT</h1><h1>1-5</h1><h1>-----</h1><p>MANGA</p><h1>.</h1><h1>AUTOR:</h1><h1>MATSURI HINO,</h1><h1>ALEKSANDRA WATANUKI<"
-      },
-      {
-        "title": "INNISFREE Special Care Mask-Foot",
-        "brand": "innisfree",
-        "advertiser": "Amore Mall",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "SPECIAL CARE MASK [FOOT] Instant moisturizing and nourishing solution for cracking and dry skin on the feet. #Effortless at-home skincare #Foot socks mask #Soft and smooth feet Sof"
       },
       {
         "title": "Gift Card - $50",
@@ -11749,15 +11727,6 @@
         "description": "UNICE Gift Card Usage Rules&1. The Gift Card amount will be added to your UNICE account wallet balance within 24 hours after we receive your order. The wallet balance is bound to t"
       },
       {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
-      },
-      {
         "title": "Mil-Tec handgun maintenance cleaning kit",
         "brand": "Mil-Tec",
         "advertiser": "Allegro.pl",
@@ -11792,15 +11761,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "UNICE Gift Card Usage Rules&1. The Gift Card amount will be added to your UNICE account wallet balance within 24 hours after we receive your order. The wallet balance is bound to t"
-      },
-      {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
       },
       {
         "title": "Swiss Bayonet M57 SG510 Swiss Army Demobil",
@@ -11839,15 +11799,6 @@
         "description": "UNICE Gift Card Usage Rules&1. The Gift Card amount will be added to your UNICE account wallet balance within 24 hours after we receive your order. The wallet balance is bound to t"
       },
       {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
-      },
-      {
         "title": "The Coming of Night by Nelson Demille",
         "brand": "Buchmann",
         "advertiser": "Allegro.pl",
@@ -11857,15 +11808,6 @@
         "description": "<p>17 lipca 1996 roku o godzinie 20.31 boeing 747 linii TWA runął do oceanu u wybrzeży Long Island. Zginęło 230 osób. Jako oficjalną przyczynę katastrofy podano przypadkową eksploz"
       },
       {
-        "title": "Ck Be - Calvin Klein Desodorante 75 g",
-        "brand": "Calvin Klein",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Desodorante 75 g : Calvin Klein Ck Be y mucho más en Sobelia"
-      },
-      {
         "title": "[Value $525 Gift Card] UNice Women's Day Special Offer",
         "brand": "UNice",
         "advertiser": "UNice",
@@ -11873,15 +11815,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "UNICE Gift Card Usage Rules&1. The Gift Card amount will be added to your UNICE account wallet balance within 24 hours after we receive your order. The wallet balance is bound to t"
-      },
-      {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
       },
       {
         "title": "Filling a gift box with photos",
@@ -11920,15 +11853,6 @@
         "description": "UNICE Gift Card Usage Rules&1. The Gift Card amount will be added to your UNICE account wallet balance within 24 hours after we receive your order. The wallet balance is bound to t"
       },
       {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
-      },
-      {
         "title": "Merino Brubeck Active Wool Winter Hat S/m",
         "brand": "Brubeck",
         "advertiser": "Allegro.pl",
@@ -11963,15 +11887,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "UNICE Gift Card Usage Rules&1. The Gift Card amount will be added to your UNICE account wallet balance within 24 hours after we receive your order. The wallet balance is bound to t"
-      },
-      {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
       },
       {
         "title": "Erko WHP1 hydraulic cutting machine in a cassette",
@@ -12010,15 +11925,6 @@
         "description": "UNICE Gift Card Usage Rules&1. The Gift Card amount will be added to your UNICE account wallet balance within 24 hours after we receive your order. The wallet balance is bound to t"
       },
       {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
-      },
-      {
         "title": "Makita Impact Hammer HR5202C",
         "brand": "Makita",
         "advertiser": "Allegro.pl",
@@ -12044,15 +11950,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "Aceite de baño 60 ml : Estée Lauder Youth Dew y mucho más en Sobelia"
-      },
-      {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
       },
       {
         "title": "Abu Garcia Guma Svartzonker McPerch Shad [ 9cm ]",
@@ -12082,15 +11979,6 @@
         "description": "Cajas de regalo 200 ML : Calvin Klein Ck One y mucho más en Sobelia"
       },
       {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
-      },
-      {
         "title": "Benlee Fighter Leather Boxing Gloves Sparring Training_12 oz.",
         "brand": "Benlee rocky marciano",
         "advertiser": "Allegro.pl",
@@ -12116,15 +12004,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "Cajas de regalo 100 ml : Liz Claiborne Mambo Mix - Perfumes y colonias para mujer de marca Liz Claiborne y mucho más en Sobelia"
-      },
-      {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
       },
       {
         "title": "Benlee Fighter Leather Boxing Gloves Sparring Training_8 oz.",
@@ -12154,15 +12033,6 @@
         "description": "Polvo y talco 200 g : Estée Lauder Youth Dew y mucho más en Sobelia"
       },
       {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
-      },
-      {
         "title": "Filling a gift box with photos",
         "brand": "",
         "advertiser": "Allegro.pl",
@@ -12188,15 +12058,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "Cajas de regalo 15 ML : Calvin Klein Calvin Klein Man Variety - Perfumes y colonias para hombre de marca Calvin Klein y mucho más en Sobelia"
-      },
-      {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
       },
       {
         "title": "Kamatsu Krętlik Barrel Swivel K211 18",
@@ -12226,15 +12087,6 @@
         "description": "Aceite, loción y crema corporales 200 ml : Jean Paul Gaultier Classique y mucho más en Sobelia"
       },
       {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
-      },
-      {
         "title": "Bankrupt. Family game. Our bookstore",
         "brand": "Nasza Księgarnia",
         "advertiser": "Allegro.pl",
@@ -12260,15 +12112,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "Gel corporal espumoso 200 ml : Clinique Aromatics Elixir y mucho más en Sobelia"
-      },
-      {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
       },
       {
         "title": "Juliet loft and industrial carpet beige gray 200x300 in loft style concrete",
@@ -12298,15 +12141,6 @@
         "description": "Aceite, loción y crema corporales 200 ml : Clinique Aromatics Elixir Baume douceur pour le corps y mucho más en Sobelia"
       },
       {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
-      },
-      {
         "title": "Juliet loft and industrial carpet beige gray 160x230 in loft style concrete",
         "brand": "dywanypers",
         "advertiser": "Allegro.pl",
@@ -12323,24 +12157,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "It's a daily item that's perfect for oily skin without worrying about powder flying"
-      },
-      {
-        "title": "Cashmere Mist - Donna Karan Deodorante 50 g",
-        "brand": "Donna Karan",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Desodorante 50 g : Donna Karan Cashmere Mist y mucho más en Sobelia"
-      },
-      {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
       },
       {
         "title": "Makita Rotary Hammer Sds-max HR4511C",
@@ -12361,24 +12177,6 @@
         "description": "Professional 2-step peeling pad offering instant glow and smoothness to the skin."
       },
       {
-        "title": "Dior Homme - Christian Dior Desodorante 150 ml",
-        "brand": "Christian Dior",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Desodorante 150 ml : Christian Dior Dior Homme y mucho más en Sobelia"
-      },
-      {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
-      },
-      {
         "title": "FFP2 N95 Anti-dust Protective Filtering Mask For Spraying",
         "brand": "",
         "advertiser": "Allegro.pl",
@@ -12397,24 +12195,6 @@
         "description": "Ampoule containing retinol and cica takes care of dead skin cells, pores, and blemishes from the beginning of the skin trouble"
       },
       {
-        "title": "Eau Sauvage - Christian Dior Desodorante 150 ml",
-        "brand": "Christian Dior",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Desodorante 150 ml : Christian Dior Eau Sauvage y mucho más en Sobelia"
-      },
-      {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
-      },
-      {
         "title": "Erko Manual cutter fi 22.5 (complete, in a cassette)",
         "brand": "Erko",
         "advertiser": "Allegro.pl",
@@ -12422,24 +12202,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "<h1>Wycinak ręczny fi 22,5 (kompletny, w kasecie)&nbsp;WO_22,5-K-K8&nbsp;firmy Erko</h1>\n\n<h2>Średnica otworu: 22,5 mm.</h2>\n\n<h2>W skład zestawu wchodzi:</h2>\n\n<ul>\n\t<li>pokrętło<"
-      },
-      {
-        "title": "Eau Sauvage - Christian Dior Desodorante 75 ml",
-        "brand": "Christian Dior",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Desodorante 75 ml : Christian Dior Eau Sauvage y mucho más en Sobelia"
-      },
-      {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
       },
       {
         "title": "Beurer Hk Comfort 100W heating pad",
@@ -12460,24 +12222,6 @@
         "description": "Enjoy 10 effects of salon care in just 10 seconds! \r\nSalon10's exclusive Hair Nourishing Protein Complex with 30,000 ppm, silky smooth hair in 10 seconds."
       },
       {
-        "title": "Le Male - Jean Paul Gaultier Desodorante 75 ml",
-        "brand": "Jean Paul Gaultier",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Desodorante 75 ml : Jean Paul Gaultier Le Male y mucho más en Sobelia"
-      },
-      {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
-      },
-      {
         "title": "Cpap Prisma Line sponge filter (2 pieces)",
         "brand": "",
         "advertiser": "Allegro.pl",
@@ -12494,24 +12238,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "Skin texture that is smoother due to the effect of turning over dead skin cells, which improves dull and rough skin texture due to tired skin conditions and accumulated dead skin c"
-      },
-      {
-        "title": "Yep! Men - Yep! Deodorants 75 ml",
-        "brand": "Joop!",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Desodorante 75 ml : Joop! Joop! Homme y mucho más en Sobelia"
-      },
-      {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
       },
       {
         "title": "Makita Rotary Hammer Sds-max HR4501C",
@@ -12541,15 +12267,6 @@
         "description": "Terre d'Hermès"
       },
       {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
-      },
-      {
         "title": "Velvet Nature 3W unscented tissues 10 boxes x 90 pieces",
         "brand": "Velvet",
         "advertiser": "Allegro.pl",
@@ -12577,15 +12294,6 @@
         "description": "Aceite, loción y crema corporales 150 ml : Lacoste Love Of Pink y mucho más en Sobelia"
       },
       {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
-      },
-      {
         "title": "Foot Pedal Button Switch 220V 10A No Nc 1m",
         "brand": "",
         "advertiser": "Allegro.pl",
@@ -12602,15 +12310,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "Jessica Mc Clintock"
-      },
-      {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
       },
       {
         "title": "Quantum computing for everyone",
@@ -12631,15 +12330,6 @@
         "description": "Cajas de regalo 44 ML : Davidoff Cool Water - Perfumes y colonias para hombre de marca Davidoff y mucho más en Sobelia"
       },
       {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
-      },
-      {
         "title": "10 Contrast Harmonicas for Toddlers",
         "brand": "Literat",
         "advertiser": "Allegro.pl",
@@ -12656,15 +12346,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "Ed Hardy"
-      },
-      {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
       },
       {
         "title": "Mata do gry Playmata Ultra Pro Iroas",
@@ -12685,15 +12366,6 @@
         "description": "Cajas de regalo 8 ML : Versace Versace Pour Homme - Perfumes y colonias para hombre de marca Versace y mucho más en Sobelia"
       },
       {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
-      },
-      {
         "title": "Attention! I Concentrate 4 Concentration Exercises",
         "brand": "Harmonia",
         "advertiser": "Allegro.pl",
@@ -12710,15 +12382,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "Cajas de regalo 8 ml : Versace Bright Crystal - Perfumes y colonias para mujer de marca Versace y mucho más en Sobelia"
-      },
-      {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
       },
       {
         "title": "Mulan (bd) 2021",
@@ -12739,54 +12402,367 @@
         "description": "Mediterranean"
       },
       {
-        "title": "DREAM PAIRS Dreamy Destiny Stiletto Rhinestone Strap Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
+        "title": "A collection of mathematical analysis tasks",
+        "brand": "Wydawnictwo Naukowe PWN",
+        "advertiser": "Allegro.pl",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Other",
-        "description": "Shine in style with these Dream Pairs women's rhinestone strap pumps. A shimmering bow is designed to turn heads and sparkle all day long. A TPR sole provides superior traction &am"
+        "description": "<h1>Zbiór zadań z analizy matematycznej</h1>\n<ul><li><b>Autor:</b> Stanisław Wędrychowicz, Józef Banaś</li><li><b>Dostawca:</b> Azymut</li><li><b>liczba stron:</b> 533</li><li><b>f"
+      },
+      {
+        "title": "Aqua Fiorentina - Creed Spray Millesime 75 ml",
+        "brand": "Creed",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Spray Millesime 75 ml : Creed Aqua Fiorentina - Perfumes y colonias para mujer de marca Creed y mucho más en Sobelia"
+      },
+      {
+        "title": "Idea for anniversaries. Paper anniversary",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<ul><li><b>Zbliża się ważna okazja a Ty szukasz prezentu ?</b></li><li><b>Twój spokój zaburza ciągłe myślenie co kupić na rocznice żonie ?</b></li><li><b>A może wykorzystałaś już w"
+      },
+      {
+        "title": "Carlos Santana - Carlos Santana Body oil, lotion and cream 200 ml",
+        "brand": "Carlos Santana",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Aceite, loción y crema corporales 200 ml : Carlos Santana Carlos Santana y mucho más en Sobelia"
+      },
+      {
+        "title": "Abu Garcia Guma Svartzonker McPerch Shad [ 7.5cm ]",
+        "brand": "Abu Garcia",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Abu Garcia Guma Svartzonker McPerch Shad [ 7,5cm ]"
+      },
+      {
+        "title": "Angel Innocent - Thierry Mugler Gift Boxes 50 ML",
+        "brand": "Thierry Mugler",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Cajas de regalo 50 ML : Thierry Mugler Angel Innocent - Perfumes y colonias para mujer de marca Thierry Mugler y mucho más en Sobelia"
+      },
+      {
+        "title": "CD Your name Tgd",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "CD Twoje imię Tgd"
+      },
+      {
+        "title": "Cuba Gold - Fragluxe Gift Boxes 100 ML",
+        "brand": "Fragluxe",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Cajas de regalo 100 ML : Fragluxe Cuba Gold - Perfumes y colonias para hombre de marca Fragluxe y mucho más en Sobelia"
+      },
+      {
+        "title": "Children's dreams at night, Reta Saunders",
+        "brand": "Wydawnictwo Dawida",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Sny dzieci nocną porą Recie Saunders"
+      },
+      {
+        "title": "Christian Audigier For Men - Christian Audigier Gift Boxes 100 ML",
+        "brand": "Christian Audigier",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Cajas de regalo 100 ML : Christian Audigier Christian Audigier Pour Homme - Perfumes y colonias para hombre de marca Christian Audigier y mucho más en Sobelia"
+      },
+      {
+        "title": "Sprocket locking ring",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Pierścień zabezpieczający zębatkę w rowerach z biegami w tylnej piaście lub torpedo.</p>"
+      },
+      {
+        "title": "Touch - Fred Hayman Gift Boxes 118 ml",
+        "brand": "Fred Hayman",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Cajas de regalo 118 ml : Fred Hayman Touch - Perfumes y colonias para mujer de marca Fred Hayman y mucho más en Sobelia"
+      },
+      {
+        "title": "CD Old Tapes Reading crisis",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "CD Stare Taśmy Kryzys czytelnictwa"
+      },
+      {
+        "title": "Light Blue Pour Homme - Dolce & Gabbana Cajas de regalo 125 ml",
+        "brand": "Dolce & Gabbana",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Cajas de regalo 125 ml : Dolce & Gabbana Light Blue Pour Homme - Perfumes y colonias para hombre de marca Dolce & Gabbana y mucho más en Sobelia"
+      },
+      {
+        "title": "Mate.O/TU Pentecost Live",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Mate.O/TU Pentecoste Live"
+      },
+      {
+        "title": "Green Tea - Elizabeth Arden Body Oil, Lotion and Cream 500 ml",
+        "brand": "Elizabeth Arden",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Aceite, loción y crema corporales 500 ml : Elizabeth Arden Green Tea y mucho más en Sobelia"
+      },
+      {
+        "title": "Tmnt Teenage Mutant Ninja Turtles. Donatello. Beginnings",
+        "brand": "Ameet",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Tmnt Wojownicze Żółwie Ninja. Donatello. Początki"
+      },
+      {
+        "title": "Dyamante - Daddy Yankee Gift boxes 100 ML",
+        "brand": "Daddy Yankee",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Cajas de regalo 100 ML : Daddy Yankee Dyamante - Perfumes y colonias para mujer de marca Daddy Yankee y mucho más en Sobelia"
+      },
+      {
+        "title": "Classic Playing Cards for Rummy Poker, 2 decks",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Klasyczne karty do gry papierowe,</p><p>wymiary: 8x5,2 cm</p><p>Zapakowane w plastikowe etui.</p><p>Karty pokryte plastikiem, ale oczywiście przy tej cenie, nie są to karty plas"
+      },
+      {
+        "title": "Rénergie Crème - Lancôme Body oil, lotion and cream 50 ml",
+        "brand": "Lancôme",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Aceite, loción y crema corporales 50 ml : Lancôme Rénergie Crème y mucho más en Sobelia"
+      },
+      {
+        "title": "ribbon Satin ribbon 38 mm 32 m Green",
+        "brand": "JUGA",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "wstążka Tasiemka satynowa 38 mm 32 m Zielony"
+      },
+      {
+        "title": "Future Solution LX Crème Régénérante Totale Nuit - Shiseido Body oil, lotion and cream 50 ml",
+        "brand": "Shiseido",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Aceite, loción y crema corporales 50 ml : Shiseido Future Solution LX Crème Régénérante Totale Nuit y mucho más en Sobelia"
+      },
+      {
+        "title": "Decoration Set mix of mini confetti + glitter",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Zestaw Do Dekoracji mix mini konfetti+brokat"
+      },
+      {
+        "title": "Maja - Maja Powder and talcum powder 200 g",
+        "brand": "Maja",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Polvo y talco 200 g : Maja Maja y mucho más en Sobelia"
+      },
+      {
+        "title": "ribbon Satin ribbon 38 mm 32 m Burgundy",
+        "brand": "JUGA",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Tasiemka satynowa</h1><p>Szerokość 38 mm</p><p>Długość 32 m</p><p>Kolor BORDO 8056</p>"
+      },
+      {
+        "title": "Future Solution LX Concentrated Softening Lotion - Shiseido Kropsolie, lotion og cream 150 ml",
+        "brand": "Shiseido",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Future Solution LX Lotion Adoucissante Concentrée"
+      },
+      {
+        "title": "ribbon Satin ribbon 38 mm 32 m White",
+        "brand": "JUGA",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "wstążka Tasiemka satynowa 38 mm 32 m Biały"
+      },
+      {
+        "title": "Lait Buste Ultra-Fermeté - Clarins Body oil, lotion and cream 50 ml",
+        "brand": "Clarins",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Aceite, loción y crema corporales 50 ml : Clarins Lait Buste Ultra-Fermeté y mucho más en Sobelia"
+      },
+      {
+        "title": "Carp sinker Anaconda Crank BOMB-70.0 g",
+        "brand": "Anaconda",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>CIĘŻAREK KARPIOWY ANACONDA CRANK BOMB</h1> <p>Numer katalogowy: <b>2655070</b></p><p><b>!! WAGA WYBRANEGO MODELU W TYTULE AUKCJI !!</b></p>  <p>Ciężarki Przelotowe Crank Bomb z"
+      },
+      {
+        "title": "Buste Super Lift Gel - Clarins Body oil, lotion and cream 50 ml",
+        "brand": "Clarins",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Aceite, loción y crema corporales 50 ml : Clarins Gel Buste Super Lift y mucho más en Sobelia"
+      },
+      {
+        "title": "Select Profcare Warming Cream With Camphor 250ml",
+        "brand": "Select",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>KREM ROZGRZEWAJĄCY Z KAMFORĄ SELECT PROFCARE</h1><p>Stosuje się typowo przed rozgrzewką w celu&nbsp;zmiękczenia sztywności w mięśniach. Krem rozgrzewający&nbsp;wytworzony jest "
+      },
+      {
+        "title": "Baume Anti-Rides Lèvres Et Contour - Clarins Body Oil, Lotion and Cream 15 ml",
+        "brand": "Clarins",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Aceite, loción y crema corporales 15 ml : Clarins Baume Anti-Rides Lèvres Et Contour y mucho más en Sobelia"
+      },
+      {
+        "title": "Yamaha 6EE-G3160-00 Column Tilt Pin",
+        "brand": "Yamaha",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Sworzeń Szpilka Nachylenia Kolumny YAMAHA 6EE-G3160-00</h1><p>Oryginalny sworzeń Yamaha w zestawie ze sprężyną 90502-08M05.</p><p>PASUJE: Czterosuwowy: F6CMH (6EE)</p><p>Kod pr"
+      },
+      {
+        "title": "Crème Haute Exigence Jour - Clarins Body Oil, Lotion and Cream 50 ml",
+        "brand": "Clarins",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Aceite, loción y crema corporales 50 ml : Clarins Crème Haute Exigence Jour y mucho más en Sobelia"
+      },
+      {
+        "title": "Archenemy Nicol Bolas Scheme Cards",
+        "brand": "Hasbro",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Archenemy Nicol Bolas Scheme Cards"
+      },
+      {
+        "title": "Soin Remodelant Ventre-Taille Multi-Intensif - Clarins Body oil, lotion and cream 200 ml",
+        "brand": "Clarins",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Aceite, loción y crema corporales 200 ml : Clarins Soin Remodelant Ventre-Taille Multi-Intensif y mucho más en Sobelia"
+      },
+      {
+        "title": "Mikado Jaws Classic Jig Bn head 3g 6 3pcs.",
+        "brand": "Mikado",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p><b>WITAM NA MOJEJ AUKCJI</b></p>\n<p><b>PRZEDMIOTEM SĄ REWELACYJNE GŁÓWKI JIG HEADS</b></p>\n<p><b>FIRMY MIKADO</b></p>\n<p><b>GŁÓWKI JAWS</b></p>\n<p>Jaws to seria najwyższej jakoś"
+      },
+      {
+        "title": "Dynamising Water - Clarins Perfumed Care Water Spray 100 ml",
+        "brand": "Clarins",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Eau De Soin Parfumée Spray 100 ml : Clarins Eau Dynamisante - Perfumes y colonias para mujer de marca Clarins y mucho más en Sobelia"
       }
     ],
     "missingSubcategoryExamples": [
       {
-        "title": "Givenchy Black T-Shirt Photographic Negative Cotton - S",
-        "brand": "Givenchy",
+        "title": "Pavise Uv Camera",
+        "brand": "Pavise",
         "advertiser": "eCosmetics.com",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Electronics",
-        "description": "The Photographic Negative Cotton T-Shirt By Givenchy Reinterprets Archival Imagery Through Refined Graphic Design. Crafted From Lightweight Cotton Poplin, It Presents A Clean Silho",
-        "category": "Electronics"
+        "description": "See What Your Skin Is Hiding. The Pavise Uv Camera Is A Compact, Plug-In Tool That Works With Iphones To Help You Visualize Sun Damage And Optimize Sunscreen Coverage. It's Not Jus",
+        "category": "Beauty"
       },
       {
-        "title": "Givenchy Black Hoodie Photographic Negative Fleece",
-        "brand": "Givenchy",
-        "advertiser": "eCosmetics.com",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "Givenchy Black Hoodie Photographic Negative Fleece",
-        "category": "Electronics"
-      },
-      {
-        "title": "Abelssoft File Organizer 2025 | Schaffe Ordnung auf Deinem Computer",
+        "title": "Abelssoft File Organizer 2025 | Organize your computer",
         "brand": "Abelssoft",
         "advertiser": "Abelssoft Int",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Electronics",
         "description": "Sortiert Bilder, Dokumente, Videos & mehr automatisch in vordefinierte Ordner. Dadurch hast Du immer die Gewissheit, dass alle Dateien jederzeit aufzufinden sind.",
-        "category": "Electronics"
-      },
-      {
-        "title": "Givenchy Black Hoodie Photographic Negative Fleece",
-        "brand": "Givenchy",
-        "advertiser": "eCosmetics.com",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "Givenchy Black Hoodie Photographic Negative Fleece",
         "category": "Electronics"
       },
       {
@@ -12807,36 +12783,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Electronics",
         "description": "ALL IN ONE CHARGING SOLUTION - The Rexing Master 1.5 is a compact 1.5A smart charger designed for everyday charging and long term maintenance. Functions as a battery charger, maint",
-        "category": "Electronics"
-      },
-      {
-        "title": "Rexing 48A Tesla Extension Cord",
-        "brand": "Rexing USA",
-        "advertiser": "Rexing",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "48A | 20ft Extension | Compatible with Model 3/Y/S/X | Flexible and Durable EV Charging Accessory | 1 Pack | Tesla Charger Not Included EXTEND YOUR TESLA CABLE – The Rexing charger",
-        "category": "Electronics"
-      },
-      {
-        "title": "Rexing J1772 32A Extension Cable",
-        "brand": "Rexing USA",
-        "advertiser": "Rexing",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "J1772 | 40A | 250V | 20 ft Extension | Level 1 Level 2 Charging | 1P66 Waterproof | Over-heat Over-volt Protection EXTEND YOUR CHARGING REACH – The Rexing J1772 Extension Cable is ",
-        "category": "Electronics"
-      },
-      {
-        "title": "Rexing NACS to CCS Adapter for EVs",
-        "brand": "Rexing USA",
-        "advertiser": "Rexing",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Electronics",
-        "description": "500A, 1000V DC Fast Charging | Compatible with Tesla Superchargers | UL94V-0 Fire Rating | Weather-Resistant 2024 Upgraded Tesla to CCS Adapter – Unlock access to 15,000+ Tesla Sup",
         "category": "Electronics"
       },
       {
@@ -13330,6 +13276,16 @@
         "category": "Electronics"
       },
       {
+        "title": "Cool Water Game - Davidoff Desodorante 75 ml",
+        "brand": "Davidoff",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 75 ml : Davidoff Cool Water Game y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
         "title": "soundcore C40i Desert Bronze",
         "brand": "Soundcore",
         "advertiser": "Soundcore",
@@ -13348,6 +13304,16 @@
         "sourceCategory": "Other",
         "description": "Revolutionary Triple-Lens Bullet-PTZ Camera: A single groundbreaking device that replaces and outperforms separate bullet and PTZ cameras. The upper 4K bullet lens delivers a 130° ",
         "category": "Electronics"
+      },
+      {
+        "title": "INNISFREE Special Care Mask-Foot",
+        "brand": "innisfree",
+        "advertiser": "Amore Mall",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "SPECIAL CARE MASK [FOOT] Instant moisturizing and nourishing solution for cracking and dry skin on the feet. #Effortless at-home skincare #Foot socks mask #Soft and smooth feet Sof",
+        "category": "Beauty"
       },
       {
         "title": "FRP Spring Seat Upgrade Kit",
@@ -13400,6 +13366,16 @@
         "category": "Beauty"
       },
       {
+        "title": "Ck Be - Calvin Klein Desodorante 75 g",
+        "brand": "Calvin Klein",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 75 g : Calvin Klein Ck Be y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
         "title": "125cc Dirt Bikes for Youth, Teens & Adults | FRP FX125 Manual Clutch - White / 17ââ/14ââ / Basic",
         "brand": "FRP",
         "advertiser": "FRP Moto  Affiliate",
@@ -13430,6 +13406,36 @@
         "category": "Sports"
       },
       {
+        "title": "Cashmere Mist - Donna Karan Deodorante 50 g",
+        "brand": "Donna Karan",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 50 g : Donna Karan Cashmere Mist y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Dior Homme - Christian Dior Desodorante 150 ml",
+        "brand": "Christian Dior",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 150 ml : Christian Dior Dior Homme y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Eau Sauvage - Christian Dior Desodorante 150 ml",
+        "brand": "Christian Dior",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 150 ml : Christian Dior Eau Sauvage y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
         "title": "125cc Dirt Bikes for Youth, Teens & Adults | FRP FX125 Manual Clutch - White / 14ââ/12ââ / Basic",
         "brand": "FRP",
         "advertiser": "FRP Moto  Affiliate",
@@ -13440,6 +13446,26 @@
         "category": "Sports"
       },
       {
+        "title": "Eau Sauvage - Christian Dior Desodorante 75 ml",
+        "brand": "Christian Dior",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 75 ml : Christian Dior Eau Sauvage y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Le Male - Jean Paul Gaultier Desodorante 75 ml",
+        "brand": "Jean Paul Gaultier",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 75 ml : Jean Paul Gaultier Le Male y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
         "title": "FRP x ParkerPro Wheelie Bar",
         "brand": "FRP",
         "advertiser": "FRP Moto  Affiliate",
@@ -13448,6 +13474,16 @@
         "sourceCategory": "Other",
         "description": "Buying a Mini Bike to Learn Wheelies? Start With Fitment, Not Just Power A wheelie bar usually means the rider is not just replacing a part. They want to learn wheelies, avoid loop",
         "category": "Sports"
+      },
+      {
+        "title": "Yep! Men - Yep! Deodorants 75 ml",
+        "brand": "Joop!",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 75 ml : Joop! Joop! Homme y mucho más en Sobelia",
+        "category": "Beauty"
       },
       {
         "title": "EUTDE Play Multi Eyes Milkyberry",
@@ -13500,464 +13536,144 @@
         "category": "Sports"
       },
       {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
+        "title": "Zirh Ikon - Zirh International Desodorante 75 ml",
+        "brand": "Zirh International",
+        "advertiser": "Sobelia",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
+        "description": "Desodorante 75 ml : Zirh International Zirh Ikon y mucho más en Sobelia",
+        "category": "Beauty"
       },
       {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
+        "title": "Adidas Fruity Rhythm - Adidas Desodorante 150 ml",
+        "brand": "Adidas",
+        "advertiser": "Sobelia",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
+        "description": "Desodorante 150 ml : Adidas Adidas Fruity Rhythm y mucho más en Sobelia",
+        "category": "Beauty"
       },
       {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
+        "title": "Deo Pure Roll-on - Biotherm Desodorante 75 ml",
+        "brand": "Biotherm",
+        "advertiser": "Sobelia",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
+        "description": "Desodorante 75 ml : Biotherm Deo Pure Roll-on y mucho más en Sobelia",
+        "category": "Beauty"
       },
       {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
+        "title": "Deo Pure Stick - Biotherm Desodorante 40 ml",
+        "brand": "Biotherm",
+        "advertiser": "Sobelia",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
+        "description": "Desodorante 40 ml : Biotherm Deo Pure Stick y mucho más en Sobelia",
+        "category": "Beauty"
       },
       {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
+        "title": "L'Homme - Yves Saint Laurent Desodorante 75 g",
+        "brand": "Yves Saint Laurent",
+        "advertiser": "Sobelia",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
+        "description": "Desodorante 75 g : Yves Saint Laurent L'Homme y mucho más en Sobelia",
+        "category": "Beauty"
       },
       {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
+        "title": "Ck Free - Calvin Klein Desodorante 75 g",
+        "brand": "Calvin Klein",
+        "advertiser": "Sobelia",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
+        "description": "Desodorante 75 g : Calvin Klein Ck Free y mucho más en Sobelia",
+        "category": "Beauty"
       },
       {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
+        "title": "Polo Blue - Ralph Lauren Desodorante 75 ml",
+        "brand": "Ralph Lauren",
+        "advertiser": "Sobelia",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
+        "description": "Desodorante 75 ml : Ralph Lauren Polo Blue y mucho más en Sobelia",
+        "category": "Beauty"
       },
       {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
+        "title": "Man - Jimmy Choo Desodorante 75 ml",
+        "brand": "Jimmy Choo",
+        "advertiser": "Sobelia",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
+        "description": "Desodorante 75 ml : Jimmy Choo Man y mucho más en Sobelia",
+        "category": "Beauty"
       },
       {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
+        "title": "Legend - Mont Blanc Desodorante 75 g",
+        "brand": "Mont Blanc",
+        "advertiser": "Sobelia",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
+        "description": "Desodorante 75 g : Mont Blanc Legend y mucho más en Sobelia",
+        "category": "Beauty"
       },
       {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
+        "title": "Perry Ellis 18 - Perry Ellis Desodorante 200 ml",
+        "brand": "Perry Ellis",
+        "advertiser": "Sobelia",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
+        "description": "Desodorante 200 ml : Perry Ellis Perry Ellis 18 y mucho más en Sobelia",
+        "category": "Beauty"
       },
       {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
+        "title": "Perry Ellis 360 Red - Perry Ellis Desodorante 200 ml",
+        "brand": "Perry Ellis",
+        "advertiser": "Sobelia",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
+        "description": "Desodorante 200 ml : Perry Ellis Perry Ellis 360 Red y mucho más en Sobelia",
+        "category": "Beauty"
       },
       {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
+        "title": "Lady Million - Paco Rabanne Desodorant 150 ml",
+        "brand": "Paco Rabanne",
+        "advertiser": "Sobelia",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
+        "description": "Desodorante 150 ml : Paco Rabanne Lady Million y mucho más en Sobelia",
+        "category": "Beauty"
       },
       {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
+        "title": "Trace Me - Ducati Deodorizer 150 ml",
+        "brand": "Ducati",
+        "advertiser": "Sobelia",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
+        "description": "Desodorante 150 ml : Ducati Trace Me y mucho más en Sobelia",
+        "category": "Beauty"
       },
       {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
+        "title": "Jovan Black Musk - Jovan Desodorante 150 ml",
+        "brand": "Jovan",
+        "advertiser": "Sobelia",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Crisscross Rhinestone Straps Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Exude Charm: Adorned with sparkling rhinestones and crisscross straps, these rhinestone pumps, complemented with a pointed toe, add a touch of exquisite luxury to your look. Not on",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
+        "description": "Desodorante 150 ml : Jovan Jovan Black Musk y mucho más en Sobelia",
+        "category": "Beauty"
       },
       {
         "title": "Green Tea - Elizabeth Arden Gel de ducha 200 ml",
@@ -13970,36 +13686,6 @@
         "category": "Beauty"
       },
       {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
         "title": "Boss Bottled - Hugo Boss Desodorante 150 ml",
         "brand": "Hugo Boss",
         "advertiser": "Sobelia",
@@ -14008,36 +13694,6 @@
         "sourceCategory": "Other",
         "description": "Deodorant 150 ml: Hugo Boss Boss Bottled and much more at Sobelia",
         "category": "Beauty"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
       },
       {
         "title": "Obsession - Calvin Klein Desodorante 75 g",
@@ -14050,116 +13706,6 @@
         "category": "Beauty"
       },
       {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
         "title": "Bod Man Body Heat Sexy X2 - Parfums De Cœur Desodorante 120 ml",
         "brand": "Parfums De Cœur",
         "advertiser": "Sobelia",
@@ -14168,66 +13714,6 @@
         "sourceCategory": "Other",
         "description": "Deodorant 120 ml : Parfums De Cœur Bod Man Body Heat Sexy X2 and much more at Sobelia",
         "category": "Beauty"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
-      },
-      {
-        "title": "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps",
-        "brand": "DREAM PAIRS",
-        "advertiser": "Dream Pairs, Bruno Marc, Nortiv 8 & Allswift Shoes",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Add some luxury flair to your wardrobe with these women’s slingback pumps. These women’s pointed toe pumps feature a glitter/satin upper and an ankle strap studded with rhinestones",
-        "category": "Arts, Crafts & Sewing"
       },
       {
         "title": "Chloé - Chloé Desodorante 100 ml",
@@ -14247,6 +13733,516 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "Deodorant 50 ml: Versace Yellow Diamond and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Dylan Blue - Versace Desodorante 100 ml",
+        "brand": "Versace",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 100 ml: Versace Dylan Blue and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Blue Grass - Elizabeth Arden Desodorante 45 ml",
+        "brand": "Elizabeth Arden",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 45 ml: Elizabeth Arden Blue Grass and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Influential - Penthouse Desodorante 150 ml",
+        "brand": "Penthouse",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 150 ml: Penthouse Influential and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Passionate - Penthouse Desodorante 150 ml",
+        "brand": "Penthouse",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 150 ml: Penthouse Passionate and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Playful - Penthouse Desodorante 150 ml",
+        "brand": "Penthouse",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 150 ml: Penthouse Playful and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Provocative - Penthouse Desodorante 150 ml",
+        "brand": "Penthouse",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 150 ml: Penthouse Provocative and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Reveal Men - Calvin Klein Desodorante 75 g",
+        "brand": "Calvin Klein",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 75 g: Calvin Klein Reveal Men and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Drakkar Noir - Guy Laroche Desodorante 180 ml",
+        "brand": "Guy Laroche",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 180 ml: Guy Laroche Drakkar Noir and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Guess Night Access - Guess Desodorante 150 ml",
+        "brand": "Guess",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 150 ml: Guess Guess Night Access and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Guess Night - Guess Desodorante 150 ml",
+        "brand": "Guess",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 150 ml: Guess Guess Night and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Man Eau Fraîche - Versace Desodorante 100 ml",
+        "brand": "Versace",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 100 ml: Versace Man Eau Fraîche and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Classic - David Beckham Desodorante 150 ml",
+        "brand": "David Beckham",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 150 ml: David Beckham Classic and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Instinct - David Beckham Desodorante 150 ml",
+        "brand": "David Beckham",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 150 ml: David Beckham Instinct and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Musk - Alyssa Ashley Desodorante 100 ml",
+        "brand": "Alyssa Ashley",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 100 ml: Alyssa Ashley Musk and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Mediterranean Blue Capri Orange - Acqua Di Parma Gel de ducha 200 ml",
+        "brand": "Acqua Di Parma",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Shower gel 200 ml: Acqua Di Parma Blu Mediterraneo Arancia Di Capri and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Mediterranean Blue Fico Di Amalfi - Acqua Di Parma Gel de ducha 200 ml",
+        "brand": "Acqua Di Parma",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Shower gel 200 ml: Acqua Di Parma Blu Mediterraneo Fico Di Amalfi and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Success - Donald Trump Desodorante 75 ml",
+        "brand": "Donald Trump",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 75 ml: Donald Trump Success and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "King Of The Game - Playboy Desodorante 150 ml",
+        "brand": "Playboy",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 150 ml: Playboy King Of The Game and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Play It Wild - Playboy Desodorante 150 ml",
+        "brand": "Playboy",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 150 ml: Playboy Play It Wild and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Legend - Mont Blanc Desodorante 100 ml",
+        "brand": "Mont Blanc",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 100 ml: Mont Blanc Legend and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Legend Spirit - Mont Blanc Desodorante 75 g",
+        "brand": "Mont Blanc",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 75 g: Mont Blanc Legend Spirit and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Boss In Motion - Hugo Boss Gel de ducha 50 ml",
+        "brand": "Hugo Boss",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Shower gel 50 ml: Hugo Boss Boss In Motion and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "The Scent - Hugo Boss Desodorante 150 ml",
+        "brand": "Hugo Boss",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 150 ml: Hugo Boss The Scent and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Eau De Lacoste L.12.12 White - Lacoste Desodorante 75 ml",
+        "brand": "Lacoste",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 75 ml: Lacoste Eau De Lacoste L.12.12 Blanc and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Ralph Rocks - Ralph Lauren Gel de ducha 75 ml",
+        "brand": "Ralph Lauren",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Shower gel 75 ml: Ralph Lauren Ralph Rocks and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Dunhill London - Dunhill London Gel de ducha 50 ml",
+        "brand": "Dunhill London",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Shower gel 50 ml: Dunhill London Dunhill London and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Yoop! Homme - Joop! Gel de ducha 150 ml",
+        "brand": "Joop!",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Shower gel 150 ml: Joop! Hoop! Homme and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "RSVP - Kenneth Cole Gel de ducha 200 ml",
+        "brand": "Kenneth Cole",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Shower gel 200 ml: Kenneth Cole RSVP and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Gold Jay Z - Jay-Z Desodorante 64 g",
+        "brand": "Jay-Z",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Deodorant 64 g: Jay-Z Gold Jay Z and much more at Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Yardley Original - Yardley London Desodorante 50 ml",
+        "brand": "Yardley London",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 50 ml : Yardley London Yardley Original y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Explorer - Mont Blanc Desodorante 75 g",
+        "brand": "Mont Blanc",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 75 g : Mont Blanc Explorer y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "White Knight - Billy Jealousy Cleanser - Makeup Remover 60 ml",
+        "brand": "Billy Jealousy",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Limpiador - Desmaquillante 60 ml : Billy Jealousy White Knight y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "White Knight - Billy Jealousy Cleanser - Makeup Remover 236 ml",
+        "brand": "Billy Jealousy",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Limpiador - Desmaquillante 236 ml : Billy Jealousy White Knight y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Coco Glow - Wow Me Moisturizing and nourishing 177 ml",
+        "brand": "Wow Me",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Hidratante y nutritivo 177 ml : Wow Me Coco Glow y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Fresh Citrus - Wow Me Moisturizing and nourishing 177 ml",
+        "brand": "Wow Me",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Hidratante y nutritivo 177 ml : Wow Me Fresh Citrus y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Petal Pusher - Wow Me Moisturizing and nourishing 177 ml",
+        "brand": "Wow Me",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Hidratante y nutritivo 177 ml : Wow Me Petal Pusher y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Combination Code - Billy Jealousy Moisturizing and nourishing care 88 ml",
+        "brand": "Billy Jealousy",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Cuidado hidratante y nutritivo 88 ml : Billy Jealousy Combination Code y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "White Knight - Billy Jealousy Cleanser - Makeup Remover 60 ml",
+        "brand": "Billy Jealousy",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Limpiador - Desmaquillante 60 ml : Billy Jealousy White Knight y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "United Dreams Aim High - Benetton Desodorante 150 ml",
+        "brand": "Benetton",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 150 ml : Benetton United Dreams Aim High y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "United Dreams Be Strong - Benetton Desodorante 150 ml",
+        "brand": "Benetton",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 150 ml : Benetton United Dreams Be Strong y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "United Dreams Go Far - Benetton Desodorante 150 ml",
+        "brand": "Benetton",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 150 ml : Benetton United Dreams Go Far y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Ed Hardy Tattoo Parlour Force - Christian Audigier Desodorante 171 g",
+        "brand": "Christian Audigier",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 171 g : Christian Audigier Ed Hardy Tattoo Parlour Force y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Dior Homme - Christian Dior Desodorante 75 ml",
+        "brand": "Christian Dior",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 75 ml : Christian Dior Dior Homme y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Coach For Men - Coach Desodorante 75 g",
+        "brand": "Coach",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 75 g : Coach Coach For Men y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Faconnable - Façonnable Body Spray 250 ml",
+        "brand": "Façonnable",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Spray para el cuerpo 250 ml : Façonnable Faconnable - Perfumes y colonias para hombre de marca Façonnable y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "The Scent - Hugo Boss Desodorante 70 g",
+        "brand": "Hugo Boss",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 70 g : Hugo Boss The Scent y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Jean Paul Gaultier - Jean Paul Gaultier Desodorante 150 ml",
+        "brand": "Jean Paul Gaultier",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 150 ml : Jean Paul Gaultier Jean Paul Gaultier y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Black Musk - Jovan Desodorante 150 ml",
+        "brand": "Jovan",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 150 ml : Jovan Black Musk y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Mankind - Kenneth Cole Body Spray 170 g",
+        "brand": "Kenneth Cole",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Spray para el cuerpo 170 g : Kenneth Cole Mankind - Perfumes y colonias para hombre de marca Kenneth Cole y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Curve Crush - Liz Claiborne Desodorante 71 g",
+        "brand": "Liz Claiborne",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 71 g : Liz Claiborne Curve Crush y mucho más en Sobelia",
+        "category": "Beauty"
+      },
+      {
+        "title": "Endless Night - Playboy Desodorante 150 ml",
+        "brand": "Playboy",
+        "advertiser": "Sobelia",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Desodorante 150 ml : Playboy Endless Night y mucho más en Sobelia",
         "category": "Beauty"
       }
     ]
@@ -14315,12 +14311,12 @@
           "count": 8
         },
         {
-          "category": "Other",
-          "count": 7
+          "category": "Beauty",
+          "count": 4
         },
         {
-          "category": "Beauty",
-          "count": 1
+          "category": "Other",
+          "count": 4
         }
       ],
       "examples": [
@@ -14352,7 +14348,7 @@
           "description": "Active Start"
         },
         {
-          "title": "Ice Dive - Adidas Gel de ducha 400 ml",
+          "title": "Ice Dive - Adidas Shower Gel 400 ml",
           "brand": "Adidas",
           "advertiser": "Sobelia",
           "productType": "",
@@ -14520,7 +14516,7 @@
     "smartphones": 64,
     "playstationConsoles": 95,
     "gamingConsoles": 179,
-    "fashionClothing": 153,
+    "fashionClothing": 156,
     "tennisShoes": 44,
     "fashionSneakers": 316,
     "sportsFootwear": 227
