@@ -463,8 +463,7 @@ function renderCategoryLevel(category, nodes, parentPath = "", level = 0) {
           <strong>${esc(name)}</strong>
           <span class="category-count">${selected.length} products</span>
         </button>
-        <button type="button" class="category-products" data-tree-products="${esc(path)}">View products (${selected.length}) →</button>
-        ${children.length ? `<button type="button" class="category-browse" data-tree-open="${esc(path)}">Open subcategories →</button>` : ""}
+
       </div>`;
   }).join("");
 
