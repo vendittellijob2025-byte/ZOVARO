@@ -45,6 +45,12 @@ const cases = [
   ["Goomee Active The Markless Hair Loop Set", "Fashion"],
   ["125cc Dirt Bikes for Youth, Teens & Adults", "Automotive", { advertiser: { name: "FRP Moto Affiliate" } }],
   ["Rexing Hard Travel Case Replacement", "Automotive"],
+  ["White Pearl System 10 Dni Zestaw Do Wybielania", "Beauty"],
+  ["Savage Gear Seeker ISP 9,8cm 23g 04-Black Pearl", "Sports"],
+  ["Multibond-83 (500g) Smar Silikonowy Z Teflonem", "Tools & DIY"],
+  ["Moschino Toy 2 Bubble Gum Gift Set", "Beauty"],
+  ["Ziemiański Toy wars", "Books & Media"],
+
 
   ["Victorinox 0.8271.26 scyzoryk Farmer X Alox", "Sports"],
 
