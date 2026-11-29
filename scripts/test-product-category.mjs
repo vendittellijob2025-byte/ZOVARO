@@ -207,7 +207,8 @@ const cases = [
   ["Biotherm Blue Peptides Eyes & Lips Contour Reshaper Eye Cream", "Beauty"],
   ["Covergirl Perfect Blend Eyeliner | Black Brown", "Beauty"],
   ["Le 9 De Givenchy Multi Finish Eyeshadows Palette", "Beauty"],
-  ["Rexing BC500 In-Car Baby Monitor HD 1080p", "Electronics"],
+  // In-car baby monitors are rear-seat vehicle cameras, not desktop monitors.
+  ["Rexing BC500 In-Car Baby Monitor HD 1080p", "Automotive"],
   ["Baby Sleep Sack Organic Cotton", "Babies"],
   ["Shiseido Sports Bb Broad Spectrum Spf 50+ Wetforce", "Beauty"],
   ["Super Pack Drop Shot Carat Pro Padel Racket", "Sports"],
@@ -918,6 +919,7 @@ const subcategoryCases = [
   ["Books & Media", "Azuli Presents Miami 2002 David Piccioni 2xCD Nowa", "Music > CDs"],
   ["Electronics", "Zasilacz Antenowy 12V Wzmacniacz DVB-T2 Do Tv Naziemnej", "TV & Home Theater > Antennas & Accessories"],
   ["Automotive", "Rexing L4 Series 4-Channel Dash Cams with Ultra-Wide Angle", "Vehicle Electronics > Dash Cameras"],
+  ["Automotive", "Rexing BC500 In-Car Baby Monitor HD 1080p & Infrared Night Vision", "Vehicle Electronics > Parking & Backup Cameras"],
   ["Babies", "Cherry Baby Perfume 2.5 oz.", "Hygiene & Wellness > Baby Fragrances"],
   ["Babies", "Tweezerman Baby Manicure Kit 4Pcs", "Hygiene & Wellness > Baby Grooming"],
   ["Beauty", "MAC Hyper Real Glow Palette Glow Baby Glow", "Makeup > Face Makeup"],
