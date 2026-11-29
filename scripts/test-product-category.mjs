@@ -617,7 +617,7 @@ assert.equal(categoryFor({ name: "Amore Mall" }, { title: "TWO SLASH FOUR Glaze 
 assert.equal(categoryFor({ name: "Amore Mall" }, { title: "TWO SLASH FOUR Strobing Face Cube 2 Purple", sourceCategory: "Health & Wellness" }), "Beauty");
 assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "Papier scrapbookingu P13 The Garden of Books", sourceCategory: "Books & Media" }), "Arts, Crafts & Sewing");
 assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "Medisept Velox Spray 5 L Tea Tonic", sourceCategory: "Sports" }), "Health & Wellness");
-assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "Satel Perfecta 16 LTE Alarm Bezprzewodowy", sourceCategory: "Pets" }), "Electronics");
+assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "Satel Perfecta 16 LTE Alarm Bezprzewodowy", sourceCategory: "Pets" }), "Security & Safety");
 assert.equal(categoryFor({ name: "Rexing" }, { title: "Rexing B1 (Black) Night Vision Goggles Binoculars", sourceCategory: "Electronics" }), "Sports");
 assert.equal(categoryFor({ name: "Rexing" }, { title: "Rexing Adhesive Mount for V2 Pro AI", sourceCategory: "Electronics" }), "Automotive");
 assert.equal(categoryFor({ name: "Rexing" }, { title: "Rexing Type-C GPS Module — 115200 Baud", sourceCategory: "Electronics" }), "Automotive");
