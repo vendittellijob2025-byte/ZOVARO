@@ -24,6 +24,9 @@ const cases = [
   ["Koszulka Męska Patriotyczna Orzeł Herb Polski Wot", "Fashion"],
   ["FRP Spring Seat Upgrade Kit", "Automotive", { advertiser: { name: "FRP Moto Affiliate" } }],
   ["Blissy Silk Pillowcase - King | Matcha", "Home & Living"],
+  ["BRUNO MARC Men s Comfortable Flip Flops", "Fashion"],
+  ["AeroCloud Claquettes imprimées en 3D - White / 40", "Fashion"],
+  ["Color #613 Blonde 1 Bundle Deal for All Hair Textures", "Beauty", { advertiser: { name: "RSE- ISEE Hair, BGMgirl and WigFever" } }],
 
   ["Anker Nano Power Bank (5K, MagGo, Slim) Sky Blue", "Electronics"],
   ["Espoir Fresh Setting Powder", "Beauty"],
@@ -549,6 +552,10 @@ const subcategoryCases = [
   ["Toys & Games", "1:22,5 Tor łukowy 15 st. skala G Piko G-R5 35215", "Model Kits"],
   ["Industrial & Scientific", "HP ASA 1,75mm Filament 1KG - Schwarz", "3D Printing & Additive Manufacturing > 3D Printer Filament"],
   ["Industrial & Scientific", "Tablero de Bambú Natural de 8x8x1/8'' (10PCS)", "3D Printing & Additive Manufacturing > Laser Engraving Materials"],
+  ["Industrial & Scientific", "Module laser 8×8×1/8'' Plaques acryliques opaques, brillantes et colorées (10 pcs)", "3D Printing & Additive Manufacturing > Laser Engraving Materials"],
+  ["Industrial & Scientific", "Creality K1 MAX Accessories Hub - AI Camera", "3D Printing & Additive Manufacturing > 3D Printer Accessories"],
+  ["Beauty", "Eau Sauvage Savon - Christian Dior Jabón 150 g", "Bath & Body", { advertiserName: "Sobelia" }],
+  ["Beauty", "Light Blue Pour Homme - Dolce & Gabbana Gaveæsker 125 ml", "Fragrances & Perfumes", { advertiserName: "Sobelia" }],
 
   ["Fashion", "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps", "Shoes > Heels"],
   ["Gaming", "PlayStation 5 Slim Console", "Consoles > PlayStation"],
