@@ -260,7 +260,7 @@ const cases = [
   ["Rexing NACS to CCS Adapter for EVs", "Automotive"],
   ["Innisfree Special Care Mask-Foot", "Beauty"],
   ["Cool Water Game - Davidoff Desodorante 75 ml", "Beauty"],
-  ["Millefiori Icon Classic Car Air Freshener", "Automotive"],,
+  ["Millefiori Icon Classic Car Air Freshener", "Automotive"],
   ["Voluspa 3 Wick Decorative Tin Candle | Gardenia Colonia 12Oz", "Home & Living"],
   ["Acqua Di Parma Luce Di Colonia Diffuser - 6Oz", "Home & Living"],
   ["Brocchi Travel Toiletry Bag | Black", "Fashion"],
@@ -318,7 +318,7 @@ const cases = [
   ["Clinique Smart Custom-Repair Eye Treatment", "Beauty", { advertiser: { name: "eCosmetics.com" } }],
   ["Instant Firmx Temporary Face Tightener Cream", "Beauty", { advertiser: { name: "eCosmetics.com" } }],
   ["Rexing Hard Travel Case Replacement", "Automotive"],
-  ["Millefiori Icon Classic Car Air Freshener", "Automotive"]
+  ["Millefiori Icon Classic Car Air Freshener", "Automotive"],
 
   ["Koszyk zanetowy do dalekich rzutow 40g, rakieta", "Sports"],
   ["Abba: The Visitors (CD)", "Books & Media"],
