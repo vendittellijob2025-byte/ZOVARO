@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T21:05:31.600Z",
+  "generatedAt": "2026-11-29T21:09:29.375Z",
   "selectedProductCount": 21820,
   "inventoryProductCount": 198631,
   "uniqueAdvertiserCount": 25,
@@ -379,7 +379,7 @@
     },
     {
       "name": "Arts, Crafts & Sewing",
-      "productCount": 1826,
+      "productCount": 1838,
       "unclassifiedProductCount": 5,
       "browseTree": [
         {
@@ -421,8 +421,8 @@
         {
           "name": "Crafts & Creative DIY",
           "path": "Crafts & Creative DIY",
-          "productCount": 248,
-          "directProductCount": 182,
+          "productCount": 260,
+          "directProductCount": 193,
           "children": [
             {
               "name": "Beads & Jewelry Making",
@@ -463,8 +463,8 @@
             {
               "name": "Paper Crafts",
               "path": "Crafts & Creative DIY > Paper Crafts",
-              "productCount": 40,
-              "directProductCount": 0,
+              "productCount": 41,
+              "directProductCount": 1,
               "children": [
                 {
                   "name": "Scrapbooking",
@@ -488,7 +488,7 @@
           "name": "Sewing & Textiles",
           "path": "Sewing & Textiles",
           "productCount": 1571,
-          "directProductCount": 732,
+          "directProductCount": 731,
           "children": [
             {
               "name": "Sewing Machines",
@@ -507,15 +507,15 @@
             {
               "name": "Yarn & Knitting",
               "path": "Sewing & Textiles > Yarn & Knitting",
-              "productCount": 634,
-              "directProductCount": 634,
+              "productCount": 633,
+              "directProductCount": 633,
               "children": []
             },
             {
               "name": "Needles & Notions",
               "path": "Sewing & Textiles > Needles & Notions",
-              "productCount": 131,
-              "directProductCount": 131,
+              "productCount": 133,
+              "directProductCount": 133,
               "children": []
             },
             {
@@ -2329,13 +2329,13 @@
     },
     {
       "name": "Books & Media",
-      "productCount": 2226,
-      "unclassifiedProductCount": 727,
+      "productCount": 2237,
+      "unclassifiedProductCount": 725,
       "browseTree": [
         {
           "name": "Books",
           "path": "Books",
-          "productCount": 408,
+          "productCount": 415,
           "directProductCount": 94,
           "children": [
             {
@@ -2348,8 +2348,8 @@
             {
               "name": "Nonfiction",
               "path": "Books > Nonfiction",
-              "productCount": 47,
-              "directProductCount": 47,
+              "productCount": 54,
+              "directProductCount": 54,
               "children": []
             },
             {
@@ -2399,14 +2399,14 @@
         {
           "name": "Music",
           "path": "Music",
-          "productCount": 210,
+          "productCount": 216,
           "directProductCount": 1,
           "children": [
             {
               "name": "CDs",
               "path": "Music > CDs",
-              "productCount": 192,
-              "directProductCount": 192,
+              "productCount": 198,
+              "directProductCount": 198,
               "children": []
             },
             {
@@ -3484,13 +3484,13 @@
     },
     {
       "name": "Fashion",
-      "productCount": 1754,
-      "unclassifiedProductCount": 164,
+      "productCount": 1755,
+      "unclassifiedProductCount": 163,
       "browseTree": [
         {
           "name": "Clothing",
           "path": "Clothing",
-          "productCount": 126,
+          "productCount": 123,
           "directProductCount": 0,
           "children": [
             {
@@ -3517,8 +3517,8 @@
             {
               "name": "Jeans & Trousers",
               "path": "Clothing > Jeans & Trousers",
-              "productCount": 24,
-              "directProductCount": 24,
+              "productCount": 21,
+              "directProductCount": 21,
               "children": []
             },
             {
@@ -3568,7 +3568,7 @@
         {
           "name": "Women's Clothing",
           "path": "Women's Clothing",
-          "productCount": 9,
+          "productCount": 10,
           "directProductCount": 5,
           "children": [
             {
@@ -3616,8 +3616,8 @@
             {
               "name": "Activewear",
               "path": "Women's Clothing > Activewear",
-              "productCount": 0,
-              "directProductCount": 0,
+              "productCount": 1,
+              "directProductCount": 1,
               "children": []
             },
             {
@@ -3917,8 +3917,8 @@
         {
           "name": "Accessories",
           "path": "Accessories",
-          "productCount": 420,
-          "directProductCount": 4,
+          "productCount": 424,
+          "directProductCount": 8,
           "children": [
             {
               "name": "Sunglasses",
@@ -4384,7 +4384,7 @@
     },
     {
       "name": "Gaming",
-      "productCount": 183,
+      "productCount": 184,
       "unclassifiedProductCount": 1,
       "browseTree": [
         {
@@ -4426,8 +4426,8 @@
         {
           "name": "Video Games",
           "path": "Video Games",
-          "productCount": 3,
-          "directProductCount": 1,
+          "productCount": 4,
+          "directProductCount": 2,
           "children": [
             {
               "name": "PlayStation Games",
@@ -4821,7 +4821,7 @@
     },
     {
       "name": "Health & Wellness",
-      "productCount": 1120,
+      "productCount": 1122,
       "unclassifiedProductCount": 314,
       "browseTree": [
         {
@@ -5368,8 +5368,8 @@
         {
           "name": "Medical Devices & Equipment",
           "path": "Medical Devices & Equipment",
-          "productCount": 19,
-          "directProductCount": 0,
+          "productCount": 20,
+          "directProductCount": 1,
           "children": [
             {
               "name": "Diagnostic & Monitoring Devices",
@@ -5467,7 +5467,7 @@
         {
           "name": "First Aid & Wound Care",
           "path": "First Aid & Wound Care",
-          "productCount": 6,
+          "productCount": 7,
           "directProductCount": 0,
           "children": [
             {
@@ -5536,8 +5536,8 @@
             {
               "name": "Hot & Cold Therapies",
               "path": "First Aid & Wound Care > Hot & Cold Therapies",
-              "productCount": 2,
-              "directProductCount": 2,
+              "productCount": 3,
+              "directProductCount": 3,
               "children": []
             }
           ]
@@ -5618,7 +5618,7 @@
     },
     {
       "name": "Home & Living",
-      "productCount": 1668,
+      "productCount": 1673,
       "unclassifiedProductCount": 118,
       "browseTree": [
         {
@@ -5874,8 +5874,8 @@
         {
           "name": "Cleaning & Household",
           "path": "Cleaning & Household",
-          "productCount": 28,
-          "directProductCount": 0,
+          "productCount": 29,
+          "directProductCount": 1,
           "children": [
             {
               "name": "Cleaning Tools",
@@ -5953,7 +5953,7 @@
         {
           "name": "Home Improvement",
           "path": "Home Improvement",
-          "productCount": 5,
+          "productCount": 9,
           "directProductCount": 0,
           "children": [
             {
@@ -5973,8 +5973,8 @@
             {
               "name": "Plumbing",
               "path": "Home Improvement > Plumbing",
-              "productCount": 1,
-              "directProductCount": 1,
+              "productCount": 5,
+              "directProductCount": 5,
               "children": []
             },
             {
@@ -6205,7 +6205,7 @@
     },
     {
       "name": "Musical Instruments & Studio",
-      "productCount": 419,
+      "productCount": 422,
       "unclassifiedProductCount": 14,
       "browseTree": [
         {
@@ -6333,8 +6333,8 @@
         {
           "name": "Instrument Accessories",
           "path": "Instrument Accessories",
-          "productCount": 61,
-          "directProductCount": 4,
+          "productCount": 64,
+          "directProductCount": 5,
           "children": [
             {
               "name": "Cases & Stands",
@@ -6346,8 +6346,8 @@
             {
               "name": "Strings & Reeds",
               "path": "Instrument Accessories > Strings & Reeds",
-              "productCount": 27,
-              "directProductCount": 27,
+              "productCount": 29,
+              "directProductCount": 29,
               "children": []
             },
             {
@@ -8188,7 +8188,7 @@
     },
     {
       "name": "Sports",
-      "productCount": 1829,
+      "productCount": 1833,
       "unclassifiedProductCount": 320,
       "browseTree": [
         {
@@ -8484,7 +8484,7 @@
         {
           "name": "Hunting",
           "path": "Hunting",
-          "productCount": 18,
+          "productCount": 20,
           "directProductCount": 0,
           "children": [
             {
@@ -8497,8 +8497,8 @@
             {
               "name": "Hunting Accessories",
               "path": "Hunting > Hunting Accessories",
-              "productCount": 8,
-              "directProductCount": 8,
+              "productCount": 9,
+              "directProductCount": 9,
               "children": []
             },
             {
@@ -8533,8 +8533,8 @@
             {
               "name": "Tactical Gear & Accessories",
               "path": "Hunting > Tactical Gear & Accessories",
-              "productCount": 4,
-              "directProductCount": 4,
+              "productCount": 5,
+              "directProductCount": 5,
               "children": []
             }
           ]
@@ -9533,7 +9533,7 @@
         {
           "name": "Fishing",
           "path": "Fishing",
-          "productCount": 92,
+          "productCount": 94,
           "directProductCount": 0,
           "children": [
             {
@@ -9560,8 +9560,8 @@
             {
               "name": "Fishing Tackle",
               "path": "Fishing > Fishing Tackle",
-              "productCount": 82,
-              "directProductCount": 82,
+              "productCount": 84,
+              "directProductCount": 84,
               "children": []
             },
             {
@@ -10003,7 +10003,7 @@
     },
     {
       "name": "Tools & DIY",
-      "productCount": 115,
+      "productCount": 118,
       "unclassifiedProductCount": 84,
       "browseTree": [
         {
@@ -10217,14 +10217,14 @@
         {
           "name": "Plumbing & Electrical Supplies",
           "path": "Plumbing & Electrical Supplies",
-          "productCount": 2,
+          "productCount": 4,
           "directProductCount": 0,
           "children": [
             {
               "name": "Pipes & Fittings",
               "path": "Plumbing & Electrical Supplies > Pipes & Fittings",
-              "productCount": 2,
-              "directProductCount": 2,
+              "productCount": 4,
+              "directProductCount": 4,
               "children": []
             },
             {
@@ -10303,14 +10303,14 @@
         {
           "name": "Measuring & Inspection",
           "path": "Measuring & Inspection",
-          "productCount": 0,
+          "productCount": 1,
           "directProductCount": 0,
           "children": [
             {
               "name": "Laser Levels",
               "path": "Measuring & Inspection > Laser Levels",
-              "productCount": 0,
-              "directProductCount": 0,
+              "productCount": 1,
+              "directProductCount": 1,
               "children": []
             },
             {
@@ -10347,7 +10347,7 @@
     },
     {
       "name": "Toys & Games",
-      "productCount": 429,
+      "productCount": 430,
       "unclassifiedProductCount": 108,
       "browseTree": [
         {
@@ -10570,8 +10570,8 @@
         {
           "name": "Model Kits",
           "path": "Model Kits",
-          "productCount": 41,
-          "directProductCount": 41,
+          "productCount": 42,
+          "directProductCount": 42,
           "children": []
         },
         {
@@ -10885,20 +10885,20 @@
     "Food Delivery & Restaurant Orders",
     "Real Estate"
   ],
-  "otherProductCount": 1422,
+  "otherProductCount": 1379,
   "unknownCategories": [
     {
       "name": "Other",
-      "count": 1422
+      "count": 1379
     }
   ],
   "categoryQuality": {
     "taxonomyNodeCount": 1484,
-    "usedTaxonomyNodeCount": 397,
-    "emptyTaxonomyNodeCount": 1087,
-    "productsWithKnownSubcategory": 16725,
+    "usedTaxonomyNodeCount": 400,
+    "emptyTaxonomyNodeCount": 1084,
+    "productsWithKnownSubcategory": 16771,
     "productsWithInvalidSubcategory": 0,
-    "productsWithoutSubcategory": 5095,
+    "productsWithoutSubcategory": 5049,
     "unclassifiedByCategory": [
       {
         "category": "Industrial & Scientific",
@@ -10906,7 +10906,7 @@
       },
       {
         "category": "Books & Media",
-        "count": 727
+        "count": 725
       },
       {
         "category": "Beauty",
@@ -10922,7 +10922,7 @@
       },
       {
         "category": "Fashion",
-        "count": 164
+        "count": 163
       },
       {
         "category": "Home & Living",
@@ -10982,8 +10982,8 @@
       }
     ],
     "classificationStatusCounts": {
-      "needs_classification": 5095,
-      "provisional": 16725
+      "needs_classification": 5049,
+      "provisional": 16771
     },
     "amazonReference": {
       "productsWithBrowsePath": 0,
@@ -11009,11 +11009,11 @@
       },
       {
         "path": "Arts, Crafts & Sewing > Sewing & Textiles",
-        "productCount": 732
+        "productCount": 731
       },
       {
         "path": "Arts, Crafts & Sewing > Sewing & Textiles > Yarn & Knitting",
-        "productCount": 634
+        "productCount": 633
       },
       {
         "path": "Beauty > Fragrances & Perfumes",
@@ -11073,15 +11073,15 @@
       },
       {
         "path": "Books & Media > Music > CDs",
-        "productCount": 192
+        "productCount": 198
+      },
+      {
+        "path": "Arts, Crafts & Sewing > Crafts & Creative DIY",
+        "productCount": 193
       },
       {
         "path": "Home & Living > Kitchen & Dining > Drinkware",
         "productCount": 183
-      },
-      {
-        "path": "Arts, Crafts & Sewing > Crafts & Creative DIY",
-        "productCount": 182
       },
       {
         "path": "Sports > Sports Apparel > Sports Clothing",
@@ -11101,7 +11101,7 @@
       },
       {
         "path": "Arts, Crafts & Sewing > Sewing & Textiles > Needles & Notions",
-        "productCount": 131
+        "productCount": 133
       },
       {
         "path": "Accessible & Adaptive Living > Mobility & Independence",
@@ -11168,12 +11168,12 @@
         "productCount": 86
       },
       {
-        "path": "Automotive > Car Parts > Body Parts & Trim",
+        "path": "Sports > Fishing > Fishing Tackle",
         "productCount": 84
       },
       {
-        "path": "Sports > Fishing > Fishing Tackle",
-        "productCount": 82
+        "path": "Automotive > Car Parts > Body Parts & Trim",
+        "productCount": 84
       },
       {
         "path": "Electronics > Audio",
@@ -11232,12 +11232,12 @@
         "productCount": 55
       },
       {
-        "path": "Food & Grocery > Beverages > Tea",
-        "productCount": 50
+        "path": "Books & Media > Books > Nonfiction",
+        "productCount": 54
       },
       {
-        "path": "Books & Media > Books > Nonfiction",
-        "productCount": 47
+        "path": "Food & Grocery > Beverages > Tea",
+        "productCount": 50
       },
       {
         "path": "Office & Technology > Software > Utilities",
@@ -11264,15 +11264,15 @@
         "productCount": 42
       },
       {
+        "path": "Toys & Games > Model Kits",
+        "productCount": 42
+      },
+      {
         "path": "Pets > Cats",
         "productCount": 42
       },
       {
         "path": "Electronics > Phones & Tablets > Smartphones > Apple iPhone",
-        "productCount": 41
-      },
-      {
-        "path": "Toys & Games > Model Kits",
         "productCount": 41
       },
       {
@@ -11308,6 +11308,10 @@
         "productCount": 30
       },
       {
+        "path": "Musical Instruments & Studio > Instrument Accessories > Strings & Reeds",
+        "productCount": 29
+      },
+      {
         "path": "Industrial & Scientific > 3D Printing & Additive Manufacturing > Laser Engraving Equipment",
         "productCount": 29
       },
@@ -11324,10 +11328,6 @@
         "productCount": 28
       },
       {
-        "path": "Musical Instruments & Studio > Instrument Accessories > Strings & Reeds",
-        "productCount": 27
-      },
-      {
         "path": "Electronics > Cameras & Photography",
         "productCount": 26
       },
@@ -11338,10 +11338,6 @@
       {
         "path": "Health & Wellness > Nutrition > Vitamins, Minerals & Supplements > Vitamin C",
         "productCount": 25
-      },
-      {
-        "path": "Fashion > Clothing > Jeans & Trousers",
-        "productCount": 24
       },
       {
         "path": "Health & Wellness > Oral Hygiene > Mouthwash",
@@ -11366,6 +11362,10 @@
       {
         "path": "Home & Living > Bedding & Bath",
         "productCount": 22
+      },
+      {
+        "path": "Fashion > Clothing > Jeans & Trousers",
+        "productCount": 21
       },
       {
         "path": "Beauty > Gift Sets & Vouchers",
@@ -11395,82 +11395,10 @@
     "otherByAdvertiser": [
       {
         "advertiser": "Allegro.pl",
-        "productCount": 1422
+        "productCount": 1379
       }
     ],
     "otherExamples": [
-      {
-        "title": "Split shungite Original 150 g Water Filter",
-        "brand": "Targovyj Dom",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>SZUNGIT ORYGINALNY Z KARELII 150 g - naturalny filtr i aktywator wody</h1><h1>NAJWAŻNIEJSZE WŁAŚCIWOŚCI</h1><ul><li>Łagodzi ból, likwiduje stany zapalne, przywraca odporność.</"
-      },
-      {
-        "title": "Energetic Mixture Shungite Silicon Quartz 380 g",
-        "brand": "Prirodniy Celitel",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>ENERGETYCZNA MIESZANKA - SZUNGIT, KRZEM CZARNY, KWARC GÓRSKI 380 g - ORYGINALNA Z ROSJI</h1><h1>NAJWAŻNIEJSZE WŁAŚCIWOŚCI</h1><p><b>Unikalny kompleks 3 najstarszych minerałów p"
-      },
-      {
-        "title": "Mixture: rose quartz, sand, jade, flint, shungite",
-        "brand": "Prirodniy Celitel",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>ELIKSIR MŁODOŚCI ORYGINALNY   - filtr wody przeciwutleniacz 380 g</h1><h1>NAJWAŻNIEJSZE WŁAŚCIWOŚCI</h1><p><b>Unikalny kompleks 5 najstarszych minerałów planety</b></p><ul><li>"
-      },
-      {
-        "title": "Split shungite Original 500 g Water Filter",
-        "brand": "Aram Natura",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>SZUNGIT ORYGINALNY Z KARELII 500 g - naturalny filtr i aktywator wody</h1><h1>NAJWAŻNIEJSZE WŁAŚCIWOŚCI</h1><ul><li><b>Właściwości filtra wody</b>: Korzystnie wpływa na zdrowie"
-      },
-      {
-        "title": "#mom Maria Natalia Tymańska",
-        "brand": "Pascal",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "#mama Maria Natalia Tymańska"
-      },
-      {
-        "title": "Warzywniak Forgotten flavors Tomasz Purol",
-        "brand": "Pascal",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Warzywniak. Zapomniane smaki</h1>\n<p>Autor:Tomasz Purol</p> <p><b>Zapomniane smaki</b></p><p><b>Niezapomniane wrażenia</b></p><p><b>Słodkawy pasternak, korzenny topinambur, szp"
-      },
-      {
-        "title": "Reebok Reversible CrossFit Top Bra, size Xs",
-        "brand": "Reebok",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Top Reebok CF BRATOP Z79435</h1><ul><li>Materiał: 73% Poliamid, 27% Elastan</li><li>Kolor :&nbsp;Niebieski, Żółty</li><li>Cechy dodatkowe<b>:</b>&nbsp;Dwustronny</li><li>Szerok"
-      },
-      {
-        "title": "Duże Nożyczki Krawieckie Tytanowe Mocne Ostre Nożyce Do Tkanin Materiałów",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Profesjonalne nożyczki z dużymi, masywnymi ostrzami.</h1> <ul><li>Nożyczki te charakteryzuje się szerokim zastosowaniem.</li><li>Ostrza wykonane ze stali nierdzewnej.</li><li>E"
-      },
       {
         "title": "Wielka Kolekcja Komiksów Marvela 142 Thor",
         "brand": "",
@@ -11490,96 +11418,6 @@
         "description": "<h1>Olejek zapachowy 12ml ZAPACH ŚWIĄT BOŻE NARODZENIE</h1><h1>OLEJEK ZAPACHOWY ZAPACH ŚWIĄT 12 ML</h1>\n<p><b>Olejek zapachowy </b>jest mieszaniną wielu składników ,z których zdecy"
       },
       {
-        "title": "Sznurek makrama Bobbiny 3mm 3PLY skręcany Mgiełka",
-        "brand": "Bobbiny",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h2>Sznurek potrójnie skręcany 3PLY 3 mm renomowanej marki Bobbiny, kolor Mgiełka&#xa0; (Misty).</h2><p>Ten sznurek jest idealny zarówno do małych jak i dużych projektów - makram ś"
-      },
-      {
-        "title": "Opracowanie Streszczenie Zeszyt 4 Iliada Homera",
-        "brand": "Biblios",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Opracowanie Streszczenie Zeszyt 4 Iliada Homera"
-      },
-      {
-        "title": "Fabryka Jutra Szymon Hołownia",
-        "brand": "Znak Społeczny Instytut Wydawniczy Sp. z o. o.",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Fabryka Jutra Szymon Hołownia"
-      },
-      {
-        "title": "Klamerki drewniane 47mm (12)",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Klamerki drewniane 47mm (12)</h1>\n<p>Kod produktu:&#xa0;AG4157</p>\n<ul><li><b>Rodzaj:</b> Klamerki</li></ul> <p><b>Drewniane klamerki</b>&#xa0;marki&#xa0;<b>Galeria Papieru</b>"
-      },
-      {
-        "title": "Wykrojnik Dies Saksofon Z Nutkami",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>Wykrojnik do wycinania i wytłaczania okrągła ramka</p><p>Wymiary - 3 / 6,5 cm</p><p>Zapraszam.</p>"
-      },
-      {
-        "title": "Sanitas Poduszka elektryczna 100 W 40x30 cm SHK43",
-        "brand": "Sanitas",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>SANITAS Poduszka elektryczna SHK 43 100 W</h1><ul>\n<li>wyjątkowo miękki, oddychający materiał wierzchni</li>\n<li>6 poziomów regulacji temperatury</li>\n<li>szybkie rozgrzewanie<"
-      },
-      {
-        "title": "Spray do czyszczenia i dezynfekcji aparatu 125ml",
-        "brand": "Cedis",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>Spray Cedis z atomizerem to praktyczny środek do czyszczenia i dezynfekcji aparatów słuchowych i wkładek usznych. Opakowanie ma pojemność 125ml i jest bardzo wydajne.</p><p>Środ"
-      },
-      {
-        "title": "Igły do grubego haftu karnet John James 2 szt 2415",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p><b>IGŁY DO GRUBEGO HAFTU</b></p><p>Zestaw 2 igieł jednego rozmiaru z długimi uchami i zaokrąglonymi ostrzami (dzięki temu igła nie niszczy włókien tkaniny).</p><p><b>Rozmiar 14<"
-      },
-      {
-        "title": "Wersal, prawo krwi Elizabeth Massie",
-        "brand": "Książnica",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>Władza, namiętności, intrygi na dworze Króla Słońce.</p><p>Ekscytująca opowieść o Ludwiku XIV - jednym z największych monarchów świata i jego młodszym bracie Filipie, żyjącym w "
-      },
-      {
-        "title": "Trójnik Rozgałęzienie Do Systemów 6-CIO Komorowych",
-        "brand": "Pressmatic",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h2>TRÓJNIK ROZGAŁĘZIENIE DO SYSTEMÓW 6-CIO KOMOROWYCH</h2><p>Zestaw rozdzielający do podłączenia trzech mankietów 6-komorowych jednocześnie.</p><p>Pasuje do mankietów dedykowanych"
-      },
-      {
         "title": "Kurtka Na Klatkę Piersiową Oraz Ręcę, 16- Komorowa",
         "brand": "Pressmatic",
         "advertiser": "Allegro.pl",
@@ -11587,177 +11425,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "<h2>KURTKA NA KLATKĘ PIERSIOWĄ ORAZ RĘCĘ, 16- KOMOROWA</h2>\n<p>Kurtka uciskowa 16-komorowa jest przeznaczona do stosowania z urządzeniem do presoterapii PRESSMATIC PM-24000D. Z uwa"
-      },
-      {
-        "title": "A9402 Model samochodu do sklejania Citroën 2 CV",
-        "brand": "Revell",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h2>Citroën 2 CV Cocorico&#xa0;- model kultowego francuskiego samochodu osobowego produkowanego w latach 1948-1990.</h2>\n<p>-</p>\n<p><b>W zestawie:</b></p>\n<p><b>- model</b></p>\n<p"
-      },
-      {
-        "title": "Pikmin 3 Deluxe Switch",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p></p>\n<p></p>\n<p>Akcja przedstawiona w Pikmin 3 Deluxe rozgrywa się na planecie PNF-404. Trójka bohaterów zostaje wysłana do tego miejsca, by zdobyć zapasy żywności dla swojej oj"
-      },
-      {
-        "title": "Śrut Jsb Exact Jumbo do wiatrówek 5,52 250szt",
-        "brand": "JSB",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Śrut JSB Exact JUMBO do wiatrówek 5,52 250szt</h1><p><b>Śrut JSB Exact 5,52 250 szt</b> - najwyższej jakości śrut czeskiego producenta JSB, z zaokrąglonym czubkiem, dzięki czem"
-      },
-      {
-        "title": "Stanowisko Karpiowe Tri Pod Anaconda X-Covery Pod",
-        "brand": "Anaconda",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Stanowisko Karpiowe Tri Pod ANACONDA X-Covery PodStanowisko Tri Pod Anaconda X-Covery Pod</h1><p> </p> <p>Kategoria: <b>Tripody</b></p> <p>Producent: <b>Anaconda</b></p> <p>Kod"
-      },
-      {
-        "title": "Stanowisko Tri Pod Anaconda X-Covery Pod",
-        "brand": "Anaconda",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Stanowisko Tri Pod ANACONDA X-Covery PodStanowisko Tri Pod Anaconda X-Covery Pod</h1><p> </p> <p>Kategoria: <b>Tripody</b></p> <p>Producent: <b>Anaconda</b></p> <p>Kod produktu"
-      },
-      {
-        "title": "Przypinka Albania Flaga Pins Wpinka Albanii falista",
-        "brand": "Flagi-Shop Hurtownia Flag",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>Na tej aukcji<b>&#xa0;flagi-shop</b>&#xa0;oferuje:</p><h1>PRZYPINKA ALBANIA</h1><ul><li><b>WYSOKA JAKOŚĆ</b></li><li><b>INTENSYWNE KOLORY</b></li><li><b>NAKŁADKA ZACISKAJĄCA</b>"
-      },
-      {
-        "title": "Siłownik AMB162 120/90 Danfoss do Hre Hrb 082H0223",
-        "brand": "Danfoss",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p><b>Elektryczny siłownik obrotowy&nbsp;</b><b>AMB 162</b></p><p><b>z 3-punktowym&nbsp;</b><b>sygnałem sterującym,</b></p><p><b>zasilaniem:</b><b>230V,</b></p><p><b>prędkością:</b"
-      },
-      {
-        "title": "Peja/Slums Attack Remisja [szybka Wysyłka]",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Peja/Slums Attack Remisja [szybka Wysyłka]"
-      },
-      {
-        "title": "Przypinka Algieria Pins Flaga Algeria falista",
-        "brand": "Flagi-Shop Hurtownia Flag",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>Na tej aukcji<b>&#xa0;flagi-shop</b>&#xa0;oferuje:</p><h1>PRZYPINKA ALGIERIA</h1><ul><li><b>WYSOKA JAKOŚĆ</b></li><li><b>INTENSYWNE KOLORY</b></li><li><b>NAKŁADKA ZACISKAJĄCA</b"
-      },
-      {
-        "title": "Peja Remisja (Edycja Specjalna) [szybka Wysyłka]",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Peja Remisja (Edycja Specjalna) [szybka Wysyłka]"
-      },
-      {
-        "title": "Peja/Slums Attack/ prod. Magiera 25_godzin",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Peja/Slums Attack/ prod. Magiera 25_godzin"
-      },
-      {
-        "title": "Eldo 27 Reedycja [szybka Wysyłka]",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Eldo 27 Reedycja [szybka Wysyłka]"
-      },
-      {
-        "title": "Dar ks. Arkadiusz Paśnik",
-        "brand": "Edycja Świętego Pawła",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>ks. Arkadiusz Paśnik \"Dar\"</h1> <p>Autor i jednocześnie bohater tej powieści, ks. Arkadiusz Paśnik, to człowiek z wykraczającą poza jego życie niezwykłą historią, którą opisał "
-      },
-      {
-        "title": "Akumulator Bateria LiPo Li-Po 7,4v 2600mAh Ak M4 G36 M14 Pakiet",
-        "brand": "Electro River",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>AKUMULATOR LIPO</h1><ul><li><b>Akumulator 7,4V 2600mAh 20C</b></li><li><b>Technologia Subzero Power®</b></li><li><b>System NanoSafe®</b></li><li><b>Rodzaj ogniw</b>: LiPo</li><"
-      },
-      {
-        "title": "Evans E14ER15 e-ring tłumik pierścień 14",
-        "brand": "Evans",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>EVANS E14ER15 e-ring tłumik pierścień 14\"</p><p> E-Ring to łatwy w użyciu, zewnętrzny pierścień tłumiący harmoniczne, swobodnie „unoszący” się na powierzchni naciągu. </p><p> Za"
-      },
-      {
-        "title": "Miłość ks. Arkadiusz Paśnik",
-        "brand": "Edycja Świętego Pawła",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Miłość i jej odcienie według ks. Arkadiusza Paśnika</h1><h2>„Miłość” – kolejna książka ks. Arkadiusza Paśnika, wydana nakładem Edycji Świętego Pawła, tak jak pozostałe ma szans"
-      },
-      {
-        "title": "Laser krzyżowy 3x360 Leica Lino L6Rs",
-        "brand": "Leica",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Leica Lino L6R</h1><p>Laser krzyżowy (liniowy) Leica Lino L6 to&nbsp;profesjonalne urządzenie dla&nbsp;wymagającego użytkownika, który oczekuje od instrumentu laserowego najwyż"
-      },
-      {
-        "title": "Vandoren SR204 stroik do sax sopran r.4",
-        "brand": "Vandoren",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>Vandoren SR204 stroik do sax sopran r.4</p><p> Stroiki Tradycyjne Konstrukcja tych stroików pozwala uzyskać maksymalnie czysty ton dzięki połączeniu dwóch czynników: </p><p> bar"
-      },
-      {
-        "title": "D'Addario EXP115 struny elektryczne 11-49",
-        "brand": "D'addario",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "D'Addario EXP115 struny elektryczne 11-49"
       },
       {
         "title": "8 gwiazdek Naszywka Termo Haftowana 100x35mm",
@@ -11776,15 +11443,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "<p>Naklejki z pianki w kilku kolorach i rozmiarach znakomicie wyzwalają dziecięcą aktywność twórczą wszelkiego rodzaju.</p><p>Doskonale sprawdzają się w cardmakingu, scrapbookingu "
-      },
-      {
-        "title": "Przypinka Litwa Pins Flaga Litwy falista",
-        "brand": "Flagi-Shop Hurtownia Flag",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>Na tej aukcji<b>&#xa0;flagi-shop</b>&#xa0;oferuje:</p><h1>PRZYPINKA LITWA</h1><ul><li><b>WYSOKA JAKOŚĆ</b></li><li><b>INTENSYWNE KOLORY</b></li><li><b>NAKŁADKA ZACISKAJĄCA</b></"
       },
       {
         "title": "D'Addario EJ43 Pro-Arte, miękki naciąg",
@@ -11839,15 +11497,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "<h1>Żyt Toster 6 miejsc po przecinku [SZYBKA WYSYŁKA]</h1> <p>\"6 miejsc po przecinku\" to powrót jednej z najbardziej charakterystycznych i i bezkompromisowych stylówek, po latach n"
-      },
-      {
-        "title": "Przypinka Tanzania Pins Flaga Tanzanii falista",
-        "brand": "Flagi-Shop Hurtownia Flag",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>Na tej aukcji<b>&#xa0;flagi-shop</b>&#xa0;oferuje:</p><h1>PRZYPINKA TANZANIA</h1><ul><li><b>WYSOKA JAKOŚĆ</b></li><li><b>INTENSYWNE KOLORY</b></li><li><b>NAKŁADKA ZACISKAJĄCA</b"
       },
       {
         "title": "Naklejki Piankowe serca kwiatki motylki 100 szt",
@@ -12748,6 +12397,357 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "<h1>FlatOut 2</h1><p><b>Przedmiot aukcji:&#xa0;</b>Klucz aktywacyjny do platformy&#xa0;<b>Steam</b></p><p><b>Przeznaczenie:</b>&#xa0;Komputer PC</p><p><b>Wersja językowa: </b>Angie"
+      },
+      {
+        "title": "Vallejo Farba Model Color 018 Flat Flesh 70955",
+        "brand": "Vallejo",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Vallejo Farba Model Color 018 Flat Flesh 70955"
+      },
+      {
+        "title": "Wieszak uchwyt rowerowy ścienny Pgr 5",
+        "brand": "Velano",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Wieszak rowerowy ścienny - PGR 5</h1><p>Wieszak na rower pozwoli nam zaoszczędzić miejsce i bezpiecznie przechowywać rower wieszając go za ramę. Uniwersalny rozmiar pasuje do k"
+      },
+      {
+        "title": "Pomysł dla niej/ dla niego Diy zdjęcia",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<ul><li><b>Zbliża się ważna okazja a Ty szukasz prezentu ?</b></li><li><b>Twój spokój zaburza ciągłe myślenie co kupić na rocznice żonie ?</b></li><li><b>A może wykorzystałaś już w"
+      },
+      {
+        "title": "Długopis taktyczny kubotan Mil-Tec Pro policja samoobrona 8w1 czarny",
+        "brand": "Mil-Tec",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h2>Długopis taktyczny kubotan Mil-Tec Pro policja samoobrona 8w1 czarny [15990200]</h2><p><b>Parametry:</b></p><ul><li>Model: Długopis taktyczny Black Cobra</li><li>Zaawansowane r"
+      },
+      {
+        "title": "Haczyki Jig Mustad 32755-BN roz. 1/0 10 sztuk",
+        "brand": "Mustad",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>ORYGINALNE HACZYKI JIGOWE ZNANEJ I CENIONEJ NA RYNKU NORWESKIEJ FIRMY MUSTAD MODEL-32755.</h1><h1>HAKI SĄ PRZEZNACZONE DO ODLEWU GŁÓWEK JIGOWYCH NA FORMACH TYPU DO-IT ORAZ INNY"
+      },
+      {
+        "title": "Haczyki Jig Mustad 32755-BN roz. 1 25 sztuk",
+        "brand": "Mustad",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>ORYGINALNE HACZYKI JIGOWE ZNANEJ I CENIONEJ NA RYNKU NORWESKIEJ FIRMY MUSTAD MODEL-32755.</h1><h1>HAKI SĄ PRZEZNACZONE DO ODLEWU GŁÓWEK JIGOWYCH NA FORMACH TYPU DO-IT ORAZ INNY"
+      },
+      {
+        "title": "Buty Do Tańca Taneczne Latino Salsa Czarne Dziewczęce 3cm",
+        "brand": "Lelka",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p><b>Model LELKA FLORENCJA 602 - 3cm - BLACK</b></p><p>Piękne, wygodne i eleganckie buty do tańców latynoamerykańskich i nie tylko.</p><p>Wysokiej jakości satynowy materiał, bardz"
+      },
+      {
+        "title": "Pilarka Łańcuchowa Akumulator Makita DUC353 2x 6Ah",
+        "brand": "Makita",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>MAKITA Akumulatorowa Pilarka DUC353Z</h1><h2>+ZESTAW ZASILAJACY:</h2><ul><li><b>2x Akumulator 6.0 Ah</b></li><li><b>Ładowarka 2-gniazdowa DC18RD</b></li></ul><h1>Wersja ze Stal"
+      },
+      {
+        "title": "Pilarka Łańcuchowa Aku Makita DUC353 Zestaw 2x 6Ah",
+        "brand": "Makita",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>MAKITA Akumulatorowa Pilarka DUC353Z</h1><h2>+ZESTAW ZASILAJACY:</h2><ul><li><b>2x Akumulator 6.0 Ah</b></li><li><b>Ładowarka 2-gniazdowa DC18RD</b></li></ul><h1>Wersja ze Stal"
+      },
+      {
+        "title": "M-Tac Naszywka Taktyczna Pvc Wojskowa No Knife No Life 3D Black/White",
+        "brand": "M-Tac",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h2>Naszywka M-Tac No Knife – No Life 3D PVC | Taktyczna naszywka na rzep</h2><p>Szukasz unikalnej naszywki wojskowej, która podkreśli Twój styl i charakter? <b>Naszywka M-Tac No K"
+      },
+      {
+        "title": "Ochraniacze na kolana i łokcie 4 częściowe licencja Kubuś Puchatek Yellow",
+        "brand": "Disney",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>W branży DZIAŁAMY BEZ PRZERWY <b>od roku 1995</b>!</p><p><b>CW-P</b> to firma handlowa z Warszawy, dystrybutor największej gamy rowerków dziecięcych, <b>części i akcesoriów rowe"
+      },
+      {
+        "title": "Adidas biustonosz sportowy drst volley M",
+        "brand": "adidas",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Adidas biustonosz sportowy drst volley M"
+      },
+      {
+        "title": "Sznurek Bawełniany Makrama 5mm-100m SkręcanyGrafit",
+        "brand": "bez marki",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Sznurek Bawełniany Makrama 5mm-100m SkręcanyGrafit"
+      },
+      {
+        "title": "Druty Prym KnitPro do łączenia z żyłką 3,5 mm",
+        "brand": "KnitPro",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>DRUTY DREWNIANE PRYM KNIT PRO DO ŁĄCZENIA Z ŻYŁKĄ</h1><p><b>NUMER ARTYKUŁU 223 323</b></p><p><b>Końcówki drutów okrągłych NATURAL są wykonane z lakierowanego drewna i dzięki gł"
+      },
+      {
+        "title": "Skoczki Paw Psi Patrol Gra Zręcznościowa Trefl",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Skoczki Paw Psi Patrol Gra Zręcznościowa Trefl"
+      },
+      {
+        "title": "DeWalt DCK2060D2T wkrętarka DCD778 DCF787 2x2Ah",
+        "brand": "DeWalt",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Uwaga! DeWALT wprowadza nowe modele ładowarek, które mogą różnić się wyglądem od tych na zdjęciach. Kupując produkt, możesz otrzymać jeden z tych modeli. Nie martw się – zarówno"
+      },
+      {
+        "title": "Nici Miyuki nylonowe Nutmeg -15 szpulka 50 m",
+        "brand": "Miyuki",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>WITAMY W SKLEPIE WERA_ART</h1> <p>Profesjonalne, bardzo mocne nici Miyuki, pokryte specjalną woskową powłoką, która&#xa0; zapobiega plątaniu się nici.</p><p>Nici Miyuki polecan"
+      },
+      {
+        "title": "Materac 180x200 Koniec Z Bólem Pleców Bestseller Ulga Dla Kręgosłupa Polska",
+        "brand": "Strefa Spania",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>⭐MATERAC 180×200 – KONIEC Z BÓLEM PLECÓW⭐</h1><p>Ulga dla kręgosłupa • Wysoki komfort snu • Polski produkt</p><p>Duża powierzchnia 180×200 zapewnia wygodę dla dwóch osób, a spe"
+      },
+      {
+        "title": "Oczka metalowe kaletnicze 10 mm 10 sztuk Złote",
+        "brand": "Fleczki",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p><b>Oczko metalowe z podkładką 10 mm</b></p><ul><li>średnica wewnętrzna:<b> 10 mm</b></li><li>średnica zewnętrzna: <b>19,5 mm</b></li><li>wysokość:<b> 5,5 mm</b></li><li>kolor: <"
+      },
+      {
+        "title": "Gwh L4818 MiG-29 Smt Fulcrum 9-19 1:48",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>GWH L4818 MiG-29 SMT Fulcrum 9-19 1:48</h1><p>Zestaw zawiera jeden nie złożony i nie pomalowany plastikowy model do sklejania. Zestaw nie zawiera farb, pędzla oraz kleju.</p><p"
+      },
+      {
+        "title": "Miyuki Bugle #2-0401F Black Matted 6x1,7 mm",
+        "brand": "Miyuki",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>WITAMY W SKLEPIE WERA_ART</h1> <p>Miyuki to najwyższej jakości japońskie koraliki znane od wielu lat na całym świecie.</p><p>Bugle - koraliki cylindryczne, stworzone są do bead"
+      },
+      {
+        "title": "linka do roweru Gerda Flex 1200/8S linka",
+        "brand": "Gerda",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Zapięcie rowerowe Gerda FLex 1200/8S</h1><ul><li>linka zamykana na klucz</li><li>długość linki - 120 cm</li><li>grubość linki - 8 mm</li></ul><h2>Specyfikacja:</h2><ul><li>dług"
+      },
+      {
+        "title": "Haczyki Jig Mustad 32755-NI roz. 5/0 25 sztuk",
+        "brand": "Mustad",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>ORYGINALNE HACZYKI JIGOWE ZNANEJ I CENIONEJ NA RYNKU NORWESKIEJ FIRMY MUSTAD MODEL-32755.</h1><h1>HAKI SĄ PRZEZNACZONE DO ODLEWU GŁÓWEK JIGOWYCH NA FORMACH TYPU DO-IT ORAZ INNY"
+      },
+      {
+        "title": "linka do roweru Gerda Flex 1200/8V linka rowerowa",
+        "brand": "Gerda",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Zapięcie rowerowe Gerda Flex 1200/8V</h1><ul><li>linka zamykana na klucz</li><li>długość linki - 120 cm</li><li>grubość linki - 8 mm</li></ul><h2>Specyfikacja:</h2><ul><li>dług"
+      },
+      {
+        "title": "50649 Mówiące Pióro 500 Pytań Zwierzęta Clementoni",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "50649 Mówiące Pióro 500 Pytań Zwierzęta Clementoni"
+      },
+      {
+        "title": "Haczyki Jig Mustad 32755-NI roz. 4/0 25 sztuk",
+        "brand": "Mustad",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>ORYGINALNE HACZYKI JIGOWE ZNANEJ I CENIONEJ NA RYNKU NORWESKIEJ FIRMY MUSTAD MODEL-32755.</h1><h1>HAKI SĄ PRZEZNACZONE DO ODLEWU GŁÓWEK JIGOWYCH NA FORMACH TYPU DO-IT ORAZ INNY"
+      },
+      {
+        "title": "Polskie monety obiegowe II Rp 1923-33 album I Tom",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>CAŁKOWITA NOWOŚĆ !!!!!</p><h1>Album na obiegowe monety z okresu II RP - tom I obejmuje lata 1923 - 1933.</h1><p>- wydawnictwo E-hobby</p><p>- format 18 x 24 cm</p><p>- 5 kart al"
+      },
+      {
+        "title": "Haczyki Jig Mustad 32755-NI roz. 3/0 25 sztuk",
+        "brand": "Mustad",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>ORYGINALNE HACZYKI JIGOWE ZNANEJ I CENIONEJ NA RYNKU NORWESKIEJ FIRMY MUSTAD MODEL-32755.</h1><h1>HAKI SĄ PRZEZNACZONE DO ODLEWU GŁÓWEK JIGOWYCH NA FORMACH TYPU DO-IT ORAZ INNY"
+      },
+      {
+        "title": "Główki Do Szczoteczek Teesa Sonic Black Medium",
+        "brand": "Teesa",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>GŁÓWKI DO SZCZOTECZEK TEESA SONIC BLACK MEDIUM</h1><p>Główki w szczoteczkach marki Teesa są wymienne. Oprócz końcówki ze&nbsp;<b>średniej twardości włosiem</b>, która jest&nbsp"
+      },
+      {
+        "title": "RWD-8 Pws zestaw podarunkowy Mirage 848092",
+        "brand": "Mirage Hobby",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "RWD-8 Pws zestaw podarunkowy Mirage 848092"
+      },
+      {
+        "title": "Główki Do Szczoteczek Teesa Sonic/sonic Pro Hard",
+        "brand": "Teesa",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>GŁÓWKI DO SZCZOTECZEK TEESA SONIC/SONIC PRO HARD</h1><p>Główki w szczoteczkach marki Teesa są <b>wymienne</b>. Oprócz końcówki ze średniej twardości włosiem, która jest dołączo"
+      },
+      {
+        "title": "Sznurek 2mm Bawełniany Do Makram J. Fioletowy 300m",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>SZNUREK BAWEŁNIANY SKRĘCANY</h1><p>Sznurek o średnicy 2mm skręcany, BEZ RDZENIA 100% bawełna. Idealny do wyrobu makram, szydełkowania, biżuterii, plecenia bransoletek, dywanikó"
+      },
+      {
+        "title": "Haczyki Jig Mustad 32755-NI roz. 1/0 25 sztuk",
+        "brand": "Mustad",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>ORYGINALNE HACZYKI JIGOWE ZNANEJ I CENIONEJ NA RYNKU NORWESKIEJ FIRMY MUSTAD MODEL-32755.</h1><h1>HAKI SĄ PRZEZNACZONE DO ODLEWU GŁÓWEK JIGOWYCH NA FORMACH TYPU DO-IT ORAZ INNY"
+      },
+      {
+        "title": "Gaudi encykloedia sztuki arkady",
+        "brand": "Arkady",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Gaudi encykloedia sztuki arkady"
+      },
+      {
+        "title": "linka do roweru Gerda Kombo Flex 1000/10C na szyfr",
+        "brand": "Gerda",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Zapięcie Gerda Kombo Flex 1000/10C</h1><ul><li>linka zamykana mechanizmem szyfrowym</li><li>długość linki - 100 cm</li><li>grubość linki - 10 mm</li></ul><h2>Specyfikacja:</h2>"
+      },
+      {
+        "title": "linka do roweru Gerda Kombo Flex 1000/8C na szyfr",
+        "brand": "Gerda",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Zapięcie rowerowe Gerda Kombo Flex 1000/8C</h1><ul><li>linka zamykana mechanizmem szyfrowym</li><li>długość linki - 100 cm</li><li>grubość linki - 8 mm</li></ul><h2>Specyfikacj"
+      },
+      {
+        "title": "linka do roweru Gerda Kombo Flex 1200/8C na szyfr",
+        "brand": "Gerda",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Zapięcie Gerda Kombo Flex 1200/8C</h1><ul><li>linka zamykana mechanizmem szyfrowym</li><li>długość linki - 120 cm</li><li>grubość linki - 8 mm</li></ul><h2>Specyfikacja:</h2><u"
+      },
+      {
+        "title": "Jajo jajko marakas czerwone",
+        "brand": "Kera",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Świetny instrument rytmiczny zarówno dla dzieci jak i dorosłych.</p><p>Wykorzystywany w szkołach, przedszkolach i zespołach muzycznych. Użyteczny podczas zabaw i nauki, nieoceni"
+      },
+      {
+        "title": "Mtg Together Forever (Rare)",
+        "brand": "WIZARDS OF THE COAST",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Together Forever</h1><p>• • •</p><p>Stan: <b>Mint/Near Mint</b></p><p>Język:&#xa0;<b>Angielski</b></p><p>Edycja:&#xa0;<b>Battlebond/Commander 2020</b></p><p><b>• • •</b></p><p>"
       }
     ],
     "missingSubcategoryExamples": [
@@ -14428,7 +14428,7 @@
           "count": 8
         },
         {
-          "category": "Other",
+          "category": "Fashion",
           "count": 1
         }
       ],
@@ -14522,7 +14522,7 @@
     "smartphones": 64,
     "playstationConsoles": 95,
     "gamingConsoles": 179,
-    "fashionClothing": 158,
+    "fashionClothing": 156,
     "tennisShoes": 47,
     "fashionSneakers": 298,
     "sportsFootwear": 242
