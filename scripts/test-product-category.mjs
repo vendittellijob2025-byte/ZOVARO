@@ -918,6 +918,7 @@ const subcategoryCases = [
   ["Books & Media", "Azuli Presents Miami 2002 David Piccioni 2xCD Nowa", "Music > CDs"],
   ["Electronics", "Zasilacz Antenowy 12V Wzmacniacz DVB-T2 Do Tv Naziemnej", "TV & Home Theater > Antennas & Accessories"],
   ["Automotive", "Rexing L4 Series 4-Channel Dash Cams with Ultra-Wide Angle", "Vehicle Electronics > Dash Cameras"],
+  ["Automotive", "Rexing BC500 In-Car Baby Monitor HD 1080p & Infrared Night Vision", "Vehicle Electronics > Parking & Backup Cameras"],
   ["Babies", "Cherry Baby Perfume 2.5 oz.", "Hygiene & Wellness > Baby Fragrances"],
   ["Babies", "Tweezerman Baby Manicure Kit 4Pcs", "Hygiene & Wellness > Baby Grooming"],
   ["Beauty", "MAC Hyper Real Glow Palette Glow Baby Glow", "Makeup > Face Makeup"],
