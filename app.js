@@ -429,7 +429,12 @@ function categoryImageUrl(name, parentCategory = "", categoryPath = "", products
 
 function renderCategoryLevel(category, nodes, parentPath = "", level = 0) {
   const matching = categoryProductsFor(category);
-  const safeNodes = Array.isArray(nodes) ? nodes : [];
+  const safeNodes = Array.isArray(nodes) ? [...nodes] : [];
+  safeNodes.sort((a, b) => {
+    const nameA = typeof a === "string" ? a : String(a?.name || "");
+    const nameB = typeof b === "string" ? b : String(b?.name || "");
+    return nameA.localeCompare(nameB, "en", { sensitivity: "base" });
+  });
   const parentProducts = parentPath
     ? matching.filter(product => {
         const sub = String(product.subcategory || "").trim();
