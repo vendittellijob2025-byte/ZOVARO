@@ -9,6 +9,25 @@ const cases = [
   ["BRUNO MARC CrossFlex Lite Polish Men's Non Slip Smart Casual Oxfords", "Fashion"],
   ["DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps", "Fashion"],
   ["DREAM PAIRS Classic Chelsea Ankle Booties", "Fashion"],
+  ["Rexing Installation Service", "Automotive"],
+  ["Ecosmetics Gift Card - $25", "Beauty", { advertiser: { name: "eCosmetics.com" } }],
+  ["Gift Card - $100", "Beauty", { advertiser: { name: "The Fragrance Outlet" } }],
+  ["UNICE $99 Surprise Box -- Valued $330", "Beauty", { advertiser: { name: "UNice" } }],
+  ["Historia Powszechna Wiek XIX Andrzej Chwalba", "Books & Media"],
+  ["Wampire Knight Matsuri Hino Manga Watanuki 1-5", "Books & Media"],
+  ["Wędka Ryobi Arctica cast 1,83 m 12-30g Pike", "Sports"],
+  ["Makita Młot Udarowy HR5202C", "Tools & DIY"],
+  ["Soundcore Work Adjustable Wearable Bracelet for soundcore Work AI Voice Recorder", "Electronics"],
+  ["PowerConf S3 Speakerphone", "Electronics"],
+  ["Sweet Tooth Cherry Baby - Sabrina Carpenter Spray para el cuerpo 236 ml", "Beauty", { advertiser: { name: "Sobelia" } }],
+  ["Toy Story 4 (DVD) Disney Pixar", "Books & Media"],
+  ["Koszulka Męska Patriotyczna Orzeł Herb Polski Wot", "Fashion"],
+  ["FRP Spring Seat Upgrade Kit", "Automotive", { advertiser: { name: "FRP Moto Affiliate" } }],
+  ["Blissy Silk Pillowcase - King | Matcha", "Home & Living"],
+  ["BRUNO MARC Men s Comfortable Flip Flops", "Fashion"],
+  ["AeroCloud Claquettes imprimées en 3D - White / 40", "Fashion"],
+  ["Color #613 Blonde 1 Bundle Deal for All Hair Textures", "Beauty", { advertiser: { name: "RSE- ISEE Hair, BGMgirl and WigFever" } }],
+
   ["Anker Nano Power Bank (5K, MagGo, Slim) Sky Blue", "Electronics"],
   ["Espoir Fresh Setting Powder", "Beauty"],
   ["OSULLOC Samdayeon Original Milk Tea (10 sticks)", "Food & Grocery"],
@@ -101,7 +120,7 @@ const cases = [
   ["Lace Tint Pen for Seamless Natural Hairline", "Beauty"],
   ["UNice Skin Melt HD Lace Body Wave Human Hair Wig Camera Ready Styling", "Beauty"],
   ["Vitajuwel Via Heat Tea Strainer", "Home & Living"],
-  ["Rexing Installation Service", "Other"],
+  ["Rexing Installation Service", "Automotive"],
   ["Patchology Rose Hydrating Under Eye Masks - 5Pair", "Beauty"],
   ["Biotherm Blue Peptides Eyes & Lips Contour Reshaper Eye Cream", "Beauty"],
   ["Covergirl Perfect Blend Eyeliner | Black Brown", "Beauty"],
@@ -383,7 +402,7 @@ assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "Siła nawyku. Dlaczeg
 assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "8x Końcówka dla Dzieci do Szczoteczki Oral-B głowice do szczoteczek", sourceCategory: "Food & Grocery" }), "Health & Wellness");
 assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "CD Lotto (Majkowski/Rychlicki/Szpura) Elite Feline", sourceCategory: "Pets" }), "Books & Media");
 assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "Littlest Pet Shop Panoramiczna kolorowanka", sourceCategory: "Pets" }), "Books & Media");
-assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "Best Seller [Value $315 Gift Card] UNice Women's Day Special Offer", sourceCategory: "Fashion" }), "Other");
+assert.equal(categoryFor({ name: "Allegro.pl" }, { title: "Best Seller [Value $315 Gift Card] UNice Women's Day Special Offer", sourceCategory: "Fashion" }), "Beauty");
 assert.equal(categoryFor({ name: "UNice" }, { title: "[Random Color] High-elastic blend hugs your head comfortably without slipping or sliding", sourceCategory: "Sports" }), "Fashion");
 assert.equal(categoryFor({ name: "eCosmetics.com" }, { title: "Vitajuwel Via Glass Bottle - Fitness", sourceCategory: "Sports" }), "Home & Living");
 assert.equal(categoryFor({ name: "Abelssoft Int", parentCategory: "Electronics" }, {
@@ -391,7 +410,7 @@ assert.equal(categoryFor({ name: "Abelssoft Int", parentCategory: "Electronics" 
 }), "Office & Technology");
 assert.equal(categoryFor({ name: "UNice", parentCategory: "Beauty" }, {
   title: "UNice Surprise Box Gift Set"
-}), "Other");
+}), "Beauty");
 
 
 const autoCases = [
@@ -517,6 +536,27 @@ assert.equal(subcategoryFor("Office & Technology", { title: "Abelssoft AntiLogge
 
 
 const subcategoryCases = [
+  ["Beauty", "White Diamonds - Elizabeth Taylor Cajas de regalo 100 ML", "Fragrances & Perfumes", { advertiserName: "Sobelia" }],
+  ["Beauty", "Inspire - Christina Aguilera Aceite, loción y crema corporales 200 ml", "Bath & Body", { advertiserName: "Sobelia" }],
+  ["Beauty", "INNISFREE No-Sebum Moisture Powder", "Makeup > Face Makeup"],
+  ["Beauty", "INNISFREE Retinol Cica Repair Ampoule 30ML", "Skincare > Serums & Essences"],
+  ["Beauty", "AYUNCHE Airy Veil Curl Volume Fixer 150ml", "Hair Care > Hair Care Products"],
+  ["Books & Media", "Historia Powszechna Wiek XIX Andrzej Chwalba", "Books"],
+  ["Books & Media", "Toy Story 4 (DVD) Disney Pixar", "Movies & TV > DVD"],
+  ["Sports", "Wędka Ryobi Arctica cast 1,83 m 12-30g Pike", "Fishing > Fishing Rods"],
+  ["Tools & DIY", "Makita Młot Udarowy HR5202C", "Power Tools"],
+  ["Electronics", "Soundcore Work Adjustable Wearable Bracelet for soundcore Work AI Voice Recorder", "Audio > Audio Accessories"],
+  ["Automotive", "Rexing Installation Service", "Vehicle Electronics > Dash Cameras"],
+  ["Automotive", "FRP Spring Seat Upgrade Kit", "Motorcycles, Accessories & Parts"],
+  ["Fashion", "BRUNO MARC Men s Comfortable Flip Flops", "Shoes > Sandals"],
+  ["Toys & Games", "1:22,5 Tor łukowy 15 st. skala G Piko G-R5 35215", "Model Kits"],
+  ["Industrial & Scientific", "HP ASA 1,75mm Filament 1KG - Schwarz", "3D Printing & Additive Manufacturing > 3D Printer Filament"],
+  ["Industrial & Scientific", "Tablero de Bambú Natural de 8x8x1/8'' (10PCS)", "3D Printing & Additive Manufacturing > Laser Engraving Materials"],
+  ["Industrial & Scientific", "Module laser 8×8×1/8'' Plaques acryliques opaques, brillantes et colorées (10 pcs)", "3D Printing & Additive Manufacturing > Laser Engraving Materials"],
+  ["Industrial & Scientific", "Creality K1 MAX Accessories Hub - AI Camera", "3D Printing & Additive Manufacturing > 3D Printer Accessories"],
+  ["Beauty", "Eau Sauvage Savon - Christian Dior Jabón 150 g", "Bath & Body", { advertiserName: "Sobelia" }],
+  ["Beauty", "Light Blue Pour Homme - Dolce & Gabbana Gaveæsker 125 ml", "Fragrances & Perfumes", { advertiserName: "Sobelia" }],
+
   ["Fashion", "DREAM PAIRS Rhinestone Pointed Toe Slingback Pumps", "Shoes > Heels"],
   ["Gaming", "PlayStation 5 Slim Console", "Consoles > PlayStation"],
   ["Gaming", "Xbox Series X Console", "Consoles > Xbox"],
@@ -762,8 +802,8 @@ const subcategoryCases = [
   ["Luxury & Prestige", "Original Oil Painting by Collector", "Fine Art & Collectibles > Original Paintings"]
 ];
 const subcategoryFailures = [];
-for (const [category, title, expected] of subcategoryCases) {
-  const actual = subcategoryFor(category, { title, englishTitle: title });
+for (const [category, title, expected, context = {}] of subcategoryCases) {
+  const actual = subcategoryFor(category, { title, englishTitle: title, ...context });
   if (actual !== expected) subcategoryFailures.push({ category, title, expected, actual });
   assert.equal(treeHasPath(category, expected), true, "Missing browse-tree path: " + category + " > " + expected + " (" + title + ")");
 }

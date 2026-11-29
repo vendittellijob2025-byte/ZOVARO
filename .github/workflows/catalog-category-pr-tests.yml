@@ -9,6 +9,7 @@ on:
       - "data/category-tree.json"
       - "scripts/test-product-category.mjs"
       - "scripts/validate-product-category-rules.mjs"
+      - "scripts/validate-product-category-rules.mjs"
       - ".github/workflows/catalog-category-pr-tests.yml"
 
 permissions:
