@@ -1183,8 +1183,14 @@ footer{
 /* Compact, clean category cards: image behind a readable category name */
 #categoryGrid.shop-categories{
   display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
+  grid-template-columns:repeat(5,minmax(0,1fr));
   gap:12px;
+}
+@media(max-width:1100px){
+  #categoryGrid.shop-categories{grid-template-columns:repeat(4,minmax(0,1fr));}
+}
+@media(max-width:900px){
+  #categoryGrid.shop-categories{grid-template-columns:repeat(3,minmax(0,1fr));}
 }
 #categoryGrid button.category{
   position:relative;
