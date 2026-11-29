@@ -25,7 +25,7 @@ const cases = [
   ["Automotive", "KSP Performance aluminum intake manifold"],
   ["TVs & Home Cinema", "Aurzen projector mount"],
   ["Beauty", "LUNA 4 body Peach Perfect", "Foreo"],
-  ["Other", "UNice $99 Surprise Box", "UNice"],
+  ["Beauty", "UNice $99 Surprise Box", "UNice"],
   ["Beauty", "UNice Pre Cut Lace Natural Black Water Wave Curly Hair", "UNice"],
   ["Luxury & Prestige", "999.9 Gold Diamond Pendant", "Chow Sang Sang"],
   ["Food & Grocery", "OSULLOC Original Milk Tea", "OSULLOC"],
@@ -46,7 +46,7 @@ const cases = [
   ["Pets", "Premium dog food kibble"],
   ["Tools & DIY", "Cordless drill and driver set"],
   ["Toys & Games", "Wooden building blocks toy set"],
-  ["Other", "Rexing Installation Service", "Rexing"]
+  ["Automotive", "Rexing Installation Service", "Rexing"]
 ];
 
 const failures = [];
