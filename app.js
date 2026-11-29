@@ -651,7 +651,15 @@ function sortCatalogProducts(items, mode) {
     return source.sort((a, b) => {
       const currencyOrder = currency(a).localeCompare(currency(b));
       if (currencyOrder) return currencyOrder;
-      const delta = amount(a) - amount(b);
+      const priceA = amount(a);
+      const priceB = amount(b);
+      const missingA = !Number.isFinite(priceA);
+      const missingB = !Number.isFinite(priceB);
+      if (missingA !== missingB) return missingA ? 1 : -1;
+      if (missingA && missingB) {
+        return originalOrder.get(String(a.id)) - originalOrder.get(String(b.id));
+      }
+      const delta = priceA - priceB;
       return (mode === "price-desc" ? -delta : delta)
         || (originalOrder.get(String(a.id)) - originalOrder.get(String(b.id)));
     });
