@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T14:03:14.763Z",
+  "generatedAt": "2026-11-29T14:07:46.432Z",
   "selectedProductCount": 21052,
   "inventoryProductCount": 200140,
   "uniqueAdvertiserCount": 25,
@@ -379,8 +379,8 @@
     },
     {
       "name": "Arts, Crafts & Sewing",
-      "productCount": 1836,
-      "unclassifiedProductCount": 3,
+      "productCount": 1846,
+      "unclassifiedProductCount": 13,
       "browseTree": [
         {
           "name": "Art Supplies",
@@ -531,7 +531,7 @@
     },
     {
       "name": "Automotive",
-      "productCount": 1934,
+      "productCount": 1937,
       "unclassifiedProductCount": 0,
       "browseTree": [
         {
@@ -580,8 +580,8 @@
         {
           "name": "Car Accessories",
           "path": "Car Accessories",
-          "productCount": 1318,
-          "directProductCount": 1298,
+          "productCount": 1320,
+          "directProductCount": 1300,
           "children": [
             {
               "name": "Interior Accessories",
@@ -796,7 +796,7 @@
         {
           "name": "Rims & Tires",
           "path": "Rims & Tires",
-          "productCount": 123,
+          "productCount": 124,
           "directProductCount": 0,
           "children": [
             {
@@ -823,8 +823,8 @@
             {
               "name": "Wheels & Rims",
               "path": "Rims & Tires > Wheels & Rims",
-              "productCount": 90,
-              "directProductCount": 90,
+              "productCount": 91,
+              "directProductCount": 91,
               "children": []
             },
             {
@@ -2329,27 +2329,27 @@
     },
     {
       "name": "Books & Media",
-      "productCount": 1912,
-      "unclassifiedProductCount": 473,
+      "productCount": 1945,
+      "unclassifiedProductCount": 497,
       "browseTree": [
         {
           "name": "Books",
           "path": "Books",
-          "productCount": 456,
+          "productCount": 464,
           "directProductCount": 128,
           "children": [
             {
               "name": "Fiction",
               "path": "Books > Fiction",
-              "productCount": 13,
-              "directProductCount": 13,
+              "productCount": 17,
+              "directProductCount": 17,
               "children": []
             },
             {
               "name": "Nonfiction",
               "path": "Books > Nonfiction",
-              "productCount": 29,
-              "directProductCount": 29,
+              "productCount": 30,
+              "directProductCount": 30,
               "children": []
             },
             {
@@ -2383,8 +2383,8 @@
             {
               "name": "Education & Reference",
               "path": "Books > Education & Reference",
-              "productCount": 146,
-              "directProductCount": 146,
+              "productCount": 149,
+              "directProductCount": 149,
               "children": []
             },
             {
@@ -2399,8 +2399,8 @@
         {
           "name": "Music",
           "path": "Music",
-          "productCount": 78,
-          "directProductCount": 9,
+          "productCount": 79,
+          "directProductCount": 10,
           "children": [
             {
               "name": "CDs",
@@ -2647,7 +2647,7 @@
     },
     {
       "name": "Electronics",
-      "productCount": 435,
+      "productCount": 434,
       "unclassifiedProductCount": 53,
       "browseTree": [
         {
@@ -2831,8 +2831,8 @@
         {
           "name": "Computers",
           "path": "Computers",
-          "productCount": 55,
-          "directProductCount": 24,
+          "productCount": 54,
+          "directProductCount": 23,
           "children": [
             {
               "name": "Laptops",
@@ -3484,8 +3484,8 @@
     },
     {
       "name": "Fashion",
-      "productCount": 1987,
-      "unclassifiedProductCount": 165,
+      "productCount": 1990,
+      "unclassifiedProductCount": 168,
       "browseTree": [
         {
           "name": "Clothing",
@@ -4821,8 +4821,8 @@
     },
     {
       "name": "Health & Wellness",
-      "productCount": 1104,
-      "unclassifiedProductCount": 318,
+      "productCount": 1105,
+      "unclassifiedProductCount": 319,
       "browseTree": [
         {
           "name": "Nutrition",
@@ -5618,8 +5618,8 @@
     },
     {
       "name": "Home & Living",
-      "productCount": 908,
-      "unclassifiedProductCount": 8,
+      "productCount": 911,
+      "unclassifiedProductCount": 11,
       "browseTree": [
         {
           "name": "Furniture",
@@ -6205,8 +6205,8 @@
     },
     {
       "name": "Musical Instruments & Studio",
-      "productCount": 421,
-      "unclassifiedProductCount": 10,
+      "productCount": 423,
+      "unclassifiedProductCount": 12,
       "browseTree": [
         {
           "name": "Instruments",
@@ -8188,8 +8188,8 @@
     },
     {
       "name": "Sports",
-      "productCount": 1763,
-      "unclassifiedProductCount": 349,
+      "productCount": 1764,
+      "unclassifiedProductCount": 350,
       "browseTree": [
         {
           "name": "Sports Apparel",
@@ -10003,8 +10003,8 @@
     },
     {
       "name": "Tools & DIY",
-      "productCount": 92,
-      "unclassifiedProductCount": 71,
+      "productCount": 97,
+      "unclassifiedProductCount": 76,
       "browseTree": [
         {
           "name": "Power Tools",
@@ -10347,8 +10347,8 @@
     },
     {
       "name": "Toys & Games",
-      "productCount": 415,
-      "unclassifiedProductCount": 134,
+      "productCount": 417,
+      "unclassifiedProductCount": 136,
       "browseTree": [
         {
           "name": "Building & Construction",
@@ -10884,20 +10884,20 @@
     "Food Delivery & Restaurant Orders",
     "Real Estate"
   ],
-  "otherProductCount": 771,
+  "otherProductCount": 709,
   "unknownCategories": [
     {
       "name": "Other",
-      "count": 771
+      "count": 709
     }
   ],
   "categoryQuality": {
     "taxonomyNodeCount": 1484,
     "usedTaxonomyNodeCount": 387,
     "emptyTaxonomyNodeCount": 1097,
-    "productsWithKnownSubcategory": 16716,
+    "productsWithKnownSubcategory": 16727,
     "productsWithInvalidSubcategory": 0,
-    "productsWithoutSubcategory": 4336,
+    "productsWithoutSubcategory": 4325,
     "unclassifiedByCategory": [
       {
         "category": "Industrial & Scientific",
@@ -10909,27 +10909,27 @@
       },
       {
         "category": "Books & Media",
-        "count": 473
+        "count": 497
       },
       {
         "category": "Sports",
-        "count": 349
+        "count": 350
       },
       {
         "category": "Health & Wellness",
-        "count": 318
+        "count": 319
       },
       {
         "category": "Fashion",
-        "count": 165
+        "count": 168
       },
       {
         "category": "Toys & Games",
-        "count": 134
+        "count": 136
       },
       {
         "category": "Tools & DIY",
-        "count": 71
+        "count": 76
       },
       {
         "category": "Babies",
@@ -10952,20 +10952,20 @@
         "count": 34
       },
       {
+        "category": "Arts, Crafts & Sewing",
+        "count": 13
+      },
+      {
         "category": "Musical Instruments & Studio",
-        "count": 10
+        "count": 12
       },
       {
         "category": "Home & Living",
-        "count": 8
+        "count": 11
       },
       {
         "category": "Luxury & Prestige",
         "count": 7
-      },
-      {
-        "category": "Arts, Crafts & Sewing",
-        "count": 3
       },
       {
         "category": "Appliances",
@@ -10973,8 +10973,8 @@
       }
     ],
     "classificationStatusCounts": {
-      "needs_classification": 4336,
-      "provisional": 16716
+      "needs_classification": 4325,
+      "provisional": 16727
     },
     "amazonReference": {
       "productsWithBrowsePath": 0,
@@ -10988,7 +10988,7 @@
       },
       {
         "path": "Automotive > Car Accessories",
-        "productCount": 1298
+        "productCount": 1300
       },
       {
         "path": "Books & Media > Movies & TV > DVD",
@@ -11083,12 +11083,12 @@
         "productCount": 149
       },
       {
-        "path": "Sports > Sports Apparel > Sports Clothing",
+        "path": "Books & Media > Books > Education & Reference",
         "productCount": 149
       },
       {
-        "path": "Books & Media > Books > Education & Reference",
-        "productCount": 146
+        "path": "Sports > Sports Apparel > Sports Clothing",
+        "productCount": 149
       },
       {
         "path": "Industrial & Scientific > 3D Printing & Additive Manufacturing > 3D Printer Accessories",
@@ -11156,7 +11156,7 @@
       },
       {
         "path": "Automotive > Rims & Tires > Wheels & Rims",
-        "productCount": 90
+        "productCount": 91
       },
       {
         "path": "Electronics > Audio > Headphones",
@@ -11288,7 +11288,7 @@
       },
       {
         "path": "Books & Media > Books > Nonfiction",
-        "productCount": 29
+        "productCount": 30
       },
       {
         "path": "Luxury & Prestige > Luxury Watches & Jewelry > High Jewelry",
@@ -11319,16 +11319,16 @@
         "productCount": 25
       },
       {
-        "path": "Electronics > Computers",
-        "productCount": 24
-      },
-      {
         "path": "Fashion > Clothing > Socks",
         "productCount": 24
       },
       {
         "path": "Health & Wellness > Nutrition > Vitamins, Minerals & Supplements > Vitamin C",
         "productCount": 24
+      },
+      {
+        "path": "Electronics > Computers",
+        "productCount": 23
       },
       {
         "path": "Electronics > Phones & Tablets > Smartphones > Samsung Galaxy",
@@ -11386,271 +11386,10 @@
     "otherByAdvertiser": [
       {
         "advertiser": "Allegro.pl",
-        "productCount": 771
+        "productCount": 709
       }
     ],
     "otherExamples": [
-      {
-        "title": "Mil-Tec handgun maintenance cleaning kit",
-        "brand": "Mil-Tec",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Zestaw do czyszczenia broni krótkiej Mil-Tec (16171340)</h1><p>Zestaw do dbania o broń krótką od Mil-Tec, przeznaczony dla kalibrów .40, .45, .357, .38, .22 oraz 9 mm. Sprawna "
-      },
-      {
-        "title": "Velvet Nature 3W unscented tissues 10 boxes x 90 pieces",
-        "brand": "Velvet",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p><b>Nasze nowe chusteczki Velvet Nature to ukłon w stronę osób, które chcą być bliżej natury oraz pragną być bardziej eko. Velvet Nature zastąpiły jedną z wcześniejszych serii – "
-      },
-      {
-        "title": "Attention! I Concentrate 4 Concentration Exercises",
-        "brand": "Harmonia",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Uwaga! Koncentruję się! Część 4. Ćwiczenia na koncentrację i spostrzegawczość dla uczniów liceum i technikum, Praca zbiorowa, Wydawnictwo Harmonia</h1> <p><b>Numer katalogowy:&"
-      },
-      {
-        "title": "Sprocket locking ring",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>Pierścień zabezpieczający zębatkę w rowerach z biegami w tylnej piaście lub torpedo.</p>"
-      },
-      {
-        "title": "Tmnt Teenage Mutant Ninja Turtles. Donatello. Beginnings",
-        "brand": "Ameet",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Tmnt Wojownicze Żółwie Ninja. Donatello. Początki"
-      },
-      {
-        "title": "Yamaha 6EE-G3160-00 Column Tilt Pin",
-        "brand": "Yamaha",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Sworzeń Szpilka Nachylenia Kolumny YAMAHA 6EE-G3160-00</h1><p>Oryginalny sworzeń Yamaha w zestawie ze sprężyną 90502-08M05.</p><p>PASUJE: Czterosuwowy: F6CMH (6EE)</p><p>Kod pr"
-      },
-      {
-        "title": "A year in the forest. Emilia Dziubak",
-        "brand": "Nasza Księgarnia",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Nasza Księgarnia Rok w lesie </h1> <p>Dziki, wilki, bażanty, niedźwiadek, mrówki, dzięcioł, lisy, borsuk, zaskrońce, żaby, łoś i wiele innych zwierzaków zamieszkuje pewien las."
-      },
-      {
-        "title": "Eighth-grade mathematics exam Aksjomat Toruń.",
-        "brand": "Aksjomat Piotr Nodzyński",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Egzamin ósmoklasisty z matematyki. Propozycja dla nauczyciela i ucznia</h1>\n<p>Autor: <b>Halina Murawska, Elżbieta Wilińska</b></p><p>EAN: <b>9788364660610</b></p><p>Strony: <b"
-      },
-      {
-        "title": "Guard Corps in the Battle of Gorlice",
-        "brand": "Wydawnictwo Tetragon",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Guard Corps in the Battle of Gorlice"
-      },
-      {
-        "title": "Madly in Love Eloisa James",
-        "brand": "Amber",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Tytuł: Zakochani do szaleństwa</h1><h1>Autor: Eloisa James</h1><h1>Stron: 320</h1><h1>Wydawnictwo: Amber</h1><h1>Rodzaj okładki: miękka</h1><h1>Cena z okładki: 39,80 zł</h1><p>"
-      },
-      {
-        "title": "Yamaha MSP3 Active Studio Monitors 2 pcs",
-        "brand": "Yamaha",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Yamaha MSP3 Active Studio Monitors 2 pcs"
-      },
-      {
-        "title": "Siberia and the Russian/Soviet North Endless si",
-        "brand": "Wydawnictwo Uniwersytetu Gdańskiego",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Syberia i rosyjska/radziecka Północ. Niekończąca się gra: zakrywanie – odsłanianie</h1><p><b>autor: Feliks Tomaszewski</b></p><p><b>Wydawnictwo Uniwersytetu Gdańskiego</b></p><"
-      },
-      {
-        "title": "Eduwidma Haunted things and places",
-        "brand": "Wydawnictwo Uniwersytetu Gdańskiego",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Eduwidma Haunted things and places"
-      },
-      {
-        "title": "In front of my house. Marianne Dubuc. Two sisters",
-        "brand": "Dwie Siostry",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Przed moim domem</h1>\n<p>Autor: <b>Marianne Dubuc</b></p><p>EAN: <b>9788365341532</b></p><p>Typ publikacji: <b>książka dla dzieci</b></p><p>Strony: <b>120</b></p><p>Oprawa: <b>"
-      },
-      {
-        "title": "Play with us with figures 5-6 years old",
-        "brand": "Wydawnictwo Pryzmat",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Baw się z nami figurami 5-6lat</h1>\n<p>Autor: <b>Martyna Bubicz</b></p><p>EAN: <b>9788366164178</b></p><p>Strony: <b>72</b></p><p>Oprawa: <b>broszurowa</b></p><p>SID: <b>928111"
-      },
-      {
-        "title": "Charles I, Habsburg, Christian Emperor of the End of Mon...",
-        "brand": "Wydawnictwo eSPe",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Karol I Habsburg Chrześcijański cesarz końca monarchii</h1><h2>Elżbieta Zarych</h2> <ul>\n<li>\nWydawca: eSPe\n</li>\n<li>\nRok wydania: 2022\n</li>\n<li>\nOprawa: Miękka ze skrzydełka"
-      },
-      {
-        "title": "Wiedeń and the Danube Valley. Pacal Light.",
-        "brand": "Pascal",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Pascal Lajt Wiedeń i dolina Dunaju.</h1>\n<p>Autor: <b>Wroński&#xa0;Paweł</b></p><p>EAN: <b>9788381031769</b></p><p>Strony: <b>156</b></p><p>Oprawa: <b>broszurowa</b></p><p>Wyda"
-      },
-      {
-        "title": "English Grammar 3 Primary School Tomasz..",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Gramatyka Angielska 3 Szkoła Podstawowa</h1><h2>Tomasz Szarfemberg</h2> <ul>\n<li>\nWydawca: Altravox\n</li>\n<li>\nRok wydania: 2015\n</li>\n<li>\nOprawa: Miękka\n</li>\n</ul>\n <p>Zbiór"
-      },
-      {
-        "title": "Armored heart. Traces of crime. Jo Nesbo",
-        "brand": "Wydawnictwo Dolnośląskie",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Pancerne serce. Audiobook</h1>\n<p>Autor: <b>Nesbo Jo</b></p><p>EAN: <b>9788327156693</b></p><p>Typ publikacji: <b>audiobook</b></p><p>Oprawa: <b>etui kartonowe</b></p><p>Wydawc"
-      },
-      {
-        "title": "Wilczerka Katherine Rundell",
-        "brand": "Poradnia K",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Wilczerka</h1><h2>Katherine Rundell</h2> <ul>\n<li>\nWydawca: Poradnia K\n</li>\n<li>\nRok wydania: 2020\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nFormat: 13.5x20.5cm\n</li>\n<li>\nIlość st"
-      },
-      {
-        "title": "Rejwach Mikołaj Grynberg",
-        "brand": "Wydawnictwo Nisza",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Rejwach</h1><h2>Mikołaj Grynberg</h2> <ul>\n<li>\nWydawca: Nisza\n</li>\n<li>\nRok wydania: 2020\n</li>\n<li>\nOprawa: Miękka ze skrzydełkami\n</li>\n<li>\nIlość stron: 132\n</li>\n</ul>\n <"
-      },
-      {
-        "title": "Reading comprehension. Exercises for grade 1 primary school",
-        "brand": "WIR",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Czytanie ze zrozumieniem. Ćwiczenia dla klasy 1SP</h1>\n<p>Autor: <b>Agnieszka Fabisiak-Majcher, Elżbieta Ławczys, praca zbiorowa</b></p><p>EAN: <b>9788365423160</b></p><p>Stron"
-      },
-      {
-        "title": "Zeydler-Zborowski Eliza does not agree to a divorce",
-        "brand": "Wydawnictwo LTW",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Eliza nie zgadza się na rozwód/Testament</h1>\n<p>Autor: <b>Zygmunt Zeydler-Zborowski</b></p><p>EAN: <b>9788375655223</b></p><p>Strony: <b>216</b></p><p>Oprawa: <b>broszurowa</b"
-      },
-      {
-        "title": "Arti world championship teams",
-        "brand": "ARTI Wydawnictwo",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Reprezentacje mistrzostw świata ARTI</h1>\n<p>Autor: <b>praca zbiorowa</b></p><p>EAN: <b>9788377408490</b></p><p>Strony: <b>64</b></p><p>Oprawa: <b>twarda</b></p><p>Wydawca: <b>"
-      },
-      {
-        "title": "1000 questions Economics finance management Wałęga",
-        "brand": "Wydawnictwo Difin",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>1000 pytań. Ekonomia, finanse, zarządzanie</h1>\n<p>Autor: <b>Grzegorz Wałęga</b></p><p>EAN: <b>9788380857872</b></p><p>Typ publikacji: <b>książka</b></p><p>Strony: <b>256</b></"
-      },
-      {
-        "title": "Fablehaven Volume 1 Ed. 2Brandon Mull",
-        "brand": "WAB",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Baśniobór - T1. BR</h1><h2>Brandon Mull</h2> <ul>\n<li>\nWydawca: W.A.B.\n</li>\n<li>\nRok wydania: 2011\n</li>\n<li>\nOprawa: broszurowa\n</li>\n<li>\nFormat: 13,5x20 cm\n</li>\n<li>\nIlość"
-      },
-      {
-        "title": "M6 screw for mounting the rim brake cable",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>SCREW WITH HOLE</h1><h1>for attaching the cable to the rim brake</h1><ul><li>M6 thread</li></ul><p>We highly recommend and invite you to our other auctions.</p>"
-      },
-      {
-        "title": "Fablehaven Volume 1 Ed. 2Brandon Mull",
-        "brand": "WAB",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Baśniobór - T1. BR</h1><h2>Brandon Mull</h2> <ul>\n<li>\nWydawca: W.A.B.\n</li>\n<li>\nRok wydania: 2011\n</li>\n<li>\nOprawa: broszurowa\n</li>\n<li>\nFormat: 13,5x20 cm\n</li>\n<li>\nIlość"
-      },
-      {
-        "title": "Fablehaven Volume 1 Ed. 2Brandon Mull",
-        "brand": "WAB",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Baśniobór - T1. BR</h1><h2>Brandon Mull</h2> <ul>\n<li>\nWydawca: W.A.B.\n</li>\n<li>\nRok wydania: 2011\n</li>\n<li>\nOprawa: broszurowa\n</li>\n<li>\nFormat: 13,5x20 cm\n</li>\n<li>\nIlość"
-      },
       {
         "title": "Wild Animals. Discovering the Sounds of Mirosław...",
         "brand": "AWM Agencja Wydawnicza Jerzy Mostowski",
@@ -11659,276 +11398,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "<h1>Odkrywam dźwięki. Dzikie zwierzęta</h1><h2>Mirosława Kwiecińska</h2> <ul>\n<li>\nWydawca: AWM\n</li>\n<li>\nRok wydania: 2020\n</li>\n<li>\nOprawa: Twarda\n</li>\n<li>\nFormat: 250 x 230\n"
-      },
-      {
-        "title": "CD Nowy Horyzont No Sky Is The Limit",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "CD Nowy Horyzont No Sky Is The Limit"
-      },
-      {
-        "title": "Smlt Watercolor. A3 watercolor sketchbook. 280g",
-        "brand": "SM-LT",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>Blok A3 na spirali /bindowany. Solidny metalowy grzbiet umieszczony jest u góry, na krótszym boku bloku. Tył bloku to twarda tekturka - dzięki niej możemy rysować \"na kolanie\", "
-      },
-      {
-        "title": "Smlt Watercolor. A5 watercolor sketchbook. 280g",
-        "brand": "SM-LT",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>Blok A5 na spirali /bindowany. Solidny metalowy grzbiet umieszczony jest u góry, na krótszym boku bloku. Tył bloku to twarda tekturka - dzięki niej możemy rysować \"na kolanie\", "
-      },
-      {
-        "title": "Toho Round 11o-49 Opaque Jet 100 g",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>Japońskie koraliki TOHO w kolorze czarnym, nieprzeźroczyste, w rozmiarze 2.2 mm, średnica otworu ok. 0.8 mm.</p> <p>Symbol koloru TOHO - 49 Opaque Jet.</p> <p>Opakowanie zawiera"
-      },
-      {
-        "title": "Friend of Sigrid Nunez",
-        "brand": "Wydawnictwo Pauza",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Przyjaciel</h1><h2>Sigrid Nunez</h2> <ul>\n<li>\nWydawca: Pauza\n</li>\n<li>\nRok wydania: 2019\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nIlość stron: 208\n</li>\n</ul>\n <p>Bezimienna głów"
-      },
-      {
-        "title": "Dried fruit. Keep the taste for longer. T. Marrone",
-        "brand": "Wydawnictwo Zwierciadło",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Suszonki. Zachowaj smak na dłużej. T. Marrone</h1><h2>Jak zrobić kalafiorowy popcorn, pikantny ocet ryżowy, herbatę z dzikiej róży, batoniki z suszonych owoców i mieszankę zioł"
-      },
-      {
-        "title": "Smlt Universal pad. Universal sketchbook A3 200g",
-        "brand": "SM-LT",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>Uniwersalny papier z fakturą. Idealny do wszelkich technik suchych oraz malowania farbami wodnymi.</p>\n<p>Papier bezkwasowy, z certyfikatem FSC, typ cold pressed, gramatura 200g"
-      },
-      {
-        "title": "Smlt Universal pad. Universal sketchbook A5 200g",
-        "brand": "SM-LT",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>Uniwersalny papier z fakturą. Idealny do wszelkich technik suchych oraz malowania farbami wodnymi.</p>\n<p>Papier bezkwasowy, z certyfikatem FSC, typ cold pressed, gramatura 200g"
-      },
-      {
-        "title": "Cotton string Cotton 5mm, color 050",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Sznurek bawełniany - Bawełenka</h1><p><b>Najwyższej jakości sznurek bawełniany polskiej produkcji w motku. Idealnie nadaje się do wszystkich robótek ręcznych zarówno na szydełk"
-      },
-      {
-        "title": "24+3 LED workshop flashlight with magnet 0991",
-        "brand": "Lamex",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p><b>Lampa warsztatowa COB TS-1838 czerwona</b></p><p>Wielofunkcyjna latarka może służyć jako lampa warsztatowa, latarka lub lampa kempingowa.</p><p>Uwaga wysyłamy kolor jaki ocec"
-      },
-      {
-        "title": "Sienkiewicz Teutonic Knights",
-        "brand": "Bellona",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Krzyżacy</h1>\n<p>Autor: <b>Henryk Sienkiewicz</b></p><p>EAN: <b>9788311151710</b></p><p>Strony: <b>800</b></p><p>Oprawa: <b>twarda</b></p><p>Wydawca: <b>Bellona</b></p><p>Seria"
-      },
-      {
-        "title": "I want to read and write. Three-year-old. Fruitful education",
-        "brand": "MAC Edukacja",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Chcę czytać i pisać. Trzylatek. Owocna edukacja</h1>\n<p>Autor: <b>Beata Szurowska</b></p><p>EAN: <b>9788365463623</b></p><p>Strony: <b>31</b></p><p>Oprawa: <b>broszurowa</b></p"
-      },
-      {
-        "title": "Why I stopped being a leftist. Kleine-Hartlage",
-        "brand": "Biały Kruk",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Dlaczego przestałem być lewakiem. Jak człowiek czuje się jako prawicowiec? Jak król!</h1>\n<p>Autor: <b>Manfred Kleine‐Hartlage</b></p><p>EAN: <b>9788375532685</b></p><p>Strony:"
-      },
-      {
-        "title": "It's not rain, it's people. Halina Birenbaum.",
-        "brand": "Agora",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "It's not rain, it's people. Halina Birenbaum."
-      },
-      {
-        "title": "Open the window! Mustaches and tails",
-        "brand": "Olesiejuk",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Otwórz okienko! Wąsy i ogony</h1>\n<p>Autor: <b>Praca Zbiorowa</b></p><p>EAN: <b>9788327491473</b></p><p>Strony: <b>10</b></p><p>Oprawa: <b>całokartonowa</b></p><p>Wydawca: <b>O"
-      },
-      {
-        "title": "Cord clamp, adjuster, clothes stopper, 2 pcs",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Cord clamp, adjuster, clothes stopper, 2 pcs"
-      },
-      {
-        "title": "Buzzer with Generator 3V-24V 12V Intermittent Reversing",
-        "brand": "ACS",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Buzzer z generatorem</h1><p><b>Buzzery testowane - dźwięk przerywany</b></p><ul><li>Napięcie zasilania: <b>od</b> <b>3V do 24V</b></li><li><b>Buzzer z generatorem tonu przerywa"
-      },
-      {
-        "title": "In front of my house. Marianne Dubuc. Two sisters",
-        "brand": "Dwie Siostry",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Przed moim domem</h1>\n<p>Autor: <b>Marianne Dubuc</b></p><p>EAN: <b>9788365341532</b></p><p>Typ publikacji: <b>książka dla dzieci</b></p><p>Strony: <b>120</b></p><p>Oprawa: <b>"
-      },
-      {
-        "title": "Savage Jon Historia Punk Rocka Englands Dreaming",
-        "brand": "Axis Mundi",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Historia Punk Rocka. Englands Dreaming</h1>\n<p>Podtytuł: <b>Sex Pistols i Punk Rock</b></p><p>Autor: <b>Savage&#xa0;Jon</b></p><p>EAN: <b>9788364980473</b></p><p>Strony: <b>702"
-      },
-      {
-        "title": "Włodyka De Simone's Theater of Silence and other Italian works",
-        "brand": "Austeria",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>Teatr ciszy i inne włoskie pejzaże podróżne</h1>\n<p>Autor: <b>Katarzyna Włodyka De Simone</b></p><p>EAN: <b>9788378660279</b></p><p>Strony: <b>380</b></p><p>Oprawa: <b>broszuro"
-      },
-      {
-        "title": "Smlt Calligraphy & Lettering A5, 90 g",
-        "brand": "SM-LT",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>SMLTArt START Blok do kaligrafii oraz handletteringu. Wyjątkowo gładki papier z jasnoszarym nadrukiem - linie poziome (co piąta pogrubiona) oraz linie pod kątem. Blok idealnie s"
-      },
-      {
-        "title": "Reindeer With Star decoration Wooden pendant 8cm",
-        "brand": "Sarts",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Reindeer With Star decoration Wooden pendant 8cm"
-      },
-      {
-        "title": "Smlt Calligraphy & Lettering A4, 90 g",
-        "brand": "SM-LT",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>SMLTArt START Blok do kaligrafii oraz handletteringu. Wyjątkowo gładki papier z jasnoszarym nadrukiem - linie poziome (co piąta pogrubiona) oraz linie pod kątem. Blok idealnie s"
-      },
-      {
-        "title": "Gansai Tambi Gem watercolor paints 6 pcs.",
-        "brand": "Derwent",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p>Kuretake <b>Gansai Tambi</b> to wysokiej klasy, tradycyjne, ręcznie wytwarzane, japońskie farby akwarelowe, opracowane przy współpracy z japońskimi artystami. Dzięki ograniczeni"
-      },
-      {
-        "title": "Drainage Pipe Without Holes, Drain Fi 160, Unperforated, 50 meters",
-        "brand": "24garden",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h2>OPIS PRODUKTU</h2>\n<p>HYDROSTAL JAWOR 600101050</p>\n<p><b>Rura Drenarska Nieperforowana - DN 160 (Fi 160 mm) - Zwój 50 mb</b></p>\n<p>Oferujemy nową, wysokiej jakości <b>rurę dr"
-      },
-      {
-        "title": "Haikucards Natural Brown",
-        "brand": "SM-LT",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p><b>Stwórz własne karty pocztowe i zaskocz Twoich bliskich!</b></p>\n<p>Haikucards to zestaw kart w eleganckim, stylowym pudełku, nawiązującym do motywów tradycyjnego malarstwa ja"
-      },
-      {
-        "title": "Reindeer With Star decoration Wooden pendant 8cm",
-        "brand": "Sarts",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Reindeer With Star decoration Wooden pendant 8cm"
-      },
-      {
-        "title": "Drainage Pipe Fi 160, Braided, Perforated Geotextile Lagging, 50 meters",
-        "brand": "MSpa",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h2>OPIS PRODUKTU</h2><p>HYDROSTAL JAWOR 600101050</p><p><b>Rura Drenarska w Oplocie (Otulinie) - DN 160 (Fi 160 mm) - Zwój 50 mb</b></p><p>Oferujemy nową, profesjonalną <b>rurę dr"
-      },
-      {
-        "title": "Reindeer Christmas tree decoration Wooden pendant 8cm",
-        "brand": "Sarts",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Reindeer Christmas tree decoration Wooden pendant 8cm"
-      },
-      {
-        "title": "Plec Let's Read Letter Stories Together",
-        "brand": "Pasja",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<h1>POCZYTAJMY RAZEM LITERKOWE OPOWIEŚCI ĆWICZENIA W CZYTANIU PISANIU I MALOWANIU</h1>\n<p>Autor: <b>praca zbiorowa, Aleksandra Plec, Marzenna Skoczylas</b></p><p>EAN: <b>9788366085"
       },
       {
         "title": "Briggs Series with Mercedes Thompson T4 Bone Sign",
@@ -12739,6 +12208,537 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "Tania del Rio Warren XIII Wszystkowidzące oko"
+      },
+      {
+        "title": "Fusima bicone 3 mm Multicolor 50szt.",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Kryształki bicone <b>3 mm</b>. Kupujesz <b>50 szt</b>.&#xa0;Kolor <b>Multicolor.</b></p><p>Wszystkie zdjęcia są zrobione smartfonem w świetle dziennym, pokazują produkt wystawio"
+      },
+      {
+        "title": "Death Before Disco Party bullet CD Uk Nowa",
+        "brand": "Not On Label",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>NA SPRZEDAŻ ORYGINALNA PŁYTA CD JAK W TYTULE</h1><p>Stan techniczny przedmiotu:</p><p>PŁYTA : NOWA</p><p>KSIĄŻECZKA / OKŁADKA &#xa0; : NOWE</p><p>OPAKOWANIE : PLASTIKOWE PUDEŁK"
+      },
+      {
+        "title": "Fusima bicone 3 mm Black 50szt.",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Kryształki bicone <b>3 mm</b>. Kupujesz <b>50 szt</b>.&#xa0;Kolor <b>Black.</b></p><p>Wszystkie zdjęcia są zrobione smartfonem w świetle dziennym, pokazują produkt wystawiony na"
+      },
+      {
+        "title": "Autopot Set 1Pot 16x pot 15 tank 225L",
+        "brand": "Autopot",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Autopot Zestaw 1Pot 16x doniczka 15 zbiornik 225L</h1><p><b>System AutoPot</b>jest uniwersalnym systemem nawadniającym nadającym się do uprawy większości roślin jadalnych i ozd"
+      },
+      {
+        "title": "Autopot Set 1Pot 16x pot 15 tank 225L",
+        "brand": "Autopot",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Autopot Set 1Pot 16x pot 15 tank 225L</h1><p><b>AutoPot System</b>is a universal irrigation system suitable for growing most edible plants and ornaments"
+      },
+      {
+        "title": "Autopot Set 1Pot 12 pots 8.5L tank 225L",
+        "brand": "Autopot",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Autopot Zestaw 1Pot 12 doniczek 8,5L zbiornik 225L</h1><p><b>System AutoPot</b>jest uniwersalnym systemem nawadniającym nadającym się do uprawy większości roślin jadalnych i oz"
+      },
+      {
+        "title": "Ropam NeoGSM-IP-64 WiFi SMS Alarm System Set",
+        "brand": "Ropam",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p><b>System alarmowy Ropam NeoGSM-IP-64 z wbudowanym modułem GSM, WiFi</b></p><p><b>W zestawie:</b></p><ul><li>centrala alarmowa Ropam NeoGSM-IP-64 - 1 szt;</li><li>antena WiFi- 1"
+      },
+      {
+        "title": "NeoGSM-IP-64 WiFi App Gsm Touch Alarm Kit",
+        "brand": "Ropam",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p><b>System alarmowy Ropam NeoGSM-IP-64 z wbudowanym modułem GSM, WiFi</b></p><p><b>W zestawie:</b></p><ul><li>centrala alarmowa Ropam NeoGSM-IP-64 - 1 szt;</li><li>antena WiFi- 1"
+      },
+      {
+        "title": "Cross stitch Ariadna Full colors",
+        "brand": "Ariadna",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Mulina Polskiej firmy ARIADNA</h1><h1>Cena za 1 motek ( 8 metrów ).</h1><h1>Nici zdobnicze MULINA do robótek ręcznych, haftu.</h1><h1>Pełna Kolorystyka</h1><h1>Skład: 100% bawe"
+      },
+      {
+        "title": "Ropam NeoGSM-IP-64 Alarm Do Domu WiFi App Gsm Pl",
+        "brand": "Ropam",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p><b>System alarmowy Ropam NeoGSM-IP-64 z wbudowanym modułem GSM, WiFi</b></p><p><b>W zestawie:</b></p><ul><li>centrala alarmowa Ropam NeoGSM-IP-64 - 1 szt;</li><li>antena WiFi- 1"
+      },
+      {
+        "title": "Autopot easy2grow set 80x pot 15L tank 750L",
+        "brand": "Autopot",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Autopot Zestaw E2G 80x doniczka 15L zbiornik 750L</h1><p><b>System AutoPot </b>jest uniwersalnym systemem nawadniającym nadającym się do uprawy większości roślin jadalnych i oz"
+      },
+      {
+        "title": "Autopot easy2grow set 100x pot 15L tank 750L",
+        "brand": "Autopot",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Autopot Zestaw E2G 100x doniczka 15L zbiornik 750L</h1><p><b>System AutoPot </b>jest uniwersalnym systemem nawadniającym nadającym się do uprawy większości roślin jadalnych i o"
+      },
+      {
+        "title": "Fushima Jasper Dove Fist 4 mm 30 pcs.",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Jaspis Kambaba kula o średnicy ok <b>4 mm</b>. Kupujesz <b>30 szt</b>.</p><p>Na innych moich aukcjach znajdziesz wiele rodzajów kamieni półszlachetnych i ozdobnych w postaci kul"
+      },
+      {
+        "title": "Pop Up Floating balls 40g krill clam",
+        "brand": "Dolphin",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Serdecznie witam na naszej aukcji i zapraszam na zakupy.</h1><h2>Przedmiotem sprzedaży jest opakowanie kulek pływających POP UP.</h2><p>Przynęta wykonana z naturalnych komponen"
+      },
+      {
+        "title": "Autopot easy2grow auto-irrigation set 24x 15L + flexitank tank 225L",
+        "brand": "Autopot",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Autopot Zestaw E2G 24x doniczka 15L zbiornik 225L</h1><p><b>System AutoPot</b>jest uniwersalnym systemem nawadniającym nadającym się do uprawy większości roślin jadalnych i ozd"
+      },
+      {
+        "title": "Autopot Set E2G 24x pot 15L tank 225L",
+        "brand": "Autopot",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Autopot Set E2G 24x pot 15L tank 225L</h1><p><b>AutoPot System</b>is a universal irrigation system suitable for growing most edible plants and ornaments"
+      },
+      {
+        "title": "Pop Up Floating balls 40g, anise plum",
+        "brand": "Dolphin",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Serdecznie witam na naszej aukcji i zapraszam na zakupy.</h1><h2>Przedmiotem sprzedaży jest opakowanie kulek pływających POP UP.</h2><p>Przynęta wykonana z naturalnych komponen"
+      },
+      {
+        "title": "Mask Disposable Protective Mask 3W 100 pcs",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>3 WARSTWY! CZARNA</h1><h1>Maseczka jednorazowa trójwarstwowa z gumką.</h1><h2>Cena za 100 sztuk !</h2><ul><li><b>Wymiary:</b>&nbsp;ok 18cm x 9 cm</li><li><b>Sposób zakładania</"
+      },
+      {
+        "title": "Counselor and lawyer application.",
+        "brand": "Ius Vitae",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Aplikacja radcowska i adwokacka. Akty prawne na egzamin wstępny 2020. Tom I i II</h1><p>Książka w dwóch tomach zawiera wszystkie akty prawne obowiązujące na egzaminie w 2020 ro"
+      },
+      {
+        "title": "Fushima Noc Left Fist 4 mm 30 pounds.",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Noc Kairu</h1><p>kulka z dziurką o średnicy ok <b>4 mm</b>. Kupujesz <b>30 szt</b>.</p><p>Na innych moich aukcjach znajdziesz wiele rodzajów kamieni półszlachetnych i ozdobnych"
+      },
+      {
+        "title": "Fusima red jasper ball 4 mm 30 pcs.",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Jaspis czerwony, kula o średnicy ok <b>4 mm</b>. Kupujesz <b>30 szt</b>.</p><p>Na innych moich aukcjach znajdziesz wiele rodzajów kamieni półszlachetnych i ozdobnych w postaci k"
+      },
+      {
+        "title": "Set of 50 pieces of clapperboard",
+        "brand": "Velleman",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Set of 50 pieces of clapperboard"
+      },
+      {
+        "title": "Mixture with thyme and hyssop (powder) 40g Organic",
+        "brand": "Ogrody Hildegardy",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Przyprawy i zioła - Mieszanka z macierzanką i hyzopem (proszek)40g Bio*</h1><p>W zestawie miarka dozująca 1ml</p><p> Sposób użycia:</p><p> 2 miarki (110mg) podczas obiadu i kol"
+      },
+      {
+        "title": "Pour fennel and mint mixture (leaves)",
+        "brand": "Ogrody Hildegardy",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Przyprawy i zioła - Mieszanka z koprem włoskim i miętą polej (liście) 35g Bio*</h1><p>W zestawie miarka dozująca 10ml</p><p> Sposób użycia:</p><p> 1 miarka(1580 mg) wlać do 1/2"
+      },
+      {
+        "title": "Keitech Swing Impact 2\" 5cm #418 Bluegill Flash",
+        "brand": "Keitech",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>PRZEDMIOTEM SĄ REWELACYJNE PRZYNETY GUMOWE</h1>\n<h1>JAPOŃSKIEJ FIRMY KEITECH 2&#39;&#39; ( 5,0cm )&nbsp;</h1>\n<p><b>KEITECH SWING IMPACT 2&#39;&#39;</b></p>\n<p>Gumowa imitacja "
+      },
+      {
+        "title": "Spiral sketchbook A4 80 sheets 98g/m3 Koh-I-Noor",
+        "brand": "Koh-I-Noor",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Szkicownik na spirali A4 80 ark 98g/m3 Koh-I-Noor</h1> <p>Szkicownik klasyczny przeznaczony jest do wszystkich głównych technik plastycznych do szkicu, rysunku, pasteli.</p><p>"
+      },
+      {
+        "title": "2X Vinyl (lp) 80's Symphonic Bowie A-ha -foil",
+        "brand": "Warner",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>2xWINYL: 80's SYMPHONIC</h1><p><b>NR KATALOGOWY:&#xa0; 0190295538156</b></p><p><b>Wyd: Rhino Records</b><b>,&#xa0; 2018</b></p><p><b>PŁYTA I:</b></p><ul><li><b>STRONA A:</b></l"
+      },
+      {
+        "title": "Fusima carnelian ball 4 mm 30 pcs.",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Agat karneol</h1><p>Kula o średnicy ok <b>4 mm</b>. Kupujesz <b>30 szt</b>.</p><p>Na innych moich aukcjach znajdziesz wiele rodzajów kamieni półszlachetnych i ozdobnych w formi"
+      },
+      {
+        "title": "Metal Cross Hanging on the Wall Devotional Items",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Metal Cross Hanging on the Wall Devotional Items"
+      },
+      {
+        "title": "Steel Bottle Opener Zodiac Capricorn",
+        "brand": "Kadax",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Steel Bottle Opener Zodiac Capricorn"
+      },
+      {
+        "title": "Steel Bottle Cap Opener Zodiac Aries",
+        "brand": "Kadax",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Steel Bottle Cap Opener Zodiac Aries"
+      },
+      {
+        "title": "Steel Opener for Bottles, Beverages, Caps, Teddy Bear",
+        "brand": "Kadax",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Steel Opener for Bottles, Beverages, Caps, Teddy Bear"
+      },
+      {
+        "title": "Steel Bottle Opener Zodiac Sagittarius",
+        "brand": "Kadax",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Steel Bottle Opener Zodiac Sagittarius"
+      },
+      {
+        "title": "Steel Bottle Opener Zodiac Scorpio",
+        "brand": "Kadax",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Steel Bottle Opener Zodiac Scorpio"
+      },
+      {
+        "title": "Steel Bottle Cap Opener Zodiac Pisces",
+        "brand": "Kadax",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Steel Bottle Cap Opener Zodiac Pisces"
+      },
+      {
+        "title": "Steel Bottle Cap Opener Zodiac Virgo",
+        "brand": "Kadax",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Steel Bottle Cap Opener Zodiac Virgo"
+      },
+      {
+        "title": "Steel Bottle Cap Opener Zodiac Lion",
+        "brand": "Kadax",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Otwieracz, który wprowadzi Cię w odmęty gwiazd</h1><p><b>Pasjonujesz się astrologią?</b> A może lubujesz się w szperaniu w kolejnych kartkach z horoskopami? Warto tę pasję rozw"
+      },
+      {
+        "title": "Steel Bottle Cap Opener Zodiac Taurus",
+        "brand": "Kadax",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Steel Bottle Cap Opener Zodiac Taurus"
+      },
+      {
+        "title": "Rebel Educational game Alphabet ABC BrainBox",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>TERAZ W SUPER CENIE !!!</h1><p>SUGEROWANA CENA DETALICZNA 79,99 zł</p><h1>NIE PRZEGAP OKAZJI!</h1> <h1>Gra BrainBox - Alfabet ABC</h1> <h1>Oferujemy Państwu następujący zestaw:"
+      },
+      {
+        "title": "Galmet Boiler Tower 300L Sq(s) 26-308000N",
+        "brand": "Galmet",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p> <b>GALMET WYMIENNIK TOWER 300L SGW(S) Z WĘŻOWNICĄ SPIRALNĄ PIONOWY WOLNOSTOJĄCY 26-308000N</b> </p>\n<p>Wymiennik 300l SGW(S) TOWER z wężownicą spiralną, emaliowany, twarda pian"
+      },
+      {
+        "title": "Fusima green agate ball 4 mm 30 pcs.",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Agat zielony kula o średnicy około <b>4 mm</b>. Kupujesz <b>30 szt</b>.</p><p>Na innych moich aukcjach znajdziesz wiele rodzajów kamieni półszlachetnych i ozdobnych w formie <b>"
+      },
+      {
+        "title": "Sedinum Leszek Herman Szczecin",
+        "brand": "Muza SA",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Autor: Leszek Herman</p><p>Wydawca: Muza</p><p>Oprawa: Miękka ze skrzydełkami</p><p>Format: 15.0x23.0cm</p><p>Liczba stron: 800</p> <p>W spokojny, piątkowy wieczór, w samym cent"
+      },
+      {
+        "title": "Fusima blue agate ball 4 mm 30 pcs.",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Agat niebieski</h1><p>kulka z dziurką o średnicy ok <b>4 mm</b>. Kupujesz <b>30 szt</b>.</p><p>Na innych moich aukcjach znajdziesz wiele rodzajów kamieni półszlachetnych i ozdo"
+      },
+      {
+        "title": "Three-point caliper Limit 4-45mm 23940109",
+        "brand": "Limit",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>SUWMIARKA TRÓJPUNKTOWA LIMIT 4-45mm 23940109</h1><ul><li><b>Jednostka miary:</b> 1/4\" cala ; mm</li><li><b>Wykonanie:</b> Analogowy</li><li><b>Dokładność:</b> 0.02 mm</li><li><"
+      },
+      {
+        "title": "Lifestyle Pre-Intermediate Exercises CD",
+        "brand": "Pearson",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Lifestyle Pre-Intermediate Exercises CD"
+      },
+      {
+        "title": "Bertram and galangal mixture 40g",
+        "brand": "Ogrody Hildegardy",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Przyprawy i zioła - Mieszanka bertram z galgantem 40g</h1><p>W zestawie miarka dozująca 0,2ml</p><p> Sposób użycia:</p><p> 2 miarki podczas obiadu i kolacji, można dodać do pos"
+      },
+      {
+        "title": "Fuse Jasper Picasso Bracelet 4mm 30pz.",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Jaspis picasso</h1><p>kulka z dziurką o średnicy około <b>4 mm</b>. Kupujesz <b>30 szt</b>.</p><p>Na innych moich aukcjach znajdziesz wiele rodzajów kamieni półszlachetnych i o"
+      },
+      {
+        "title": "Rebel Educational game Poland BrainBox",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>TERAZ W SUPER CENIE !!!</h1><p>SUGEROWANA CENA DETALICZNA 89,99 zł</p><h1>NIE PRZEGAP OKAZJI!</h1> <h1>Gra BrainBox - POLSKA</h1> <p>Producent: <b>REBEL</b></p><p>Liczba graczy"
+      },
+      {
+        "title": "Fusima moss agate ball 4 mm 30 pcs.",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Agat mszysty kula o średnicy około <b>4 mm</b>. Kupujesz <b>30 szt</b>.</p><p>Na innych moich aukcjach znajdziesz wiele rodzajów kamieni półszlachetnych i ozdobnych w formie <b>"
+      },
+      {
+        "title": "Aculief Acupressure Relieves tension and stress 3 Pcs.",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p><b>NAKŁADKA NA ŚRÓDRĘCZE ŁAGODZĄCA STRES I NAPIĘCIE 3 SZTUKI NIEBIESKIE</b></p><ul><li>Aculief Clip, szybko działa, łagodzi bóle głowy, bóle zębów.</li><li>Czysty naturalny punk"
+      },
+      {
+        "title": "Cutting Edge 3ed Pre-Intermediate exercises without a key",
+        "brand": "Pearson",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Cutting Edge 3rd Edition Pre-Intermediate. Ćwiczenia bez Klucza</h1> <p><b>Autor:</b> Sarah Cunningham, Peter Moor, Anthony Cosgrove</p>\n<p><b>ISBN:</b>&#xa0;9781447906643</p>\n"
+      },
+      {
+        "title": "Cutting Edge 3ed Upper-Intermediate exercises with keys",
+        "brand": "Pearson",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Cutting Edge 3rd Edition Upper Intermediate. Ćwiczenia z Kluczem</h1> <p><b>Autor:</b> Sarah Cunningham, Peter Moor, Araminta Crace, Jonathan Bygrave</p>\n<p><b>ISBN:</b>&#xa0;9"
+      },
+      {
+        "title": "Cutting Edge 3ed Intermediate exercises with key",
+        "brand": "Pearson",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Cutting Edge 3rd Edition Intermediate. Ćwiczenia z Kluczem</h1> <p><b>Autor:</b> Damian Williams</p>\n<p><b>ISBN:</b>&#xa0;9781447906520</p>\n<p><b>Wydawnictwo:</b> Pearson</p>\n<"
+      },
+      {
+        "title": "Spawarka Migomat Magnum Mig 330W Mma 4x4 Mag 400V Inwertorowa 2T 4T 330A",
+        "brand": "Magnum",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Spawarka MIGOMAT Magnum MIG 330W MMA 4x4 MAG 400V Inwertorowa 2T 4T 330A</h1><h2>⏩ NAJWAŻNIEJSZE ZALETY</h2><p>✅ spawanie metodami&nbsp;<b>MIG/MAG oraz MMA</b></p><p>✅ maksymal"
+      },
+      {
+        "title": "Really? As many as 130 columns by Jeremy Clarkson",
+        "brand": "Insignis",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Really? As many as 130 columns by Jeremy Clarkson"
+      },
+      {
+        "title": "Solabela Artist Brushes. Set of 12 pieces with case",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Solabela Artist Brushes. Set of 12 pieces with case"
+      },
+      {
+        "title": "Base Assembly For Umbrella Base jaxon pp-stk105",
+        "brand": "Jaxon",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Baza do parasola wędkarskiego Jaxon</h1><p>Wzmocniona baza z gwintem do osadzenia parasola wędkarskiego.</p><p>Pręt na łańcuszku umożliwiający wkręcenie w twarde podłoże.</p><u"
+      },
+      {
+        "title": "Expert 204-41-080 live bait float with one eyelet at the bottom 8.0g",
+        "brand": "Expert",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Spławik żywcowy Expert 204-41-080 przelotowy z jednym oczkiem na dole 8,0g</h1><p><b>Spławiki 204-41 marki EXPERT</b></p><p>Serię 204 stanowią spławiki generalnie przeznaczone "
+      },
+      {
+        "title": "Aculief Acupressure Relieves tension, stress PCS,3",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p><b>NAKŁADKA NA ŚRÓDRĘCZE ŁAGODZĄCA STRES I NAPIĘCIE 3 SZTUKI ZIELONE</b></p><ul><li>Aculief Clip, szybko działa, łagodzi bóle głowy, bóle zębów.</li><li>Czysty naturalny punkt a"
       }
     ],
     "missingSubcategoryExamples": [
@@ -13193,6 +13193,16 @@
         "category": "Electronics"
       },
       {
+        "title": "Yamaha MSP3 Monitors for Keyboard, pair",
+        "brand": "Yamaha",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "Yamaha MSP3 Monitors for Keyboard, pair",
+        "category": "Musical Instruments & Studio"
+      },
+      {
         "title": "Cable 2RCA cable 2 Rca Cinch Prolink Exclusive 1.8m",
         "brand": "Pro-Link",
         "advertiser": "Allegro.pl",
@@ -13273,6 +13283,16 @@
         "category": "Beauty"
       },
       {
+        "title": "Mil-Tec handgun maintenance cleaning kit",
+        "brand": "Mil-Tec",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Zestaw do czyszczenia broni krótkiej Mil-Tec (16171340)</h1><p>Zestaw do dbania o broń krótką od Mil-Tec, przeznaczony dla kalibrów .40, .45, .357, .38, .22 oraz 9 mm. Sprawna ",
+        "category": "Sports"
+      },
+      {
         "title": "Aromatics Elixir - Clinique Foaming Body Gel 200 ml",
         "brand": "Clinique",
         "advertiser": "Sobelia",
@@ -13291,6 +13311,16 @@
         "sourceCategory": "Other",
         "description": "Terre d'Hermès",
         "category": "Beauty"
+      },
+      {
+        "title": "Velvet Nature 3W unscented tissues 10 boxes x 90 pieces",
+        "brand": "Velvet",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p><b>Nasze nowe chusteczki Velvet Nature to ukłon w stronę osób, które chcą być bliżej natury oraz pragną być bardziej eko. Velvet Nature zastąpiły jedną z wcześniejszych serii – ",
+        "category": "Health & Wellness"
       },
       {
         "title": "Jessica Mc Clintock - Jessica McClintock Pulver og talkum 90 ml",
@@ -13313,6 +13343,16 @@
         "category": "Beauty"
       },
       {
+        "title": "Attention! I Concentrate 4 Concentration Exercises",
+        "brand": "Harmonia",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Uwaga! Koncentruję się! Część 4. Ćwiczenia na koncentrację i spostrzegawczość dla uczniów liceum i technikum, Praca zbiorowa, Wydawnictwo Harmonia</h1> <p><b>Numer katalogowy:&",
+        "category": "Books & Media"
+      },
+      {
         "title": "Children's dreams at night, Reta Saunders",
         "brand": "Wydawnictwo Dawida",
         "advertiser": "Allegro.pl",
@@ -13321,6 +13361,26 @@
         "sourceCategory": "Other",
         "description": "Sny dzieci nocną porą Recie Saunders",
         "category": "Books & Media"
+      },
+      {
+        "title": "Sprocket locking ring",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Pierścień zabezpieczający zębatkę w rowerach z biegami w tylnej piaście lub torpedo.</p>",
+        "category": "Tools & DIY"
+      },
+      {
+        "title": "Tmnt Teenage Mutant Ninja Turtles. Donatello. Beginnings",
+        "brand": "Ameet",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Tmnt Wojownicze Żółwie Ninja. Donatello. Początki",
+        "category": "Toys & Games"
       },
       {
         "title": "Select Profcare Warming Cream With Camphor 250ml",
@@ -13363,6 +13423,16 @@
         "category": "Beauty"
       },
       {
+        "title": "A year in the forest. Emilia Dziubak",
+        "brand": "Nasza Księgarnia",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Nasza Księgarnia Rok w lesie </h1> <p>Dziki, wilki, bażanty, niedźwiadek, mrówki, dzięcioł, lisy, borsuk, zaskrońce, żaby, łoś i wiele innych zwierzaków zamieszkuje pewien las.",
+        "category": "Books & Media"
+      },
+      {
         "title": "All Soft - Redken Champú 300 ml",
         "brand": "Redken",
         "advertiser": "Sobelia",
@@ -13391,6 +13461,26 @@
         "sourceCategory": "Other",
         "description": "<p>Balsam krzemowy to preparatw postaci uwodnionej krzemionki, w formie żelu. Podstawowym związkiem krzemu jest kwas ortokrzemowy - H4SiO4nH2O, popularnie zwany &quot;uwodnioną krz",
         "category": "Health & Wellness"
+      },
+      {
+        "title": "Guard Corps in the Battle of Gorlice",
+        "brand": "Wydawnictwo Tetragon",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Guard Corps in the Battle of Gorlice",
+        "category": "Books & Media"
+      },
+      {
+        "title": "Yamaha MSP3 Active Studio Monitors 2 pcs",
+        "brand": "Yamaha",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Yamaha MSP3 Active Studio Monitors 2 pcs",
+        "category": "Musical Instruments & Studio"
       },
       {
         "title": "Masquintense Soin Haute Concentration - Kerastase Hand Care 500 ml",
@@ -13483,6 +13573,16 @@
         "category": "Beauty"
       },
       {
+        "title": "Siberia and the Russian/Soviet North Endless si",
+        "brand": "Wydawnictwo Uniwersytetu Gdańskiego",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Syberia i rosyjska/radziecka Północ. Niekończąca się gra: zakrywanie – odsłanianie</h1><p><b>autor: Feliks Tomaszewski</b></p><p><b>Wydawnictwo Uniwersytetu Gdańskiego</b></p><",
+        "category": "Books & Media"
+      },
+      {
         "title": "Clarins Men Shampooing Douche - Clarins Brusegel 200 ml",
         "brand": "Clarins",
         "advertiser": "Sobelia",
@@ -13493,6 +13593,16 @@
         "category": "Beauty"
       },
       {
+        "title": "Eduwidma Haunted things and places",
+        "brand": "Wydawnictwo Uniwersytetu Gdańskiego",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Eduwidma Haunted things and places",
+        "category": "Books & Media"
+      },
+      {
         "title": "SP Volumize Mask - Wella Hand care 400 ml",
         "brand": "Wella",
         "advertiser": "Sobelia",
@@ -13501,6 +13611,16 @@
         "sourceCategory": "Other",
         "description": "SP Volumize Mask",
         "category": "Beauty"
+      },
+      {
+        "title": "In front of my house. Marianne Dubuc. Two sisters",
+        "brand": "Dwie Siostry",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Przed moim domem</h1>\n<p>Autor: <b>Marianne Dubuc</b></p><p>EAN: <b>9788365341532</b></p><p>Typ publikacji: <b>książka dla dzieci</b></p><p>Strony: <b>120</b></p><p>Oprawa: <b>",
+        "category": "Books & Media"
       },
       {
         "title": "SP Color Save Mask - Wella Hand care 400 ml",
@@ -13533,6 +13653,16 @@
         "category": "Beauty"
       },
       {
+        "title": "Play with us with figures 5-6 years old",
+        "brand": "Wydawnictwo Pryzmat",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Baw się z nami figurami 5-6lat</h1>\n<p>Autor: <b>Martyna Bubicz</b></p><p>EAN: <b>9788366164178</b></p><p>Strony: <b>72</b></p><p>Oprawa: <b>broszurowa</b></p><p>SID: <b>928111",
+        "category": "Toys & Games"
+      },
+      {
         "title": "Artliner - Lancôme 1.4 ml",
         "brand": "Lancôme",
         "advertiser": "Sobelia",
@@ -13541,6 +13671,26 @@
         "sourceCategory": "Other",
         "description": "Artliner",
         "category": "Beauty"
+      },
+      {
+        "title": "Charles I, Habsburg, Christian Emperor of the End of Mon...",
+        "brand": "Wydawnictwo eSPe",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Karol I Habsburg Chrześcijański cesarz końca monarchii</h1><h2>Elżbieta Zarych</h2> <ul>\n<li>\nWydawca: eSPe\n</li>\n<li>\nRok wydania: 2022\n</li>\n<li>\nOprawa: Miękka ze skrzydełka",
+        "category": "Books & Media"
+      },
+      {
+        "title": "Wiedeń and the Danube Valley. Pacal Light.",
+        "brand": "Pascal",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Pascal Lajt Wiedeń i dolina Dunaju.</h1>\n<p>Autor: <b>Wroński&#xa0;Paweł</b></p><p>EAN: <b>9788381031769</b></p><p>Strony: <b>156</b></p><p>Oprawa: <b>broszurowa</b></p><p>Wyda",
+        "category": "Books & Media"
       },
       {
         "title": "Captain Science: Lottery Game. In the countryside",
@@ -13583,6 +13733,26 @@
         "category": "Beauty"
       },
       {
+        "title": "Zeydler-Zborowski Eliza does not agree to a divorce",
+        "brand": "Wydawnictwo LTW",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Eliza nie zgadza się na rozwód/Testament</h1>\n<p>Autor: <b>Zygmunt Zeydler-Zborowski</b></p><p>EAN: <b>9788375655223</b></p><p>Strony: <b>216</b></p><p>Oprawa: <b>broszurowa</b",
+        "category": "Books & Media"
+      },
+      {
+        "title": "Arti world championship teams",
+        "brand": "ARTI Wydawnictwo",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Reprezentacje mistrzostw świata ARTI</h1>\n<p>Autor: <b>praca zbiorowa</b></p><p>EAN: <b>9788377408490</b></p><p>Strony: <b>64</b></p><p>Oprawa: <b>twarda</b></p><p>Wydawca: <b>",
+        "category": "Books & Media"
+      },
+      {
         "title": "Eau Des Jardins - Clarins Perfumed Care Water Spray 100 ml",
         "brand": "Clarins",
         "advertiser": "Sobelia",
@@ -13591,6 +13761,16 @@
         "sourceCategory": "Other",
         "description": "Eau De Soin Parfumée Spray 100 ml : Clarins Eau Des Jardins - Perfumes y colonias para mujer de marca Clarins y mucho más en Sobelia",
         "category": "Beauty"
+      },
+      {
+        "title": "Fablehaven Volume 1 Ed. 2Brandon Mull",
+        "brand": "WAB",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Baśniobór - T1. BR</h1><h2>Brandon Mull</h2> <ul>\n<li>\nWydawca: W.A.B.\n</li>\n<li>\nRok wydania: 2011\n</li>\n<li>\nOprawa: broszurowa\n</li>\n<li>\nFormat: 13,5x20 cm\n</li>\n<li>\nIlość",
+        "category": "Books & Media"
       },
       {
         "title": "Refreshing Water - Clarins Perfumed Care Water Spray 100 ml",
@@ -13613,6 +13793,16 @@
         "category": "Beauty"
       },
       {
+        "title": "Fablehaven Volume 1 Ed. 2Brandon Mull",
+        "brand": "WAB",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Baśniobór - T1. BR</h1><h2>Brandon Mull</h2> <ul>\n<li>\nWydawca: W.A.B.\n</li>\n<li>\nRok wydania: 2011\n</li>\n<li>\nOprawa: broszurowa\n</li>\n<li>\nFormat: 13,5x20 cm\n</li>\n<li>\nIlość",
+        "category": "Books & Media"
+      },
+      {
         "title": "Terracotta Bronzing Powder - Guerlain 10 g",
         "brand": "Guerlain",
         "advertiser": "Sobelia",
@@ -13631,6 +13821,16 @@
         "sourceCategory": "Other",
         "description": "Prada",
         "category": "Beauty"
+      },
+      {
+        "title": "Fablehaven Volume 1 Ed. 2Brandon Mull",
+        "brand": "WAB",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Baśniobór - T1. BR</h1><h2>Brandon Mull</h2> <ul>\n<li>\nWydawca: W.A.B.\n</li>\n<li>\nRok wydania: 2011\n</li>\n<li>\nOprawa: broszurowa\n</li>\n<li>\nFormat: 13,5x20 cm\n</li>\n<li>\nIlość",
+        "category": "Books & Media"
       },
       {
         "title": "Express Flower Gel - Sisley Maske 60 ml",
@@ -13693,6 +13893,36 @@
         "category": "Beauty"
       },
       {
+        "title": "Smlt Watercolor. A3 watercolor sketchbook. 280g",
+        "brand": "SM-LT",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Blok A3 na spirali /bindowany. Solidny metalowy grzbiet umieszczony jest u góry, na krótszym boku bloku. Tył bloku to twarda tekturka - dzięki niej możemy rysować \"na kolanie\", ",
+        "category": "Arts, Crafts & Sewing"
+      },
+      {
+        "title": "Smlt Watercolor. A5 watercolor sketchbook. 280g",
+        "brand": "SM-LT",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Blok A5 na spirali /bindowany. Solidny metalowy grzbiet umieszczony jest u góry, na krótszym boku bloku. Tył bloku to twarda tekturka - dzięki niej możemy rysować \"na kolanie\", ",
+        "category": "Arts, Crafts & Sewing"
+      },
+      {
+        "title": "Toho Round 11o-49 Opaque Jet 100 g",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Japońskie koraliki TOHO w kolorze czarnym, nieprzeźroczyste, w rozmiarze 2.2 mm, średnica otworu ok. 0.8 mm.</p> <p>Symbol koloru TOHO - 49 Opaque Jet.</p> <p>Opakowanie zawiera",
+        "category": "Arts, Crafts & Sewing"
+      },
+      {
         "title": "Smooth Minute Filling Base - Clarins 15 ml",
         "brand": "Clarins",
         "advertiser": "Sobelia",
@@ -13701,6 +13931,26 @@
         "sourceCategory": "Other",
         "description": "15 ml : Clarins Lisse Minute Base Comblante y mucho más en Sobelia",
         "category": "Beauty"
+      },
+      {
+        "title": "Friend of Sigrid Nunez",
+        "brand": "Wydawnictwo Pauza",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Przyjaciel</h1><h2>Sigrid Nunez</h2> <ul>\n<li>\nWydawca: Pauza\n</li>\n<li>\nRok wydania: 2019\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nIlość stron: 208\n</li>\n</ul>\n <p>Bezimienna głów",
+        "category": "Books & Media"
+      },
+      {
+        "title": "Dried fruit. Keep the taste for longer. T. Marrone",
+        "brand": "Wydawnictwo Zwierciadło",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Suszonki. Zachowaj smak na dłużej. T. Marrone</h1><h2>Jak zrobić kalafiorowy popcorn, pikantny ocet ryżowy, herbatę z dzikiej róży, batoniki z suszonych owoców i mieszankę zioł",
+        "category": "Books & Media"
       },
       {
         "title": "Bois d'Orange - Roger & Gallet Fresh Water 100 ML",
@@ -13713,6 +13963,36 @@
         "category": "Beauty"
       },
       {
+        "title": "Smlt Universal pad. Universal sketchbook A3 200g",
+        "brand": "SM-LT",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Uniwersalny papier z fakturą. Idealny do wszelkich technik suchych oraz malowania farbami wodnymi.</p>\n<p>Papier bezkwasowy, z certyfikatem FSC, typ cold pressed, gramatura 200g",
+        "category": "Arts, Crafts & Sewing"
+      },
+      {
+        "title": "Smlt Universal pad. Universal sketchbook A5 200g",
+        "brand": "SM-LT",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Uniwersalny papier z fakturą. Idealny do wszelkich technik suchych oraz malowania farbami wodnymi.</p>\n<p>Papier bezkwasowy, z certyfikatem FSC, typ cold pressed, gramatura 200g",
+        "category": "Arts, Crafts & Sewing"
+      },
+      {
+        "title": "Cotton string Cotton 5mm, color 050",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Sznurek bawełniany - Bawełenka</h1><p><b>Najwyższej jakości sznurek bawełniany polskiej produkcji w motku. Idealnie nadaje się do wszystkich robótek ręcznych zarówno na szydełk",
+        "category": "Arts, Crafts & Sewing"
+      },
+      {
         "title": "Mineral Veil Finishing Powder - bareMinerals 9 g",
         "brand": "bareMinerals",
         "advertiser": "Sobelia",
@@ -13721,6 +14001,16 @@
         "sourceCategory": "Other",
         "description": "9 g : bareMinerals Poudre de Finition Mineral Veil y mucho más en Sobelia",
         "category": "Beauty"
+      },
+      {
+        "title": "24+3 LED workshop flashlight with magnet 0991",
+        "brand": "Lamex",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p><b>Lampa warsztatowa COB TS-1838 czerwona</b></p><p>Wielofunkcyjna latarka może służyć jako lampa warsztatowa, latarka lub lampa kempingowa.</p><p>Uwaga wysyłamy kolor jaki ocec",
+        "category": "Tools & DIY"
       },
       {
         "title": "Healthy Glow Effect - bareMinerals 1.5 g",
@@ -13733,6 +14023,16 @@
         "category": "Beauty"
       },
       {
+        "title": "Sienkiewicz Teutonic Knights",
+        "brand": "Bellona",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Krzyżacy</h1>\n<p>Autor: <b>Henryk Sienkiewicz</b></p><p>EAN: <b>9788311151710</b></p><p>Strony: <b>800</b></p><p>Oprawa: <b>twarda</b></p><p>Wydawca: <b>Bellona</b></p><p>Seria",
+        "category": "Books & Media"
+      },
+      {
         "title": "Mineral Veil Finishing Powder - bareMinerals 9 g",
         "brand": "bareMinerals",
         "advertiser": "Sobelia",
@@ -13741,6 +14041,26 @@
         "sourceCategory": "Other",
         "description": "9 g : bareMinerals Poudre de Finition Mineral Veil y mucho más en Sobelia",
         "category": "Beauty"
+      },
+      {
+        "title": "I want to read and write. Three-year-old. Fruitful education",
+        "brand": "MAC Edukacja",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Chcę czytać i pisać. Trzylatek. Owocna edukacja</h1>\n<p>Autor: <b>Beata Szurowska</b></p><p>EAN: <b>9788365463623</b></p><p>Strony: <b>31</b></p><p>Oprawa: <b>broszurowa</b></p",
+        "category": "Books & Media"
+      },
+      {
+        "title": "Why I stopped being a leftist. Kleine-Hartlage",
+        "brand": "Biały Kruk",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Dlaczego przestałem być lewakiem. Jak człowiek czuje się jako prawicowiec? Jak król!</h1>\n<p>Autor: <b>Manfred Kleine‐Hartlage</b></p><p>EAN: <b>9788375532685</b></p><p>Strony:",
+        "category": "Books & Media"
       },
       {
         "title": "Sensai Prime Solution - Kanebo Anti-aging and anti-wrinkle care 75 ml",
@@ -13753,6 +14073,16 @@
         "category": "Beauty"
       },
       {
+        "title": "It's not rain, it's people. Halina Birenbaum.",
+        "brand": "Agora",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "It's not rain, it's people. Halina Birenbaum.",
+        "category": "Books & Media"
+      },
+      {
         "title": "Anti Blemish Solutions Step 3 Hydrating Purifying Formula S.O.S - Clinique Care against imperfections 50 ml",
         "brand": "Clinique",
         "advertiser": "Sobelia",
@@ -13761,6 +14091,46 @@
         "sourceCategory": "Other",
         "description": "Cuidados contra las imperfecciones 50 ml : Clinique Anti Blemish Solutions Step 3 Hydratant Purifiant Formule S.O.S y mucho más en Sobelia",
         "category": "Beauty"
+      },
+      {
+        "title": "Open the window! Mustaches and tails",
+        "brand": "Olesiejuk",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Otwórz okienko! Wąsy i ogony</h1>\n<p>Autor: <b>Praca Zbiorowa</b></p><p>EAN: <b>9788327491473</b></p><p>Strony: <b>10</b></p><p>Oprawa: <b>całokartonowa</b></p><p>Wydawca: <b>O",
+        "category": "Books & Media"
+      },
+      {
+        "title": "Cord clamp, adjuster, clothes stopper, 2 pcs",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Cord clamp, adjuster, clothes stopper, 2 pcs",
+        "category": "Fashion"
+      },
+      {
+        "title": "In front of my house. Marianne Dubuc. Two sisters",
+        "brand": "Dwie Siostry",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Przed moim domem</h1>\n<p>Autor: <b>Marianne Dubuc</b></p><p>EAN: <b>9788365341532</b></p><p>Typ publikacji: <b>książka dla dzieci</b></p><p>Strony: <b>120</b></p><p>Oprawa: <b>",
+        "category": "Books & Media"
+      },
+      {
+        "title": "Savage Jon Historia Punk Rocka Englands Dreaming",
+        "brand": "Axis Mundi",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Historia Punk Rocka. Englands Dreaming</h1>\n<p>Podtytuł: <b>Sex Pistols i Punk Rock</b></p><p>Autor: <b>Savage&#xa0;Jon</b></p><p>EAN: <b>9788364980473</b></p><p>Strony: <b>702",
+        "category": "Books & Media"
       },
       {
         "title": "Cédrat - Roger & Gallet Fresh water 100 ml",
@@ -13773,6 +14143,26 @@
         "category": "Beauty"
       },
       {
+        "title": "Włodyka De Simone's Theater of Silence and other Italian works",
+        "brand": "Austeria",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>Teatr ciszy i inne włoskie pejzaże podróżne</h1>\n<p>Autor: <b>Katarzyna Włodyka De Simone</b></p><p>EAN: <b>9788378660279</b></p><p>Strony: <b>380</b></p><p>Oprawa: <b>broszuro",
+        "category": "Books & Media"
+      },
+      {
+        "title": "Smlt Calligraphy & Lettering A5, 90 g",
+        "brand": "SM-LT",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>SMLTArt START Blok do kaligrafii oraz handletteringu. Wyjątkowo gładki papier z jasnoszarym nadrukiem - linie poziome (co piąta pogrubiona) oraz linie pod kątem. Blok idealnie s",
+        "category": "Arts, Crafts & Sewing"
+      },
+      {
         "title": "Body Fantasies Signature Fresh White Musk - Parfums De Cœur Hand Care 236 ml",
         "brand": "Parfums De Cœur",
         "advertiser": "Sobelia",
@@ -13781,6 +14171,16 @@
         "sourceCategory": "Other",
         "description": "Cuidado de las manos 236 ml : Parfums De Cœur Body Fantasies Signature Fresh White Musk y mucho más en Sobelia",
         "category": "Beauty"
+      },
+      {
+        "title": "Reindeer With Star decoration Wooden pendant 8cm",
+        "brand": "Sarts",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Reindeer With Star decoration Wooden pendant 8cm",
+        "category": "Home & Living"
       },
       {
         "title": "Pink Friday - Nicki Minaj Boks 100 ML",
@@ -13793,6 +14193,26 @@
         "category": "Beauty"
       },
       {
+        "title": "Smlt Calligraphy & Lettering A4, 90 g",
+        "brand": "SM-LT",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>SMLTArt START Blok do kaligrafii oraz handletteringu. Wyjątkowo gładki papier z jasnoszarym nadrukiem - linie poziome (co piąta pogrubiona) oraz linie pod kątem. Blok idealnie s",
+        "category": "Arts, Crafts & Sewing"
+      },
+      {
+        "title": "Gansai Tambi Gem watercolor paints 6 pcs.",
+        "brand": "Derwent",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Kuretake <b>Gansai Tambi</b> to wysokiej klasy, tradycyjne, ręcznie wytwarzane, japońskie farby akwarelowe, opracowane przy współpracy z japońskimi artystami. Dzięki ograniczeni",
+        "category": "Arts, Crafts & Sewing"
+      },
+      {
         "title": "Terre d'Hermès - Hermès Parfume Spray 200 ML",
         "brand": "Hermès",
         "advertiser": "Sobelia",
@@ -13803,444 +14223,24 @@
         "category": "Beauty"
       },
       {
-        "title": "Country Water - Sisley Badeolie 125 ml",
-        "brand": "Sisley",
-        "advertiser": "Sobelia",
+        "title": "Drainage Pipe Without Holes, Drain Fi 160, Unperforated, 50 meters",
+        "brand": "24garden",
+        "advertiser": "Allegro.pl",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Other",
-        "description": "Eau De Campagne",
-        "category": "Beauty"
+        "description": "<h2>OPIS PRODUKTU</h2>\n<p>HYDROSTAL JAWOR 600101050</p>\n<p><b>Rura Drenarska Nieperforowana - DN 160 (Fi 160 mm) - Zwój 50 mb</b></p>\n<p>Oferujemy nową, wysokiej jakości <b>rurę dr",
+        "category": "Tools & DIY"
       },
       {
-        "title": "Versace - Bright Crystal : Gift Boxes 6.8 Oz / 90 ml",
-        "brand": "Versace",
-        "advertiser": "Sobelia",
+        "title": "Haikucards Natural Brown",
+        "brand": "SM-LT",
+        "advertiser": "Allegro.pl",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Other",
-        "description": "Gift Boxes 90 ML : Bright Crystal - Versace Gift Boxes 90 ML - A lot of perfumes and fragrances for Womens of the Brand Versace are available on Sobelia",
-        "category": "Beauty"
-      },
-      {
-        "title": "Meteorites Light Revealing Powder Pearls - Guerlain 25 g",
-        "brand": "Guerlain",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Météorites Perles de Poudre Révélatrices de Lumière",
-        "category": "Beauty"
-      },
-      {
-        "title": "Meteorites Light Revealing Powder Pearls - Guerlain 25 g",
-        "brand": "Guerlain",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Météorites Perles de Poudre Révélatrices de Lumière",
-        "category": "Beauty"
-      },
-      {
-        "title": "Thierry Mugler - Angel 200ml Body oil, lotion and cream",
-        "brand": "Thierry Mugler",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Body oil, lotion and cream 200 ml : Angel",
-        "category": "Beauty"
-      },
-      {
-        "title": "Bronze Goddess Sun Powder - Estée Lauder 21 g",
-        "brand": "Estée Lauder",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Bronze Goddess Poudre de Soleil",
-        "category": "Beauty"
-      },
-      {
-        "title": "Bronze Goddess Sun Powder - Estée Lauder 21 g",
-        "brand": "Estée Lauder",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "21 g : Estée Lauder Bronze Goddess Poudre de Soleil y mucho más en Sobelia",
-        "category": "Beauty"
-      },
-      {
-        "title": "3-Dot Liner - Clarins  0,7 ml",
-        "brand": "Clarins",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "0,7 ml : Clarins 3-Dot Liner y mucho más en Sobelia",
-        "category": "Beauty"
-      },
-      {
-        "title": "Ombre Matte - Clarins 7 g",
-        "brand": "Clarins",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Ombre Matte",
-        "category": "Beauty"
-      },
-      {
-        "title": "Goof Proof Crayon Sourcils - Benefit  0,34 g",
-        "brand": "Benefit",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "0,34 g : Benefit Goof Proof Crayon Sourcils y mucho más en Sobelia",
-        "category": "Beauty"
-      },
-      {
-        "title": "Rain - Clean Brusegel 177 ml",
-        "brand": "Clean",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Rain",
-        "category": "Beauty"
-      },
-      {
-        "title": "True Rose - Woods Of Windsor Powder and talc 104 ml",
-        "brand": "Woods Of Windsor",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "True Rose",
-        "category": "Beauty"
-      },
-      {
-        "title": "Niche Oud - Armaf Eau De Parfums Spray 90 ML",
-        "brand": "Armaf",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Eau De Parfums Spray 90 ML : Armaf Niche Oud y mucho más en Sobelia",
-        "category": "Beauty"
-      },
-      {
-        "title": "Designer Imposters Confess - Parfums De Cœur Parfumemåge og -spray 75 ml",
-        "brand": "Parfums De Cœur",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Designer Imposters Confess",
-        "category": "Beauty"
-      },
-      {
-        "title": "Mineral Veil Finishing Powder - bareMinerals 9 g",
-        "brand": "bareMinerals",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "9 g : bareMinerals Poudre de Finition Mineral Veil and much more at Sobelia",
-        "category": "Beauty"
-      },
-      {
-        "title": "British Sterling - Dana Köln 168 ml",
-        "brand": "Dana",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "British Sterling",
-        "category": "Beauty"
-      },
-      {
-        "title": "Scars - Laurent Mazzone Parfumeekstrakt 100 ml",
-        "brand": "Laurent Mazzone",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Scars",
-        "category": "Beauty"
-      },
-      {
-        "title": "4711 Rafraichissante Pochette - 4711 Energizing and luminous treatment 10 pcs",
-        "brand": "4711",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Energizing and luminous treatment 10 pcs: 4711 4711 Pochette Rafraichissante and much more at Sobelia",
-        "category": "Beauty"
-      },
-      {
-        "title": "English Rose - Yardley London Powder and talc 200 g",
-        "brand": "Yardley London",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "English Rose",
-        "category": "Beauty"
-      },
-      {
-        "title": "1872 - Clive Christian Parfume Spray 50 ml",
-        "brand": "Clive Christian",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "1872",
-        "category": "Beauty"
-      },
-      {
-        "title": "Clive Christian V - Clive Christian Parfume Spray 50 ml",
-        "brand": "Clive Christian",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Clive Christian V",
-        "category": "Beauty"
-      },
-      {
-        "title": "Clive Christian L - Clive Christian Parfume Spray 50 ml",
-        "brand": "Clive Christian",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Clive Christian L",
-        "category": "Beauty"
-      },
-      {
-        "title": "Dr Teal'S Pure Epsom Salt - Dr Teal's Foot Care 227 ml",
-        "brand": "Dr Teal's",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Cuidado de los pies 227 ml : Dr Teal's Dr Teal'S Pure Epsom Salt y mucho más en Sobelia",
-        "category": "Beauty"
-      },
-      {
-        "title": "Lily Of The Valley - Woods Of Windsor Pulver og talkum 100 g",
-        "brand": "Woods Of Windsor",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Lily Of The Valley",
-        "category": "Beauty"
-      },
-      {
-        "title": "Lily Of The Valley - Woods Of Windsor Hidratante y nutritivo 100 ml",
-        "brand": "Woods Of Windsor",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Hidratante y nutritivo 100 ml : Woods Of Windsor Lily Of The Valley y mucho más en Sobelia",
-        "category": "Beauty"
-      },
-      {
-        "title": "True Rose - Woods Of Windsor Brusegel 250 ml",
-        "brand": "Woods Of Windsor",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "True Rose",
-        "category": "Beauty"
-      },
-      {
-        "title": "Lily Of The Valley - Woods Of Windsor Sæbe 180 g",
-        "brand": "Woods Of Windsor",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Lily Of The Valley",
-        "category": "Beauty"
-      },
-      {
-        "title": "White Jasmine - Woods Of Windsor Sæbe 180 g",
-        "brand": "Woods Of Windsor",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "White Jasmine",
-        "category": "Beauty"
-      },
-      {
-        "title": "Giorgio - Giorgio Beverly Hills Boblebad 200 ml",
-        "brand": "Giorgio Beverly Hills",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Giorgio",
-        "category": "Beauty"
-      },
-      {
-        "title": "Fleur De Figuier - Roger & Gallet Fresh water 100 ml",
-        "brand": "Roger & Gallet",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Fig Blossom",
-        "category": "Beauty"
-      },
-      {
-        "title": "Shiso - Roger & Gallet Eau Parfumée Spray 100 ml",
-        "brand": "Roger & Gallet",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Eau Parfumée Spray 100 ml : Roger & Gallet Shiso and much more at Sobelia",
-        "category": "Beauty"
-      },
-      {
-        "title": "Spark - Liz Claiborne Hairdressing products 200 ml",
-        "brand": "Liz Claiborne",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Hairdressing products 200 ml: Liz Claiborne Spark and much more at Sobelia",
-        "category": "Beauty"
-      },
-      {
-        "title": "Spark - Liz Claiborne Shaving and Beard Care 125 ml",
-        "brand": "Liz Claiborne",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Shaving and beard care 125 ml: Liz Claiborne Spark and much more at Sobelia",
-        "category": "Beauty"
-      },
-      {
-        "title": "Endymion - Penhaligon's Concentrado 100 ML",
-        "brand": "Penhaligon's",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Concentrate 100 ML: Penhaligon's Endymion - Perfumes and colognes for men from the Penhaligon's brand and much more at Sobelia",
-        "category": "Beauty"
-      },
-      {
-        "title": "Country Water - Sisley Brusegel 250 ml",
-        "brand": "Sisley",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Country Water",
-        "category": "Beauty"
-      },
-      {
-        "title": "Country Water - Sisley Sæbe 100 ml",
-        "brand": "Sisley",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Country Water",
-        "category": "Beauty"
-      },
-      {
-        "title": "Evening Water - Sisley Brusegel 250 ml",
-        "brand": "Sisley",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Evening Water",
-        "category": "Beauty"
-      },
-      {
-        "title": "Soir De Lune - Sisley Brusegel 200 ml",
-        "brand": "Sisley",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Moon Evening",
-        "category": "Beauty"
-      },
-      {
-        "title": "First Instinct - Abercrombie & Fitch Brusegel 200 ml",
-        "brand": "Abercrombie & Fitch",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "First Instinct",
-        "category": "Beauty"
-      },
-      {
-        "title": "Peony Nobile - Acqua Di Parma Brusegel 200 ml",
-        "brand": "Acqua Di Parma",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Noble Peony",
-        "category": "Beauty"
-      },
-      {
-        "title": "Rosa Nobile - Acqua Di Parma Brusegel 200 ml",
-        "brand": "Acqua Di Parma",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Noble Rose",
-        "category": "Beauty"
-      },
-      {
-        "title": "Warm Cotton - Clean Brusegel 177 ml",
-        "brand": "Clean",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Warm Cotton",
-        "category": "Beauty"
-      },
-      {
-        "title": "Serena Williams Breath Of Passion Flower - Whatever it Takes Parfumemåge og -spray 240 ml",
-        "brand": "Whatever it Takes",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Serena Williams Breath Of Passion Flower",
-        "category": "Beauty"
-      },
-      {
-        "title": "Serena Williams Hint Of Blood Lily - Whatever it Takes Parfumemåge og -spray 240 ml",
-        "brand": "Whatever it Takes",
-        "advertiser": "Sobelia",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Serena Williams Hint Of Blood Lily",
-        "category": "Beauty"
+        "description": "<p><b>Stwórz własne karty pocztowe i zaskocz Twoich bliskich!</b></p>\n<p>Haikucards to zestaw kart w eleganckim, stylowym pudełku, nawiązującym do motywów tradycyjnego malarstwa ja",
+        "category": "Arts, Crafts & Sewing"
       }
     ]
   },
