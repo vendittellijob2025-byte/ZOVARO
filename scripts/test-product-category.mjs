@@ -4,6 +4,26 @@ import { categoryFor, subcategoryFor, visualCategoryOverride, visualSubcategoryO
 
 const advertiser = { name: "Toy Story Travel & Toys", parentCategory: "Travel", childCategory: "Toys" };
 const cases = [
+  ["Zestaw do czyszczenia konserwowania broni krótkiej pistoletu Mil-Tec", "Sports"],
+  ["Uwaga! Koncentruję Się 4 Ćwiczenia Na Koncentrację", "Books & Media"],
+  ["Sworzeń Nachylenia Kolumny Yamaha 6EE-G3160-00", "Automotive"],
+  ["Rok w lesie. Emilia Dziubak", "Books & Media"],
+  ["Egzamin ósmoklasisty z matematyki Aksjomat Toruń", "Books & Media"],
+  ["Zakochani do szaleństwa Eloisa James", "Books & Media"],
+  ["Yamaha MSP3 Aktywne Monitory Studyjne 2 szt para", "Musical Instruments & Studio"],
+  ["Wiedeń i dolina Dunaju. Pascal Lajt", "Books & Media"],
+  ["Gramatyka Angielska 3 Szkoła Podstawowa", "Books & Media"],
+  ["CD Nowy Horyzont No Sky Is The Limit", "Books & Media"],
+  ["Smlt Watercolor. Szkicownik do akwareli A3. 280g", "Arts, Crafts & Sewing"],
+  ["Toho Round 11o-49 Opaque Jet 100 g", "Arts, Crafts & Sewing"],
+  ["Sznurek bawełniany Bawełenka 5mm", "Arts, Crafts & Sewing"],
+  ["Latarka warsztatowa 24+3 Led z magnesem", "Tools & DIY"],
+  ["Rura Drenarska Bez Otworów Dren Fi 160", "Tools & DIY"],
+  ["Renifer Z Gwiazdką ozdoba Zawieszka Drewniana 8cm", "Home & Living"],
+  ["Buzzer z Generatorem 3V-24V 12V Przerywany Cofania", "Automotive"],
+  ["Zacisk sznurka regulator stoper odzieżowy 2szt", "Fashion"],
+  ["Chusteczki Higieniczne bezzapachowe Velvet Nature 3W", "Health & Wellness"],
+
   // Brand/model words are weak evidence: classify by what the product actually is.
   // Wigs and extensions follow the explicit Beauty > Hair Care browse taxonomy.
   ["BRUNO MARC CrossFlex Lite Polish Men's Non Slip Smart Casual Oxfords", "Fashion"],
