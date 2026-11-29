@@ -413,9 +413,12 @@ async function main() {
   ]);
   let passed = 0;
   let review = 0;
+  // Build the perceptual-hash comparison set once per batch. Rebuilding it
+  // from the entire report for every product made the audit quadratic in the
+  // number of already-audited images.
+  const previous = [...existing.values()].filter(item => item.metrics?.perceptualHash);
   for (let index = 0; index < batch.length; index += 1) {
     const result = await analyseProduct(batch[index], detector, classifier, RawImage, taxonomy);
-    const previous = [...existing.values()].filter(item => item.metrics?.perceptualHash);
     const duplicate = result.metrics?.perceptualHash
       ? previous.find(item => item.key !== result.key &&
           item.metrics?.perceptualHash &&
@@ -429,6 +432,7 @@ async function main() {
     if (result.decision === "pass") passed += 1;
     else review += 1;
     existing.set(result.key, result);
+    if (result.metrics?.perceptualHash) previous.push(result);
     if ((index + 1) % 25 === 0 || index === batch.length - 1) {
       console.log("Image audit progress: " + (index + 1) + "/" + batch.length);
     }
