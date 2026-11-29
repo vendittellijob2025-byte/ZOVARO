@@ -319,6 +319,38 @@ const cases = [
   ["Instant Firmx Temporary Face Tightener Cream", "Beauty", { advertiser: { name: "eCosmetics.com" } }],
   ["Rexing Hard Travel Case Replacement", "Automotive"],
   ["Millefiori Icon Classic Car Air Freshener", "Automotive"]
+
+  ["Koszyk zanetowy do dalekich rzutow 40g, rakieta", "Sports"],
+  ["Abba: The Visitors (CD)", "Books & Media"],
+  ["Igly polplaskie Schmetz 130/705H Suk jersey 5x70", "Arts, Crafts & Sewing"],
+  ["Spokey Koszulka do biegania termiczna Becool 60", "Sports"],
+  ["Promethea Tom 3 Alan Moore Nowy folia", "Books & Media"],
+  ["Steppenwolf Live 1970 LP", "Books & Media"],
+  ["Skaj Derma Eko-skora Dolaro kolor jasny bez 1 Mb", "Arts, Crafts & Sewing"],
+  ["Krotkie Spodenki Spodnie Bojowki Wojskowe Helikon Bdu Szorty Olive", "Fashion"],
+  ["Zestaw akcesoriow krawieckich do szycia komplet 10 szt", "Arts, Crafts & Sewing"],
+  ["Safari obrazki maluszka", "Books & Media", { description: "EAN 9788381810340. Autor: Miroslawa Kwiecinska. Wydawnictwo AWM. Strony: 12. Oprawa twarda." }],
+  ["Czepki Medyczne Czepek Z Wlokniny 100SZT Biale", "Industrial & Scientific"],
+  ["Piramida edukacyjna. Literki ksiazeczka.", "Toys & Games"],
+  ["Zoom A1X Four Multiefekt Instrumentalny", "Musical Instruments & Studio"],
+  ["Primera Mild and Perfect Pore Peeling Pads 60ea", "Beauty"],
+  ["Rebel Gra Na Skrzydlach Ptaki Oceanii Pl dodatek", "Toys & Games"],
+  ["INNISFREE Collagen Green Tea Ceramide Bounce Cream 50ML", "Beauty"],
+  ["Liberon Lakier Pozlacajacy Stare Zloto 0,03L", "Tools & DIY"],
+  ["Pluszowa pszczola Billy", "Toys & Games"],
+  ["Studzienka wodomierzowa ST1 DN400", "Tools & DIY"],
+  ["Zakladka Do Ksiazki Dla Dzieci Zwierzatka", "Books & Media"],
+  ["Kola kolo Rusztowanie Rusztowania 4 SZT 900 Kg", "Industrial & Scientific"],
+  ["Zestaw Alarmowy NeoGSM-IP-64 WiFi App Gsm Dotykowy", "Security & Safety"],
+  ["Maska Maseczka Jednorazowa Ochronna 3W 100 Szt", "Industrial & Scientific"],
+  ["Mieszanka z macierzanka i hyzopem proszek 40g Bio", "Food & Grocery"],
+  ["Fusima karneol kula 4 mm 30 szt", "Arts, Crafts & Sewing"],
+  ["Otwieracz Stalowy Do Butelek Zodiak Koziorozec", "Home & Living"],
+  ["Rebel Gra edukacyjna Alfabet Abc BrainBox", "Toys & Games"],
+  ["Galmet Bojler Tower 300L Sgw(s) 26-308000N", "Appliances"],
+  ["Suwmiarka Trojpunktowa Limit 4-45mm 23940109", "Industrial & Scientific"],
+  ["Aculief Akupresura Lagodzi napiecie stres 3 Szt", "Health & Wellness"],
+
 ];
 
 for (const [title, expected, options = {}] of cases) {
@@ -958,6 +990,30 @@ const subcategoryCases = [
   ["Luxury & Prestige", "Luxury Villa for Sale", "Exclusive Villas & Real Estate > Luxury Villas for Sale"],
   ["Luxury & Prestige", "Luxury Villa for Rent", "Luxury Stays & Property Rentals > Luxury Villas & Chalets for Rent"],
   ["Luxury & Prestige", "Original Oil Painting by Collector", "Fine Art & Collectibles > Original Paintings"]
+
+  ["Sports", "Koszyk zanetowy do dalekich rzutow 40g, rakieta", "Fishing > Fishing Tackle"],
+  ["Sports", "Spokey Koszulka do biegania termiczna Becool 60", "Sports Apparel > Sports Clothing"],
+  ["Arts, Crafts & Sewing", "Igly polplaskie Schmetz 130/705H Suk jersey 5x70", "Sewing & Textiles > Needles & Notions"],
+  ["Arts, Crafts & Sewing", "Skaj Derma Eko-skora Dolaro kolor jasny bez 1 Mb", "Sewing & Textiles > Fabrics"],
+  ["Arts, Crafts & Sewing", "Fusima karneol kula 4 mm 30 szt", "Crafts & Creative DIY > Beads & Jewelry Making"],
+  ["Fashion", "Krotkie Spodenki Spodnie Bojowki Wojskowe Helikon Bdu Szorty Olive", "Clothing > Shorts"],
+  ["Books & Media", "Abba: The Visitors (CD)", "Music > CDs"],
+  ["Books & Media", "Steppenwolf Live 1970 LP", "Music > Vinyl Records"],
+  ["Toys & Games", "Rebel Gra edukacyjna Alfabet Abc BrainBox", "Board Games & Puzzles > Educational Games"],
+  ["Toys & Games", "Piramida edukacyjna. Literki ksiazeczka.", "Creative & Learning > Learning & Educational Toys"],
+  ["Beauty", "Primera Mild and Perfect Pore Peeling Pads 60ea", "Skincare > Face Peels"],
+  ["Beauty", "INNISFREE Collagen Green Tea Ceramide Bounce Cream 50ML", "Skincare > Moisturizers"],
+  ["Tools & DIY", "Liberon Lakier Pozlacajacy Stare Zloto 0,03L", "Paint, Adhesives & Finishing > Wood Finishes"],
+  ["Tools & DIY", "Studzienka wodomierzowa ST1 DN400", "Plumbing & Electrical Supplies > Pipes & Fittings"],
+  ["Security & Safety", "Zestaw Alarmowy NeoGSM-IP-64 WiFi App Gsm Dotykowy", "Home & Business Security > Alarm Systems"],
+  ["Industrial & Scientific", "Suwmiarka Trojpunktowa Limit 4-45mm 23940109", "Lab & Scientific Equipment > Testing & Measurement"],
+  ["Industrial & Scientific", "Kola kolo Rusztowanie Rusztowania 4 SZT 900 Kg", "Industrial Machinery > Material Handling"],
+  ["Industrial & Scientific", "Maska Maseczka Jednorazowa Ochronna 3W 100 Szt", "Workwear & PPE > Protective Clothing"],
+  ["Home & Living", "Otwieracz Stalowy Do Butelek Zodiak Koziorozec", "Kitchen & Dining > Kitchen Utensils"],
+  ["Home & Living", "Krzyzyk Metalowy Wiszacy Na Sciane Dewocjonalia", "Home Décor > Decorative Objects"],
+  ["Appliances", "Galmet Bojler Tower 300L Sgw(s) 26-308000N", "Climate Control > Heaters"],
+  ["Health & Wellness", "Aculief Akupresura Lagodzi napiecie stres 3 Szt", "Wellness > Alternative Therapies"],
+
 ];
 const subcategoryFailures = [];
 for (const [category, title, expected, context = {}] of subcategoryCases) {
