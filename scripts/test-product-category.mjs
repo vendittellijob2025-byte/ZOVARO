@@ -207,7 +207,8 @@ const cases = [
   ["Biotherm Blue Peptides Eyes & Lips Contour Reshaper Eye Cream", "Beauty"],
   ["Covergirl Perfect Blend Eyeliner | Black Brown", "Beauty"],
   ["Le 9 De Givenchy Multi Finish Eyeshadows Palette", "Beauty"],
-  ["Rexing BC500 In-Car Baby Monitor HD 1080p", "Electronics"],
+  // In-car baby monitors are rear-seat vehicle cameras, not desktop monitors.
+  ["Rexing BC500 In-Car Baby Monitor HD 1080p", "Automotive"],
   ["Baby Sleep Sack Organic Cotton", "Babies"],
   ["Shiseido Sports Bb Broad Spectrum Spf 50+ Wetforce", "Beauty"],
   ["Super Pack Drop Shot Carat Pro Padel Racket", "Sports"],
