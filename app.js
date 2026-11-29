@@ -7,6 +7,7 @@ let activeResults = [];
 let activeResultsPage = 1;
 let activeResultsTitle = "Popular Discoveries";
 let activeResultsMeta = "";
+let activeSortMode = "default";
 
 const esc = s =>
   String(s).replace(
@@ -428,7 +429,12 @@ function categoryImageUrl(name, parentCategory = "", categoryPath = "", products
 
 function renderCategoryLevel(category, nodes, parentPath = "", level = 0) {
   const matching = categoryProductsFor(category);
-  const safeNodes = Array.isArray(nodes) ? nodes : [];
+  const safeNodes = Array.isArray(nodes) ? [...nodes] : [];
+  safeNodes.sort((a, b) => {
+    const nameA = typeof a === "string" ? a : String(a?.name || "");
+    const nameB = typeof b === "string" ? b : String(b?.name || "");
+    return nameA.localeCompare(nameB, "en", { sensitivity: "base" });
+  });
   const parentProducts = parentPath
     ? matching.filter(product => {
         const sub = String(product.subcategory || "").trim();
@@ -478,15 +484,34 @@ function renderCategoryLevel(category, nodes, parentPath = "", level = 0) {
   `;
 }
 
+// Familiar retail department order. Unmapped categories remain visible in
+// alphabetical order, so newly introduced departments are not hidden.
+const CATEGORY_DISPLAY_ORDER = [
+  "Electronics", "TVs & Home Cinema", "Office & Technology", "Appliances",
+  "Fashion", "Beauty", "Home & Living", "Sports", "Automotive", "Babies",
+  "Toys & Games", "Gaming", "Books & Media", "Food & Grocery",
+  "Food Delivery & Restaurant Orders", "Pets", "Garden", "Tools & DIY",
+  "Health & Wellness", "Travel", "Luxury & Prestige", "Real Estate",
+  "Musical Instruments & Studio", "Arts, Crafts & Sewing", "Security & Safety",
+  "Energy, Solar & Electric Mobility", "Refurbished, Pre-Owned & Outlet",
+  "Repair & Circular Economy", "Accessible & Adaptive Living",
+  "Industrial & Scientific", "Business, Wholesale & Bulk Supply"
+];
+
 function renderCategories() {
   zovaroCategoryTree = Array.isArray(window.ZOVARO_CATEGORY_TREE) ? window.ZOVARO_CATEGORY_TREE : [];
   const products = PRODUCTS || [];
+  const categoryRank = new Map(CATEGORY_DISPLAY_ORDER.map((name, index) => [name, index]));
   const categories = [...new Set([
     ...zovaroCategoryTree.map(item => item?.name).filter(Boolean),
     ...products.map(product => categoryLabel(product.category)).filter(Boolean)
   ])]
     .filter(category => category !== "Other")
-    .sort((a, b) => a.localeCompare(b, "en", { sensitivity: "base" }));
+    .sort((a, b) => {
+      const rankA = categoryRank.has(a) ? categoryRank.get(a) : Number.MAX_SAFE_INTEGER;
+      const rankB = categoryRank.has(b) ? categoryRank.get(b) : Number.MAX_SAFE_INTEGER;
+      return rankA - rankB || a.localeCompare(b, "en", { sensitivity: "base" });
+    });
 
   const grid = $("#categoryGrid");
   if (!grid.dataset.navigationBound) {
@@ -588,6 +613,55 @@ function renderCategories() {
   }).join("") : '<p class="category-empty">New verified product categories are being added. Please check back soon.</p>';
 }
 
+// Sort within currency groups: comparing raw USD/EUR/GBP values without a
+// live FX rate would produce misleading international price rankings.
+function sortCatalogProducts(items, mode) {
+  const source = Array.isArray(items) ? [...items] : [];
+  const originalOrder = new Map(source.map((product, index) => [String(product.id), index]));
+  const amount = product => {
+    const raw = product?.price;
+    if (raw === null || raw === undefined || String(raw).trim() === "") return Number.POSITIVE_INFINITY;
+    const value = Number(raw);
+    return Number.isFinite(value) ? value : Number.POSITIVE_INFINITY;
+  };
+  const currency = product => String(product?.currency || "USD").toUpperCase();
+  if (mode === "price-asc" || mode === "price-desc") {
+    return source.sort((a, b) => {
+      const currencyOrder = currency(a).localeCompare(currency(b));
+      if (currencyOrder) return currencyOrder;
+      const priceA = amount(a), priceB = amount(b);
+      const missingA = !Number.isFinite(priceA), missingB = !Number.isFinite(priceB);
+      if (missingA !== missingB) return missingA ? 1 : -1;
+      if (missingA && missingB) return originalOrder.get(String(a.id)) - originalOrder.get(String(b.id));
+      const delta = priceA - priceB;
+      return (mode === "price-desc" ? -delta : delta)
+        || (originalOrder.get(String(a.id)) - originalOrder.get(String(b.id)));
+    });
+  }
+  if (mode === "discount-desc") {
+    return source.sort((a, b) => {
+      const discount = product => {
+        const value = Number(String(product?.discount ?? "").replace("%", "").trim());
+        return Number.isFinite(value) ? value : 0;
+      };
+      return discount(b) - discount(a)
+        || (originalOrder.get(String(a.id)) - originalOrder.get(String(b.id)));
+    });
+  }
+  return source;
+}
+
+const catalogSortControl = $("#sortSelect");
+if (catalogSortControl && !catalogSortControl.dataset.bound) {
+  catalogSortControl.addEventListener("change", () => {
+    activeSortMode = catalogSortControl.value || "default";
+    activeResults = sortCatalogProducts(activeResults, activeSortMode);
+    activeResultsPage = 1;
+    renderResultPage(false);
+  });
+  catalogSortControl.dataset.bound = "true";
+}
+
 function renderResultPage(append = false) {
   const grid = $("#trendingGrid");
   const start = (activeResultsPage - 1) * PRODUCT_PAGE_SIZE;
@@ -644,6 +718,9 @@ function showResults(
   activeResultsPage = 1;
   activeResultsTitle = title;
   activeResultsMeta = meta;
+  const sortControl = $("#sortSelect");
+  activeSortMode = sortControl?.value || "default";
+  activeResults = sortCatalogProducts(activeResults, activeSortMode);
 
   const resultsTitle = $("#resultsTitle");
   if (resultsTitle) resultsTitle.textContent = activeResultsTitle;
