@@ -478,15 +478,57 @@ function renderCategoryLevel(category, nodes, parentPath = "", level = 0) {
   `;
 }
 
+// Familiar retail department order: high-traffic consumer departments first,
+ // specialist and business departments later. New categories remain visible
+ // and fall back to alphabetical order without requiring code changes.
+const CATEGORY_DISPLAY_ORDER = [
+  "Electronics",
+  "TVs & Home Cinema",
+  "Office & Technology",
+  "Appliances",
+  "Fashion",
+  "Beauty",
+  "Home & Living",
+  "Sports",
+  "Automotive",
+  "Babies",
+  "Toys & Games",
+  "Gaming",
+  "Books & Media",
+  "Food & Grocery",
+  "Food Delivery & Restaurant Orders",
+  "Pets",
+  "Garden",
+  "Tools & DIY",
+  "Health & Wellness",
+  "Travel",
+  "Luxury & Prestige",
+  "Real Estate",
+  "Musical Instruments & Studio",
+  "Arts, Crafts & Sewing",
+  "Security & Safety",
+  "Energy, Solar & Electric Mobility",
+  "Refurbished, Pre-Owned & Outlet",
+  "Repair & Circular Economy",
+  "Accessible & Adaptive Living",
+  "Industrial & Scientific",
+  "Business, Wholesale & Bulk Supply"
+];
+
 function renderCategories() {
   zovaroCategoryTree = Array.isArray(window.ZOVARO_CATEGORY_TREE) ? window.ZOVARO_CATEGORY_TREE : [];
   const products = PRODUCTS || [];
+  const categoryRank = new Map(CATEGORY_DISPLAY_ORDER.map((name, index) => [name, index]));
   const categories = [...new Set([
     ...zovaroCategoryTree.map(item => item?.name).filter(Boolean),
     ...products.map(product => categoryLabel(product.category)).filter(Boolean)
   ])]
     .filter(category => category !== "Other")
-    .sort((a, b) => a.localeCompare(b, "en", { sensitivity: "base" }));
+    .sort((a, b) => {
+      const rankA = categoryRank.has(a) ? categoryRank.get(a) : Number.MAX_SAFE_INTEGER;
+      const rankB = categoryRank.has(b) ? categoryRank.get(b) : Number.MAX_SAFE_INTEGER;
+      return rankA - rankB || a.localeCompare(b, "en", { sensitivity: "base" });
+    });
 
   const grid = $("#categoryGrid");
   if (!grid.dataset.navigationBound) {
