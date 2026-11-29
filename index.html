@@ -1183,8 +1183,14 @@ footer{
 /* Compact, clean category cards: image behind a readable category name */
 #categoryGrid.shop-categories{
   display:grid;
-  grid-template-columns:repeat(4,minmax(0,1fr));
+  grid-template-columns:repeat(5,minmax(0,1fr));
   gap:12px;
+}
+@media(max-width:1100px){
+  #categoryGrid.shop-categories{grid-template-columns:repeat(4,minmax(0,1fr));}
+}
+@media(max-width:900px){
+  #categoryGrid.shop-categories{grid-template-columns:repeat(3,minmax(0,1fr));}
 }
 #categoryGrid button.category{
   position:relative;
@@ -1867,15 +1873,15 @@ html,body{width:100%;max-width:100%;overflow-x:clip;}
       </option>
 
       <option value="price-asc">
-        Price: Low to High
+        Price: Low to High (grouped by currency)
       </option>
 
       <option value="price-desc">
-        Price: High to Low
+        Price: High to Low (grouped by currency)
       </option>
 
       <option value="discount-desc">
-        Biggest Discount
+        Biggest Discount First
       </option>
 
     </select>
@@ -2999,6 +3005,10 @@ document
   <span class="zv-ad-kicker">ZOVARO WORLDWIDE · ADVERTISING SERVICE</span>
   <h2 id="zvAdTitle">Promote your business worldwide.</h2>
   <p class="zv-ad-copy">Promote products, services, shops, restaurants, professional activities, property sales and rentals through ZOVARO Worldwide. Choose a monthly or annual advertising plan and send us your request. We will review the content, campaign details and publication arrangements with you.</p>
+  <ul class="zv-ad-copy zv-ad-inclusions">
+    <li>One promotional video publication every day across ZOVARO's TikTok and Instagram channels.</li>
+    <li>One advertising banner on the ZOVARO website.</li>
+  </ul>
   <div class="zv-ad-plans" aria-label="Advertising prices">
     <div class="zv-ad-plan"><strong>US$9.99</strong><span>Per month · monthly plan</span></div>
     <div class="zv-ad-plan"><strong>US$99.00</strong><span>12 months · paid once</span></div>
