@@ -76,7 +76,8 @@
     "2026-11-29 Fit2Run status: CJ sent a transactional deactivation notice. While Fit2Run is deactivated, traffic driven through its links earns no commission. Do not promote or rely on those links until CJ confirms reactivation; inspect the Invalid Links Generating Traffic report. No email was sent to Fit2Run.",
     "2026-11-29 ZOVARO outreach audit: three individual emails were already sent from the authorised ZOVARO sender to MAKENO (Fashion; Colombia), Tropicália Coffee (Food & Grocery; Colombia) and Solé Paris (Beauty; Colombia). Official business sites were verified. Solé Paris returned SMTP 550 5.7.0 address-not-found for sales@sole.com.co; do not retry that address. MAKENO's official contact page displays Shop@makeno.com.co, while the sent address was makeno@makeno.com.co; no bounce was observed but delivery is unconfirmed. Tropicália's published admin@tropicaliacoffee.com address matches the sent recipient; no bounce or reply was observed. No replies or opt-outs were found. The messages correctly showed US$9.99/month or US$99/year but omitted the explicit no-warehouse, no-shipping, no-customer-support and no-returns wording; update the template before future outreach. No new message was sent by this audit.",
     "2026-11-29 eBay EPN terms recheck: the current official Network Agreement states monthly payment for the prior month's qualifying transactions when the positive balance exceeds USD 10 (or the applicable currency equivalent) or applicable banking fees, whichever is greater. Weekly payout is not promised by the public agreement. EPN account approval, campaign ID, OAuth credentials, payout settings and Browse API access remain unverified; no integration or product publication is authorised.",
-    "2026-11-29 Sobelia correction: the latest CJ sync reports 6,166 products imported (not the earlier 6,164), 43,825 duplicate product keys and 9 missing image URLs from a 50,000-record cap. The sync selected 21,820 products across all 25 advertisers for the public storefront, but does not report Sobelia's exact selected/published count. Feed click URL format validation passed; individual click and end-to-end attribution remain untested. Keep effectivelyPromotable=false."
+    "2026-11-29 Sobelia correction: the latest CJ sync reports 6,166 products imported (not the earlier 6,164), 43,825 duplicate product keys and 9 missing image URLs from a 50,000-record cap. The sync selected 21,820 products across all 25 advertisers for the public storefront, but does not report Sobelia's exact selected/published count. Feed click URL format validation passed; individual click and end-to-end attribution remain untested. Keep effectivelyPromotable=false.",
+    "2026-11-29 CJ product sync reconciliation: 37 joined advertisers processed; 336,667 records received; 283,607 passed pre-dedup validation; 196,918 unique products passed validation; advertiser-ID mismatch count 0. Eleven joined advertisers returned no product feed. Artemis returned 50,000 records but all 50,000 lacked image URLs, so 0 products imported. The sync imported 196,918 unique products across advertisers, but only 21,820 were selected for the public storefront across 25 advertisers; 1,020 products were excluded by confirmed image-quality failures. Per-advertiser published counts are not separately reported. Feed URL format checks and tracked-HTTPS catalog checks are not individual click tests or end-to-end attribution tests. No newly joined CJ advertisers were discovered. Do not mark a partner effectively promotable without current commission/territory terms and a successful click/attribution test."
   ],
   "prospects": [
     {
@@ -471,7 +472,7 @@
     {
       "id": "cos-affiliate",
       "name": "COS",
-      "status": "prospect",
+      "status": "approved_on_network",
       "programType": "fashion-affiliate",
       "territories": [
         "Italy and listed European markets"
@@ -486,10 +487,25 @@
         "affiliateLink": "pending",
         "inventoryFeed": "confirm after approval",
         "imagePermission": "subject to programme terms",
-        "conversionReporting": "network reporting"
+        "conversionReporting": "network reporting",
+        "feedApiStatus": "synced",
+        "productsReceived": 41474,
+        "productsImported": 41474,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "nextAction": "Register with Rakuten and apply to COS; programme states free participation and Italy eligibility.",
-      "sourceChecked": "2026-11-11"
+      "sourceChecked": "2026-11-11",
+      "advertiserId": "5384937",
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "sony-it-affiliate",
@@ -890,7 +906,20 @@
         "affiliateLink": "CJ account link generation/verification pending",
         "inventoryFeed": "pending",
         "imagePermission": "partner assets/terms to verify",
-        "conversionReporting": "CJ reporting available; validate account access"
+        "conversionReporting": "CJ reporting available; validate account access",
+        "feedApiStatus": "synced",
+        "productsReceived": 320,
+        "productsImported": 320,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-11",
@@ -941,7 +970,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Run a controlled non-purchase click test only through the authorized partner workflow, verify reporting attribution, then verify advertiser-specific public product visibility and image rights."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "stylevana",
@@ -959,7 +989,20 @@
         "affiliateLink": "CJ account link generation/verification pending",
         "inventoryFeed": "pending",
         "imagePermission": "partner assets/terms to verify",
-        "conversionReporting": "CJ reporting available; validate account access"
+        "conversionReporting": "CJ reporting available; validate account access",
+        "feedApiStatus": "synced_partial_capped",
+        "productsReceived": 50000,
+        "productsImported": 22874,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 27126,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-11",
@@ -1011,7 +1054,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Request pagination or a larger approved feed limit; verify country/brand eligibility and link attribution before expanding import."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "the-ayurveda-experience",
@@ -1033,7 +1077,20 @@
         "affiliateLink": "CJ account link generation/verification pending",
         "inventoryFeed": "pending",
         "imagePermission": "partner assets/terms to verify",
-        "conversionReporting": "CJ reporting available; validate account access"
+        "conversionReporting": "CJ reporting available; validate account access",
+        "feedApiStatus": "no_product_feed",
+        "productsReceived": 0,
+        "productsImported": 0,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "No product feed returned in the 2026-11-29 CJ sync.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-11",
@@ -1083,7 +1140,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Request/enable a permitted product feed or API and verify advertiser-specific deep links. Do not create placeholder products."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "nilight",
@@ -1105,7 +1163,20 @@
         "affiliateLink": "CJ account link generation/verification pending",
         "inventoryFeed": "pending",
         "imagePermission": "partner assets/terms to verify",
-        "conversionReporting": "CJ reporting available; validate account access"
+        "conversionReporting": "CJ reporting available; validate account access",
+        "feedApiStatus": "synced",
+        "productsReceived": 4915,
+        "productsImported": 3883,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 1032,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-10",
@@ -1155,7 +1226,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Run a controlled non-purchase click test only through the authorized partner workflow, verify reporting attribution, then verify advertiser-specific public product visibility and image rights."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "creality",
@@ -1180,7 +1252,20 @@
         "affiliateLink": "CJ account link generation/verification pending",
         "inventoryFeed": "Available; access pending",
         "imagePermission": "partner assets/terms to verify",
-        "conversionReporting": "CJ reporting available; validate account access"
+        "conversionReporting": "CJ reporting available; validate account access",
+        "feedApiStatus": "synced",
+        "productsReceived": 9110,
+        "productsImported": 4719,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 4391,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-10",
@@ -1241,7 +1326,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Run a controlled non-purchase click test only through the authorized partner workflow, verify reporting attribution, then verify advertiser-specific public product visibility and image rights."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "aliexpress",
@@ -1265,7 +1351,20 @@
         "affiliateLink": "CJ account link generation/verification pending",
         "inventoryFeed": "catalogue/API access to verify",
         "imagePermission": "use CJ/partner-authorized assets only",
-        "conversionReporting": "CJ reporting available; validate account access"
+        "conversionReporting": "CJ reporting available; validate account access",
+        "feedApiStatus": "no_product_feed",
+        "productsReceived": 0,
+        "productsImported": 0,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "No product feed returned in the 2026-11-29 CJ sync.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-10",
@@ -1313,7 +1412,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Request/enable a permitted product feed or API and verify advertiser-specific deep links. Do not create placeholder products."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "amazfit-us",
@@ -1335,7 +1435,20 @@
         "affiliateLink": "CJ account link generation/verification pending",
         "inventoryFeed": "pending",
         "imagePermission": "partner assets/terms to verify",
-        "conversionReporting": "CJ reporting available; validate account access"
+        "conversionReporting": "CJ reporting available; validate account access",
+        "feedApiStatus": "no_product_feed",
+        "productsReceived": 0,
+        "productsImported": 0,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "No product feed returned in the 2026-11-29 CJ sync.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-09",
@@ -1385,7 +1498,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Request/enable a permitted product feed or API and verify advertiser-specific deep links. Do not create placeholder products."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "isee-hair-family",
@@ -1407,7 +1521,22 @@
         "affiliateLink": "CJ link verification pending",
         "inventoryFeed": "pending",
         "imagePermission": "brand assets to request",
-        "conversionReporting": "CJ reporting; validate"
+        "conversionReporting": "CJ reporting; validate",
+        "feedApiStatus": "synced",
+        "productsReceived": 1184,
+        "productsImported": 246,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 677,
+        "rejectedByReason": {
+          "missing_image_url": 261
+        },
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-09",
@@ -1461,7 +1590,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Run a controlled non-purchase click test only through the authorized partner workflow, verify reporting attribution, then verify advertiser-specific public product visibility and image rights."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "ksp-performance",
@@ -1483,7 +1613,20 @@
         "affiliateLink": "CJ link verification pending",
         "inventoryFeed": "Available; access pending",
         "imagePermission": "verify terms",
-        "conversionReporting": "CJ reporting; validate"
+        "conversionReporting": "CJ reporting; validate",
+        "feedApiStatus": "synced",
+        "productsReceived": 522,
+        "productsImported": 518,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 4,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-09",
@@ -1532,7 +1675,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Run a controlled non-purchase click test only through the authorized partner workflow, verify reporting attribution, then verify advertiser-specific public product visibility and image rights."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "fanttik",
@@ -1555,7 +1699,20 @@
         "affiliateLink": "CJ link verification pending",
         "inventoryFeed": "pending",
         "imagePermission": "verify",
-        "conversionReporting": "CJ reporting; validate"
+        "conversionReporting": "CJ reporting; validate",
+        "feedApiStatus": "no_product_feed",
+        "productsReceived": 0,
+        "productsImported": 0,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "No product feed returned in the 2026-11-29 CJ sync.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-09",
@@ -1602,7 +1759,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Request/enable a permitted product feed or API and verify advertiser-specific deep links. Do not create placeholder products."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "chow-sang-sang",
@@ -1630,7 +1788,20 @@
         "affiliateLink": "CJ creative/link selection pending",
         "inventoryFeed": "pending",
         "imagePermission": "use CJ-approved creatives",
-        "conversionReporting": "CJ reporting; validate"
+        "conversionReporting": "CJ reporting; validate",
+        "feedApiStatus": "synced",
+        "productsReceived": 2388,
+        "productsImported": 2040,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 348,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-09",
@@ -1679,7 +1850,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Run a controlled non-purchase click test only through the authorized partner workflow, verify reporting attribution, then verify advertiser-specific public product visibility and image rights."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "oedro",
@@ -1698,7 +1870,20 @@
         "affiliateLink": "CJ link verification pending",
         "inventoryFeed": "pending",
         "imagePermission": "banners/text links mentioned; verify usage",
-        "conversionReporting": "CJ reporting; validate"
+        "conversionReporting": "CJ reporting; validate",
+        "feedApiStatus": "synced",
+        "productsReceived": 1149,
+        "productsImported": 1040,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 109,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-09",
@@ -1747,7 +1932,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Run a controlled non-purchase click test only through the authorized partner workflow, verify reporting attribution, then verify advertiser-specific public product visibility and image rights."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "aurzen",
@@ -1771,7 +1957,22 @@
         "affiliateLink": "CJ link verification pending",
         "inventoryFeed": "Available; access pending",
         "imagePermission": "CJ creatives/terms to verify",
-        "conversionReporting": "CJ reporting; validate"
+        "conversionReporting": "CJ reporting; validate",
+        "feedApiStatus": "synced",
+        "productsReceived": 182,
+        "productsImported": 181,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {
+          "missing_image_url": 1
+        },
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-09",
@@ -1822,7 +2023,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Run a controlled non-purchase click test only through the authorized partner workflow, verify reporting attribution, then verify advertiser-specific public product visibility and image rights."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "aomei",
@@ -1841,7 +2043,20 @@
         "affiliateLink": "CJ link verification pending",
         "inventoryFeed": "pending",
         "imagePermission": "campaign creatives to verify",
-        "conversionReporting": "CJ reporting; validate"
+        "conversionReporting": "CJ reporting; validate",
+        "feedApiStatus": "no_product_feed",
+        "productsReceived": 0,
+        "productsImported": 0,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "No product feed returned in the 2026-11-29 CJ sync.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-09",
@@ -1897,7 +2112,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Request/enable a permitted product feed or API and verify advertiser-specific deep links. Do not create placeholder products."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "dream-pairs-bruno-marc-nortiv8",
@@ -1921,7 +2137,20 @@
         "affiliateLink": "CJ link verification pending",
         "inventoryFeed": "Available; access pending",
         "imagePermission": "CJ-approved assets to verify",
-        "conversionReporting": "CJ reporting; validate"
+        "conversionReporting": "CJ reporting; validate",
+        "feedApiStatus": "synced_partial_capped",
+        "productsReceived": 50000,
+        "productsImported": 45876,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 4124,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-09",
@@ -1984,7 +2213,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Request pagination or a larger approved feed limit; verify country/brand eligibility and link attribution before expanding import."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "soundcore-us",
@@ -2008,7 +2238,22 @@
         "affiliateLink": "CJ link verification pending",
         "inventoryFeed": "Available; access pending",
         "imagePermission": "CJ creatives/terms to verify",
-        "conversionReporting": "CJ reporting; validate"
+        "conversionReporting": "CJ reporting; validate",
+        "feedApiStatus": "synced",
+        "productsReceived": 206,
+        "productsImported": 205,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {
+          "missing_image_url": 1
+        },
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-09",
@@ -2059,7 +2304,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Run a controlled non-purchase click test only through the authorized partner workflow, verify reporting attribution, then verify advertiser-specific public product visibility and image rights."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "unice",
@@ -2082,7 +2328,22 @@
         "affiliateLink": "CJ link verification pending",
         "inventoryFeed": "pending",
         "imagePermission": "CJ materials to verify",
-        "conversionReporting": "CJ reporting; validate"
+        "conversionReporting": "CJ reporting; validate",
+        "feedApiStatus": "synced",
+        "productsReceived": 4388,
+        "productsImported": 603,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 1198,
+        "rejectedByReason": {
+          "missing_image_url": 2587
+        },
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-07",
@@ -2135,7 +2396,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Run a controlled non-purchase click test only through the authorized partner workflow, verify reporting attribution, then verify advertiser-specific public product visibility and image rights."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "rexing",
@@ -2156,7 +2418,20 @@
         "affiliateLink": "CJ tracking link generation pending",
         "inventoryFeed": "pending",
         "imagePermission": "CJ assets/terms to verify",
-        "conversionReporting": "CJ reporting; validate"
+        "conversionReporting": "CJ reporting; validate",
+        "feedApiStatus": "synced",
+        "productsReceived": 183,
+        "productsImported": 183,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-06",
@@ -2205,7 +2480,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Run a controlled non-purchase click test only through the authorized partner workflow, verify reporting attribution, then verify advertiser-specific public product visibility and image rights."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "ecosmetics",
@@ -2300,7 +2576,20 @@
         "affiliateLink": "CJ link verification pending",
         "inventoryFeed": "Available; access pending",
         "imagePermission": "verify",
-        "conversionReporting": "CJ reporting; validate"
+        "conversionReporting": "CJ reporting; validate",
+        "feedApiStatus": "synced",
+        "productsReceived": 98,
+        "productsImported": 53,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 45,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-06",
@@ -2350,7 +2639,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Run a controlled non-purchase click test only through the authorized partner workflow, verify reporting attribution, then verify advertiser-specific public product visibility and image rights."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "24-7pressrelease",
@@ -2373,7 +2663,20 @@
         "affiliateLink": "CJ coded links to retrieve",
         "inventoryFeed": "not applicable",
         "imagePermission": "CJ banners/text links available",
-        "conversionReporting": "CJ reporting; validate"
+        "conversionReporting": "CJ reporting; validate",
+        "feedApiStatus": "no_product_feed",
+        "productsReceived": 0,
+        "productsImported": 0,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "No product feed returned in the 2026-11-29 CJ sync.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-06",
@@ -2420,7 +2723,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Request/enable a permitted product feed or API and verify advertiser-specific deep links. Do not create placeholder products."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "fragranceshop",
@@ -2438,7 +2742,20 @@
         "affiliateLink": "CJ unique referral link to retrieve",
         "inventoryFeed": "pending",
         "imagePermission": "affiliate dashboard assets to verify",
-        "conversionReporting": "CJ reporting; validate"
+        "conversionReporting": "CJ reporting; validate",
+        "feedApiStatus": "synced",
+        "productsReceived": 6339,
+        "productsImported": 4863,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 1476,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "approvalEvidence": {
         "date": "2026-11-06",
@@ -2487,7 +2804,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Run a controlled non-purchase click test only through the authorized partner workflow, verify reporting attribution, then verify advertiser-specific public product visibility and image rights."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "grovegear-garden",
@@ -2762,7 +3080,22 @@
         "affiliateLink": "pending; no ZOVARO tracking link verified",
         "inventoryFeed": "pending",
         "imagePermission": "pending CJ programme/advertiser media terms",
-        "conversionReporting": "CJ reporting access pending verification"
+        "conversionReporting": "CJ reporting access pending verification",
+        "feedApiStatus": "synced_partial_capped",
+        "productsReceived": 50000,
+        "productsImported": 49986,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 9,
+        "rejectedByReason": {
+          "missing_image_url": 5
+        },
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "sourceChecked": "2026-11-12",
       "approvedAt": "2026-11-09T07:20:02Z",
@@ -2815,7 +3148,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Request pagination or a larger approved feed limit; verify country/brand eligibility and link attribution before expanding import."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "acme-tools",
@@ -3120,11 +3454,22 @@
       "integration": {
         "feedStatus": "verified_in_CJ_sync",
         "productsReceived": 1550,
-        "productsImported": 1439,
+        "productsImported": 1292,
         "trackingStatus": "CJ HTTPS click URLs passed feed validation for imported records; live click/attribution test not performed",
         "storefrontVisibleCount": "not independently verified by advertiser",
         "imagePermission": "restricted: welcome email says use only images shared by Global Amore Mall; exact feed-asset permission scope must be confirmed",
-        "conversionReporting": "CJ reporting access not inspected"
+        "conversionReporting": "CJ reporting access not inspected",
+        "feedApiStatus": "synced",
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 258,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "nextAction": "Verify advertiser terms, exact commission/cookie, publisher and customer territories, approved feed-image scope, and CJ reporting. Do not use images outside the assets shared by Global Amore Mall. Exclude coupon codes CYOUNG, CYOUNGPLUS and LOREN15 because the welcome email says they are not commissionable. Test an approved deep link and attribution before promoting.",
       "contactEvidence": "Welcome email subject: Welcome to Amorepacific Affiliate Program!; thread 1a1d3b9814d7b676",
@@ -3168,7 +3513,8 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Run a controlled non-purchase click test only through the authorized partner workflow, verify reporting attribution, then verify advertiser-specific public product visibility and image rights."
-      }
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "baseus-us-amazon-marketplace",
@@ -3365,6 +3711,22 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Run a controlled non-purchase click test only through the authorized partner workflow, verify reporting attribution, then verify advertiser-specific public product visibility and image rights."
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29.",
+      "integration": {
+        "feedApiStatus": "synced",
+        "productsReceived": 885,
+        "productsImported": 885,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       }
     },
     {
@@ -3419,6 +3781,22 @@
           "territories": "Feed country/currency labels are not proof of customer delivery territory; confirm in advertiser terms."
         },
         "nextAction": "Run a controlled non-purchase click test only through the authorized partner workflow, verify reporting attribution, then verify advertiser-specific public product visibility and image rights."
+      },
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29.",
+      "integration": {
+        "feedApiStatus": "synced",
+        "productsReceived": 425,
+        "productsImported": 425,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       }
     },
     {
@@ -7332,10 +7710,25 @@
         "affiliateLink": "pending CJ tracking verification",
         "productFeed": "not yet verified",
         "imagePermission": "pending",
-        "conversionReporting": "CJ approval email received; reporting to verify"
+        "conversionReporting": "CJ approval email received; reporting to verify",
+        "feedApiStatus": "no_product_feed",
+        "productsReceived": 0,
+        "productsImported": 0,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "No product feed returned in the 2026-11-29 CJ sync.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "nextAction": "Verify ANSI CJ advertiser terms, document catalogue, deep links, commission, image/metadata permissions, eligible territories and payout settings before publication.",
-      "approvalEvidence": "CJ welcome email 2026-11-18; advertiser ID 2190096"
+      "approvalEvidence": "CJ welcome email 2026-11-18; advertiser ID 2190096",
+      "advertiserId": "2190096",
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "accor-plus-explorer",
@@ -7359,7 +7752,20 @@
         "affiliateLink": "pending deep-link verification",
         "productFeed": "membership offer; not hotel inventory feed",
         "imagePermission": "pending",
-        "conversionReporting": "CJ reporting after link verification"
+        "conversionReporting": "CJ reporting after link verification",
+        "feedApiStatus": "no_product_feed",
+        "productsReceived": 0,
+        "productsImported": 0,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "No product feed returned in the 2026-11-29 CJ sync.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "nextAction": "Confirm APAC membership purchase eligibility from ZOVARO target countries, exact link and permitted assets. Do not describe this as commission on all Accor hotel reservations.",
       "approvalEvidence": "CJ welcome email 2026-11-17",
@@ -7399,7 +7805,9 @@
         "territories": "APAC membership benefits; publisher/customer eligibility still requires confirmation",
         "tracking": "Deep link not verified; no click or attribution test",
         "feed": "Membership offer only; not a hotel inventory feed"
-      }
+      },
+      "advertiserId": "6884817",
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "fragrance-outlet-cj",
@@ -7423,10 +7831,27 @@
         "affiliateLink": "CJ; verify current clickUrl",
         "productFeed": "feed availability confirmed in follow-up email 2026-11-17",
         "imagePermission": "pending",
-        "conversionReporting": "CJ reporting"
+        "conversionReporting": "CJ reporting",
+        "feedApiStatus": "synced",
+        "productsReceived": 5073,
+        "productsImported": 4006,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 957,
+        "rejectedByReason": {
+          "missing_or_invalid_price": 110
+        },
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "nextAction": "Verify current feed import, deep links, approved images, US shipping eligibility and current commission/cookie before adding more products.",
-      "approvalEvidence": "CJ welcome email 2026-11-16; ZOVARO follow-up confirms feed availability"
+      "approvalEvidence": "CJ welcome email 2026-11-16; ZOVARO follow-up confirms feed availability",
+      "advertiserId": "8022845",
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "perfumania-cj",
@@ -7450,10 +7875,28 @@
         "affiliateLink": "pending CJ link verification",
         "productFeed": "pending",
         "imagePermission": "pending",
-        "conversionReporting": "CJ reporting"
+        "conversionReporting": "CJ reporting",
+        "feedApiStatus": "synced",
+        "productsReceived": 5788,
+        "productsImported": 4592,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 1110,
+        "rejectedByReason": {
+          "missing_or_invalid_price": 81,
+          "missing_image_url": 5
+        },
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "nextAction": "Verify product feed, current commission/cookie, eligible markets, images and tracking links before publishing.",
-      "approvalEvidence": "CJ welcome email 2026-11-16"
+      "approvalEvidence": "CJ welcome email 2026-11-16",
+      "advertiserId": "904674",
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29."
     },
     {
       "id": "apex-gaming-pcs-cj",
@@ -7739,7 +8182,7 @@
       },
       "country": "Eligible publisher and customer territories not confirmed in the CJ welcome notice",
       "advertiserId": "7552333",
-      "networkStatus": "Active / Joined in CJ; welcome notice dated 2026-11-16",
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29.",
       "approvedAt": "2026-11-16T12:40:00Z",
       "approvalMessageId": "1a1e45f20d03a77d",
       "lastEmailSentAt": "2026-11-20T09:17:58Z",
@@ -7758,7 +8201,20 @@
         "affiliateLink": "not independently generated or tested",
         "productFeed": "latest CJ sync returned 1 product; public catalog JSON contains 1 product",
         "imagePermission": "creative rights and usage restrictions pending",
-        "conversionReporting": "CJ reporting not reviewed"
+        "conversionReporting": "CJ reporting not reviewed",
+        "feedApiStatus": "synced",
+        "productsReceived": 1,
+        "productsImported": 1,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "feedStatus": "positive but minimal: 1 product returned by CJ API in latest sync attempt",
       "trackingLinkStatus": "URL format validation passed in sync; no live click test",
@@ -7783,7 +8239,7 @@
       },
       "country": "United States programme focus; exact publisher/customer territories not fully stated",
       "advertiserId": "7954971",
-      "networkStatus": "Active / Joined in CJ; welcome notice dated 2026-11-16",
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29.",
       "approvedAt": "2026-11-16T07:35:09Z",
       "approvalMessageId": "1a1e348023be6f17",
       "lastEmailSentAt": "2026-11-20T09:18:00Z",
@@ -7802,7 +8258,20 @@
         "affiliateLink": "not independently generated or tested",
         "productFeed": "latest CJ sync returned 487 products; public catalog JSON contains 487 products",
         "imagePermission": "text links, banners, product information and images stated available in CJ; usage rights to confirm",
-        "conversionReporting": "CJ reporting not reviewed"
+        "conversionReporting": "CJ reporting not reviewed",
+        "feedApiStatus": "synced",
+        "productsReceived": 487,
+        "productsImported": 487,
+        "productsPublished": null,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
       },
       "feedStatus": "readable through CJ API; 487 products returned in latest sync attempt",
       "trackingLinkStatus": "URL format validation passed in sync; no live click test",
@@ -7821,7 +8290,7 @@
       "programType": "CJ Affiliate advertiser programme",
       "category": "Automotive",
       "subcategory": "Car Parts / Auto Accessories",
-      "networkStatus": "Advertiser acceptance confirmed by CJ email on 2026-11-24",
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29.",
       "approvedAt": "2026-11-24T19:35:04Z",
       "territories": [
         "Not specified in acceptance email; verify in CJ account"
@@ -7847,22 +8316,29 @@
         "imagePermission": "not verified",
         "conversionReporting": "not verified for this advertiser",
         "productsImported": 0,
-        "productsPublished": 0,
+        "productsPublished": null,
         "clickTested": false,
         "attributionTested": false,
-        "feedApiStatus": "No product feed returned by the 2026-11-25 CJ sync; 0 products imported",
-        "trackingLinkStatus": "CJ text link supplied in acceptance email; not independently click-tested",
-        "effectivelyPromotable": false
+        "feedApiStatus": "no_product_feed",
+        "trackingLinkStatus": "No product feed returned in the 2026-11-29 CJ sync.",
+        "effectivelyPromotable": false,
+        "productsReceived": 0,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z"
       },
-      "nextAction": "Verify campaign terms, territories, feed/API access and deep links in CJ; test an outbound click before importing or publishing products."
+      "nextAction": "Verify campaign terms, territories, feed/API access and deep links in CJ; test an outbound click before importing or publishing products.",
+      "advertiserId": "2477714"
     },
     {
       "id": "cj-artemis-amazon-marketplace",
       "name": "Artemis - Amazon Marketplace Affiliate Program",
-      "status": "welcome_received_approval_unverified",
+      "status": "approved_on_network",
       "programType": "CJ Affiliate advertiser programme",
       "category": "Unclassified — multi-category marketplace; map only after feed/catalogue inspection",
-      "networkStatus": "Advertiser welcome email received; explicit acceptance and CJ account approval not independently verified. Do not count as approved until CJ Account Manager confirms.",
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29.",
       "territories": [
         "Not specified in acceptance email; verify in CJ account"
       ],
@@ -7885,25 +8361,34 @@
         "imagePermission": "not verified",
         "conversionReporting": "CJ account payout process stated; advertiser-specific reporting not tested",
         "productsImported": 0,
-        "productsPublished": 0,
+        "productsPublished": null,
         "clickTested": false,
         "attributionTested": false,
-        "trackingLinkStatus": "not tested",
-        "feedApiStatus": "CJ sync received 50,000 records; all 50,000 failed image validation; 0 valid products and 0 imported",
-        "effectivelyPromotable": false
+        "trackingLinkStatus": "Feed returned but no products passed image/quality validation.",
+        "feedApiStatus": "synced_partial_capped",
+        "effectivelyPromotable": false,
+        "productsReceived": 50000,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {
+          "missing_image_url": 50000
+        },
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z"
       },
       "nextAction": "Confirm advertiser approval and current terms in CJ Account Manager; obtain authorised, usable feed and tracking links; independently test a click before any import or publication.",
       "approvalStatus": "not_verified",
-      "welcomeReceivedAt": "2026-11-24T18:55:10Z"
+      "welcomeReceivedAt": "2026-11-24T18:55:10Z",
+      "advertiserId": "7573730"
     },
     {
       "id": "cj-best-wig-outlet",
       "name": "Best Wig Outlet",
-      "status": "welcome_received_approval_unverified",
+      "status": "approved_on_network",
       "programType": "CJ Affiliate advertiser programme",
       "category": "Beauty",
       "subcategory": "Hair Care / Wigs & Hair Extensions",
-      "networkStatus": "Advertiser welcome email received; explicit acceptance and CJ account approval not independently verified. Do not count as approved until CJ Account Manager confirms.",
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29.",
       "territories": [
         "Not specified in acceptance email; verify in CJ account"
       ],
@@ -7923,25 +8408,32 @@
         "imagePermission": "not verified",
         "conversionReporting": "not verified for this advertiser",
         "productsImported": 0,
-        "productsPublished": 0,
+        "productsPublished": null,
         "clickTested": false,
         "attributionTested": false,
-        "trackingLinkStatus": "not tested",
-        "feedApiStatus": "No product feed returned by the 2026-11-25 CJ sync",
-        "effectivelyPromotable": false
+        "trackingLinkStatus": "No product feed returned in the 2026-11-29 CJ sync.",
+        "feedApiStatus": "no_product_feed",
+        "effectivelyPromotable": false,
+        "productsReceived": 0,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z"
       },
       "nextAction": "Confirm advertiser approval and current terms in CJ Account Manager; obtain authorised, usable feed and tracking links; independently test a click before any import or publication.",
       "approvalStatus": "not_verified",
-      "welcomeReceivedAt": "2026-11-24T19:55:10Z"
+      "welcomeReceivedAt": "2026-11-24T19:55:10Z",
+      "advertiserId": "7329588"
     },
     {
       "id": "cj-abc-wigs",
       "name": "ABC Wigs",
-      "status": "welcome_received_approval_unverified",
+      "status": "approved_on_network",
       "programType": "CJ Affiliate advertiser programme",
       "category": "Beauty",
       "subcategory": "Hair Care / Wigs & Hair Extensions",
-      "networkStatus": "Advertiser welcome email received; explicit acceptance and CJ account approval not independently verified. Do not count as approved until CJ Account Manager confirms.",
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29.",
       "territories": [
         "Not specified in acceptance email; verify in CJ account"
       ],
@@ -7964,16 +8456,23 @@
         "imagePermission": "not verified",
         "conversionReporting": "not verified for this advertiser",
         "productsImported": 0,
-        "productsPublished": 0,
+        "productsPublished": null,
         "clickTested": false,
         "attributionTested": false,
-        "trackingLinkStatus": "not tested",
-        "feedApiStatus": "No product feed returned by the 2026-11-25 CJ sync",
-        "effectivelyPromotable": false
+        "trackingLinkStatus": "No product feed returned in the 2026-11-29 CJ sync.",
+        "feedApiStatus": "no_product_feed",
+        "effectivelyPromotable": false,
+        "productsReceived": 0,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 0,
+        "rejectedByReason": {},
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z"
       },
       "nextAction": "Confirm advertiser approval and current terms in CJ Account Manager; obtain authorised, usable feed and tracking links; independently test a click before any import or publication.",
       "approvalStatus": "not_verified",
-      "welcomeReceivedAt": "2026-11-24T19:50:20Z"
+      "welcomeReceivedAt": "2026-11-24T19:50:20Z",
+      "advertiserId": "7704026"
     },
     {
       "id": "cj-sobelia",
@@ -7982,7 +8481,7 @@
       "programType": "CJ Affiliate advertiser programme",
       "category": "Beauty",
       "subcategory": "Fragrance / Perfumes",
-      "networkStatus": "Explicit CJ advertiser email says ZOVARO has been approved to join the Sobelia programme on 2026-11-25",
+      "networkStatus": "CJ API returned this advertiser in the joined-advertiser feed on 2026-11-29.",
       "approvalStatus": "confirmed_by_CJ_email",
       "approvedAt": "2026-11-25T20:25:09Z",
       "territories": [
@@ -8005,19 +8504,28 @@
       },
       "integration": {
         "affiliateLink": "CJ feed click URLs passed catalogue validation on 2026-11-26; individual affiliate click not tested",
-        "trackingLinkStatus": "feed click URL validation passed; individual click and end-to-end attribution not tested",
-        "feedApiStatus": "2026-11-29 CJ product sync: 50,000 records received (per-advertiser cap); 49,991 passed validation; 6,166 imported; 43,825 duplicate product keys; 9 missing image URLs; partial capped sync. The overall storefront selected 21,820 products across 25 advertisers, but Sobelia's per-advertiser published count is not independently available.",
+        "trackingLinkStatus": "CJ feed URL fields passed format validation and selected storefront records have tracked HTTPS links; individual click/attribution test not performed.",
+        "feedApiStatus": "synced_partial_capped",
         "imagePermission": "Creatives described as available in CJ; exact image and brand-use licence not independently checked",
         "conversionReporting": "not verified",
         "productsImported": 6166,
         "productsPublished": null,
         "clickTested": false,
         "attributionTested": false,
-        "effectivelyPromotable": false
+        "effectivelyPromotable": false,
+        "productsReceived": 50000,
+        "storefrontSelectionCount": null,
+        "duplicateProductKeys": 43825,
+        "rejectedByReason": {
+          "missing_image_url": 9
+        },
+        "importCap": 50000,
+        "lastFeedSyncAt": "2026-11-29T20:31:23Z"
       },
       "nextAction": "Do not publish or promote yet. Verify current commission, cookie, territories and creative licence in CJ; resolve missing click URLs in the feed and test an authorised tracking link before import.",
       "latestUpdateAt": "2026-11-29T20:31:23Z",
-      "latestUpdate": "Correction to the 2026-11-26 sync figures: the 2026-11-29 CJ product sync imported 6,166 Sobelia products (not 6,164); 43,825 duplicate keys and 9 missing image URLs. The overall catalogue selected 21,820 products for the storefront, but the per-advertiser published count is not independently reported. Individual click and attribution tests remain pending, so do not mark effectively promotable."
+      "latestUpdate": "Correction to the 2026-11-26 sync figures: the 2026-11-29 CJ product sync imported 6,166 Sobelia products (not 6,164); 43,825 duplicate keys and 9 missing image URLs. The overall catalogue selected 21,820 products for the storefront, but the per-advertiser published count is not independently reported. Individual click and attribution tests remain pending, so do not mark effectively promotable.",
+      "advertiserId": "4907761"
     },
     {
       "id": "makeno-colombia",
