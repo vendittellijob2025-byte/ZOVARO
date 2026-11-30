@@ -11,6 +11,7 @@ on:
       - "scripts/validate-product-category-rules.mjs"
       - "scripts/validate-product-category-rules.mjs"
       - ".github/workflows/catalog-category-pr-tests.yml"
+      - ".github/workflows/verify-shop-catalog.yml"
 
 permissions:
   contents: read
