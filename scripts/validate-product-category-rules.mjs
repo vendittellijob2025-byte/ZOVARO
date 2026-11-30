@@ -55,5 +55,22 @@ for (const [expected, title, advertiser = "ZOVARO Test"] of cases) {
   if (actual !== expected) failures.push({ title, expected, actual });
   if (actual !== "Other" && !roots.has(actual)) failures.push({ title, expectedRoot: "canonical taxonomy root", actual });
 }
+
+const catalogWorkflow = fs.readFileSync(".github/workflows/verify-shop-catalog.yml", "utf8");
+const requiredCatalogWorkflowMarkers = [
+  "peter-evans/create-pull-request@22a9089034f40e5a961c8808d113e2c98fb63676",
+  "pull-requests: write",
+  "branch: catalog/category-reclassification-review",
+  "draft: true"
+];
+if (catalogWorkflow.includes("git push origin HEAD:main")) {
+  failures.push({ workflow: "verify-shop-catalog.yml", expected: "draft PR only", actual: "direct push to main" });
+}
+for (const marker of requiredCatalogWorkflowMarkers) {
+  if (!catalogWorkflow.includes(marker)) {
+    failures.push({ workflow: "verify-shop-catalog.yml", missing: marker });
+  }
+}
+
 console.log(JSON.stringify({ testCount: cases.length, failures }, null, 2));
 if (failures.length) throw new Error("Product category classifier tests failed: " + failures.length);
