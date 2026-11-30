@@ -75,7 +75,8 @@
     "2026-11-25 daily audit: Sobelia explicitly approved by CJ email, but its 50,000-record feed sample contained no valid CJ click URLs and imported 0 products. Parts Geek acceptance is explicit but no product feed was returned. ABC Wigs, Best Wig Outlet and Artemis welcome emails are not counted as network approval until CJ Account Manager status is confirmed; ABC Wigs and Best Wig Outlet returned no product feed, while Artemis records failed image validation. No tracking click or attribution test was performed. No new direct-company prospects were verified and no outbound emails were sent in this run; no mass outreach was attempted.",
     "2026-11-29 Fit2Run status: CJ sent a transactional deactivation notice. While Fit2Run is deactivated, traffic driven through its links earns no commission. Do not promote or rely on those links until CJ confirms reactivation; inspect the Invalid Links Generating Traffic report. No email was sent to Fit2Run.",
     "2026-11-29 ZOVARO outreach audit: three individual emails were already sent from the authorised ZOVARO sender to MAKENO (Fashion; Colombia), Tropicália Coffee (Food & Grocery; Colombia) and Solé Paris (Beauty; Colombia). Official business sites were verified. Solé Paris returned SMTP 550 5.7.0 address-not-found for sales@sole.com.co; do not retry that address. MAKENO's official contact page displays Shop@makeno.com.co, while the sent address was makeno@makeno.com.co; no bounce was observed but delivery is unconfirmed. Tropicália's published admin@tropicaliacoffee.com address matches the sent recipient; no bounce or reply was observed. No replies or opt-outs were found. The messages correctly showed US$9.99/month or US$99/year but omitted the explicit no-warehouse, no-shipping, no-customer-support and no-returns wording; update the template before future outreach. No new message was sent by this audit.",
-    "2026-11-29 eBay EPN terms recheck: the current official Network Agreement states monthly payment for the prior month's qualifying transactions when the positive balance exceeds USD 10 (or the applicable currency equivalent) or applicable banking fees, whichever is greater. Weekly payout is not promised by the public agreement. EPN account approval, campaign ID, OAuth credentials, payout settings and Browse API access remain unverified; no integration or product publication is authorised."
+    "2026-11-29 eBay EPN terms recheck: the current official Network Agreement states monthly payment for the prior month's qualifying transactions when the positive balance exceeds USD 10 (or the applicable currency equivalent) or applicable banking fees, whichever is greater. Weekly payout is not promised by the public agreement. EPN account approval, campaign ID, OAuth credentials, payout settings and Browse API access remain unverified; no integration or product publication is authorised.",
+    "2026-11-29 Sobelia correction: the latest CJ sync reports 6,166 products imported (not the earlier 6,164), 43,825 duplicate product keys and 9 missing image URLs from a 50,000-record cap. The sync selected 21,820 products across all 25 advertisers for the public storefront, but does not report Sobelia's exact selected/published count. Feed click URL format validation passed; individual click and end-to-end attribution remain untested. Keep effectivelyPromotable=false."
   ],
   "prospects": [
     {
@@ -8004,19 +8005,19 @@
       },
       "integration": {
         "affiliateLink": "CJ feed click URLs passed catalogue validation on 2026-11-26; individual affiliate click not tested",
-        "trackingLinkStatus": "feed click URL validation passed; individual click and attribution tests pending",
-        "feedApiStatus": "2026-11-26 CJ sync: 50,000 records received (per-advertiser cap); 49,991 passed validation; 6,164 imported; 43,827 duplicate keys; 9 missing image URLs; partial capped sync",
+        "trackingLinkStatus": "feed click URL validation passed; individual click and end-to-end attribution not tested",
+        "feedApiStatus": "2026-11-29 CJ product sync: 50,000 records received (per-advertiser cap); 49,991 passed validation; 6,166 imported; 43,825 duplicate product keys; 9 missing image URLs; partial capped sync. The overall storefront selected 21,820 products across 25 advertisers, but Sobelia's per-advertiser published count is not independently available.",
         "imagePermission": "Creatives described as available in CJ; exact image and brand-use licence not independently checked",
         "conversionReporting": "not verified",
-        "productsImported": 6164,
-        "productsPublished": 0,
+        "productsImported": 6166,
+        "productsPublished": null,
         "clickTested": false,
         "attributionTested": false,
         "effectivelyPromotable": false
       },
       "nextAction": "Do not publish or promote yet. Verify current commission, cookie, territories and creative licence in CJ; resolve missing click URLs in the feed and test an authorised tracking link before import.",
-      "latestUpdateAt": "2026-11-26T21:30:58Z",
-      "latestUpdate": "The 2026-11-26 CJ sync now validates the feed click URLs and imports 6,164 products from the 50,000-record cap. 49,991 records passed validation, 43,827 were duplicate product keys and 9 lacked image URLs. Individual click/attribution, territory, commission/cookie and exact creative licence remain unverified; do not mark effectively promotable yet."
+      "latestUpdateAt": "2026-11-29T20:31:23Z",
+      "latestUpdate": "Correction to the 2026-11-26 sync figures: the 2026-11-29 CJ product sync imported 6,166 Sobelia products (not 6,164); 43,825 duplicate keys and 9 missing image URLs. The overall catalogue selected 21,820 products for the storefront, but the per-advertiser published count is not independently reported. Individual click and attribution tests remain pending, so do not mark effectively promotable."
     },
     {
       "id": "makeno-colombia",
