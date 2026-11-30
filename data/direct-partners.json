@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-28T00:47:24Z",
+  "updatedAt": "2026-11-29T20:12:00-05:00",
   "partners": [],
   "products": [],
   "notes": [
@@ -72,7 +72,10 @@
     "2026-11-23 CJ sync audit: workflow run 45292002540 succeeded and published commit dd0e7b3 to main. It received 238,151 CJ products, found 191,710 valid-format CJ tracking links, validated 193,406 full-inventory products, marked 191,890 active/eligible and selected 20,908 for the public catalog. 363 products were reclassified; 285 category tests passed; 0 mismatches and 0 invalid subcategory paths. 5,534 selected products remain unclassified, including 1,803 in Other. Coverage is 29/31; Food Delivery & Restaurant Orders and Real Estate remain empty. No live click or attribution tests were performed. Main workflow still writes directly to main; PR #34 has a review-only alternative and remains draft.",
     "2026-11-23 eBay EPN check: official network agreement (published 2026-09-24) requires EPN acceptance before promotional content/methods may be used. Browse API affiliate URLs require OAuth plus the 10-digit EPN affiliateCampaignId in X-EBAY-C-ENDUSERCTX. No EPN portal access, account approval, campaign ID or OAuth credentials verified. EPN Data must not be sent to an LLM/generative AI system without prior written EPN approval and the required written AI-provider safeguards. No application, API integration or product import performed.",
     "2026-11-24 CJ email audit: four advertiser programme welcome/acceptance notices received for Parts Geek (Automotive), Artemis - Amazon Marketplace (multi-category; classification pending), Best Wig Outlet (Beauty / Wigs) and ABC Wigs (Beauty / Wigs). These establish advertiser/network acceptance only. No new feed/API access, product import/publication, live click test or attribution test was completed. Parts Geek's welcome email included CJ text links but they were not independently tested; the other emails did not provide tested links. Verify territory-specific CJ action terms, permissions and feed availability before promotion. No outreach email was sent in this run.",
-    "2026-11-25 daily audit: Sobelia explicitly approved by CJ email, but its 50,000-record feed sample contained no valid CJ click URLs and imported 0 products. Parts Geek acceptance is explicit but no product feed was returned. ABC Wigs, Best Wig Outlet and Artemis welcome emails are not counted as network approval until CJ Account Manager status is confirmed; ABC Wigs and Best Wig Outlet returned no product feed, while Artemis records failed image validation. No tracking click or attribution test was performed. No new direct-company prospects were verified and no outbound emails were sent in this run; no mass outreach was attempted."
+    "2026-11-25 daily audit: Sobelia explicitly approved by CJ email, but its 50,000-record feed sample contained no valid CJ click URLs and imported 0 products. Parts Geek acceptance is explicit but no product feed was returned. ABC Wigs, Best Wig Outlet and Artemis welcome emails are not counted as network approval until CJ Account Manager status is confirmed; ABC Wigs and Best Wig Outlet returned no product feed, while Artemis records failed image validation. No tracking click or attribution test was performed. No new direct-company prospects were verified and no outbound emails were sent in this run; no mass outreach was attempted.",
+    "2026-11-29 Fit2Run status: CJ sent a transactional deactivation notice. While Fit2Run is deactivated, traffic driven through its links earns no commission. Do not promote or rely on those links until CJ confirms reactivation; inspect the Invalid Links Generating Traffic report. No email was sent to Fit2Run.",
+    "2026-11-29 ZOVARO outreach audit: three individual emails were already sent from the authorised ZOVARO sender to MAKENO (Fashion; Colombia), Tropicália Coffee (Food & Grocery; Colombia) and Solé Paris (Beauty; Colombia). Official business sites were verified. Solé Paris returned SMTP 550 5.7.0 address-not-found for sales@sole.com.co; do not retry that address. MAKENO's official contact page displays Shop@makeno.com.co, while the sent address was makeno@makeno.com.co; no bounce was observed but delivery is unconfirmed. Tropicália's published admin@tropicaliacoffee.com address matches the sent recipient; no bounce or reply was observed. No replies or opt-outs were found. The messages correctly showed US$9.99/month or US$99/year but omitted the explicit no-warehouse, no-shipping, no-customer-support and no-returns wording; update the template before future outreach. No new message was sent by this audit.",
+    "2026-11-29 eBay EPN terms recheck: the current official Network Agreement states monthly payment for the prior month's qualifying transactions when the positive balance exceeds USD 10 (or the applicable currency equivalent) or applicable banking fees, whichever is greater. Weekly payout is not promised by the public agreement. EPN account approval, campaign ID, OAuth credentials, payout settings and Browse API access remain unverified; no integration or product publication is authorised."
   ],
   "prospects": [
     {
@@ -2999,14 +3002,14 @@
         "clickTested": false,
         "attributionTested": false
       },
-      "nextAction": "Prerequisites before any integration: authenticate to the official EPN portal and verify whether an accepted ZOVARO account already exists; confirm publisher eligibility and participating marketplace access; obtain the 10-digit campaign ID; create/verify an eBay Developers app and OAuth client credentials; confirm/obtain acceptance into the separate Buy API Program or other written API agreement; obtain EPN's prior written approval for any software application, developer/API-generated promotional content or other restricted promotional method; verify payout method, threshold and payment instructions in the authenticated portal. The current agreement requires EPN acceptance before promotion, prohibits promotional content on eBay's own listings/About Me/Store/message boards, and requires prior written approval for email/electronic communication promotion. EPN Data is confidential: no AI training/benchmarking and no exposure to foundation models/LLMs without EPN's prior written approval and a specific written contract. Do not send EPN transaction/portal data to ChatGPT or other LLMs. Do not publish, generate links, or test attribution until approvals and tracking are verified.",
+      "nextAction": "Authenticate to the official EPN portal and verify ZOVARO account approval, publisher-country eligibility, marketplace access, current programme terms and payout settings. Obtain the 10-digit campaign ID and create/verify the eBay Developers OAuth application. Confirm any separate API/Buy API approval and prior written promotional-method approvals. Do not generate links, import products or test attribution before these prerequisites are verified. Do not expose EPN private transaction data to an LLM.",
       "sourceChecked": "2026-11-14",
       "accountStatus": "Not verified; no authenticated EPN portal access or connected eBay account found in the available connections.",
       "campaignIdStatus": "Missing; EPN campaign ID not found.",
       "developerAppStatus": "Not verified; no eBay Developers application or OAuth client credentials found in Vercel environment names.",
       "apiProductionApproval": "Not obtained or verified; no Browse API request was made.",
       "payoutSettingsStatus": "Not verified in authenticated EPN Partner Portal.",
-      "termsCheckedAt": "2026-11-14",
+      "termsCheckedAt": "2026-11-29",
       "officialMarkets": [
         "Australia",
         "Austria",
@@ -3023,10 +3026,11 @@
         "United Kingdom",
         "United States"
       ],
-      "publicPayoutTerms": "Public EPN programme update states monthly payment on or around the 22nd for the previous month. The current Network Agreement does not state a numeric minimum threshold in its readable text; exact threshold, payment method and account-specific settings must be verified in the authenticated Partner Portal. The official programme update says PayPal payments incur a 2% transaction fee capped at USD 20 per month; it does not apply to direct deposit/EFT. Weekly payout is not offered in the public terms.",
+      "publicPayoutTerms": "Current official Network Agreement checked 2026-11-29: EPN issues positive balances monthly for transactions reported for the previous month only when the account balance exceeds the required minimum of USD 10 (or the equivalent in the selected currency) or the applicable banking fees, whichever is greater. The public agreement does not promise weekly payments. Payment currency is selected from supported currencies; exact payment method and account-specific settings require authenticated Partner Portal verification.",
       "publicAttributionTerms": "Buy It Now: qualifying affiliate click within 24 hours before purchase. Auctions: qualifying bid within 24 hours after click and win within 10 days, subject to Program Details. Last qualifying affiliate event generally receives credit; an advertiser's own last event can disqualify the affiliate. Browse API must receive affiliateCampaignId through X-EBAY-C-ENDUSERCTX to return itemAffiliateWebUrl.",
-      "payoutFrequency": "monthly (public programme update: on or around the 22nd for the prior month)",
-      "payoutThreshold": "not stated in current readable public Network Agreement; authenticated Partner Portal check required"
+      "payoutFrequency": "monthly",
+      "payoutThreshold": "USD 10 or the applicable banking fees, whichever is greater, under the current public Network Agreement; authenticated account settings remain unverified.",
+      "payoutTermsCheckedAt": "2026-11-29"
     },
     {
       "id": "ankerwork",
@@ -8013,6 +8017,148 @@
       "nextAction": "Do not publish or promote yet. Verify current commission, cookie, territories and creative licence in CJ; resolve missing click URLs in the feed and test an authorised tracking link before import.",
       "latestUpdateAt": "2026-11-26T21:30:58Z",
       "latestUpdate": "The 2026-11-26 CJ sync now validates the feed click URLs and imports 6,164 products from the 50,000-record cap. 49,991 records passed validation, 43,827 were duplicate product keys and 9 lacked image URLs. Individual click/attribution, territory, commission/cookie and exact creative licence remain unverified; do not mark effectively promotable yet."
+    },
+    {
+      "id": "makeno-colombia",
+      "name": "MAKENO",
+      "status": "contacted",
+      "programType": "Direct commercial partnership enquiry (affiliate/referral and advertising)",
+      "category": "Fashion",
+      "subcategory": "Colombian designer fashion, accessories; Home & Living secondary",
+      "country": "Colombia",
+      "sourceUrl": "https://www.makeno.co/pages/contactanos",
+      "contact": {
+        "email": "makeno@makeno.com.co",
+        "sourceUrl": "https://www.makeno.co/pages/contactanos",
+        "publishedEmail": "Shop@makeno.com.co"
+      },
+      "contactEvidence": {
+        "source": "Gmail",
+        "threadId": "1a2284da9dc149cf",
+        "messageId": "1a2284da9dc149cf",
+        "sender": "vendittellijob2025@gmail.com",
+        "sentAt": "2026-11-29T17:15:07Z",
+        "subject": "MAKENO × ZOVARO — colaboración para marcas colombianas y publicidad"
+      },
+      "emailDeliveryStatus": "sent_no_bounce_observed; delivery not confirmed",
+      "outreachSummary": "Individual Spanish-language introduction. Official site verifies the Colombian design concept store and its Fashion/Home selection. The message requested affiliate/feed details and presented the separate US$9.99/month or US$99/year advertising package. The official contact page visibly lists Shop@makeno.com.co, while the sent address was makeno@makeno.com.co; verify the alias before any further contact. The message stated no inventory or buyer payments, but did not explicitly state no warehousing, shipping, customer support or returns.",
+      "integration": {
+        "affiliateLink": "not supplied",
+        "productFeed": "not verified",
+        "imagePermission": "not verified",
+        "conversionReporting": "not verified",
+        "productsImported": 0,
+        "productsPublished": 0,
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
+      },
+      "nextAction": "Await a response; do not resend. If no response, verify the published Shop@makeno.com.co contact before any future contact."
+    },
+    {
+      "id": "tropicalia-coffee-colombia",
+      "name": "Tropicália Coffee",
+      "status": "contacted",
+      "programType": "Direct commercial partnership enquiry (affiliate/referral and advertising)",
+      "category": "Food & Grocery",
+      "subcategory": "Specialty coffee / Colombian roasted coffee",
+      "country": "Colombia",
+      "sourceUrl": "https://www.tropicaliacoffee.com/pages/contacto",
+      "contact": {
+        "email": "admin@tropicaliacoffee.com",
+        "sourceUrl": "https://www.tropicaliacoffee.com/pages/contacto",
+        "publishedEmail": "ADMIN@TROPICALIACOFFEE.COM"
+      },
+      "contactEvidence": {
+        "source": "Gmail",
+        "threadId": "1a2284d9d61f059e",
+        "messageId": "1a2284d9d61f059e",
+        "sender": "vendittellijob2025@gmail.com",
+        "sentAt": "2026-11-29T17:15:05Z",
+        "subject": "Tropicália Coffee × ZOVARO — partnership catalogo e promozione digitale"
+      },
+      "emailDeliveryStatus": "sent_no_bounce_observed; delivery not confirmed",
+      "outreachSummary": "Individual English-language introduction. Official site verifies specialty Colombian coffee, online store and contact address matching the sent address. The message requested affiliate/feed details and presented the separate US$9.99/month or US$99/year advertising package. The message stated no stock or buyer payments, but did not explicitly state no warehousing, shipping, customer support or returns.",
+      "integration": {
+        "affiliateLink": "not supplied",
+        "productFeed": "not verified",
+        "imagePermission": "not verified",
+        "conversionReporting": "not verified",
+        "productsImported": 0,
+        "productsPublished": 0,
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
+      },
+      "nextAction": "Await a response; do not resend. Verify programme, territories, tracking, feed and permissions before any product import."
+    },
+    {
+      "id": "sole-paris-colombia",
+      "name": "Solé Paris",
+      "status": "on_hold",
+      "programType": "Direct commercial partnership enquiry (affiliate/referral and advertising)",
+      "category": "Beauty",
+      "subcategory": "Cosmetics / skincare",
+      "country": "Colombia",
+      "sourceUrl": "https://soleparis.com/policies/contact-information",
+      "contact": {
+        "email": "sales@sole.com.co",
+        "sourceUrl": "https://soleparis.com/policies/contact-information"
+      },
+      "contactEvidence": {
+        "source": "Gmail",
+        "threadId": "1a2284da33bdd931",
+        "messageId": "1a2284da33bdd931",
+        "sender": "vendittellijob2025@gmail.com",
+        "sentAt": "2026-11-29T17:15:06Z",
+        "subject": "Solé Paris × ZOVARO — propuesta de catálogo y publicidad digital"
+      },
+      "emailDeliveryStatus": "bounced",
+      "bounceAt": "2026-11-29T17:15:09Z",
+      "bounceReason": "SMTP 550 5.7.0 — recipient address not found (No existe dicha persona en esta dirección).",
+      "doNotRetryAddress": true,
+      "outreachSummary": "Individual Spanish-language introduction. Official site verifies Solé Paris as a cosmetics/skincare business and lists sales@sole.com.co, but the recipient server rejected that mailbox with a permanent 550 address-not-found response. The message stated no inventory and no buyer payments, but did not explicitly state no warehousing, shipping, customer support or returns.",
+      "integration": {
+        "affiliateLink": "not supplied",
+        "productFeed": "not verified",
+        "imagePermission": "not verified",
+        "conversionReporting": "not verified",
+        "productsImported": 0,
+        "productsPublished": 0,
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
+      },
+      "nextAction": "Do not retry sales@sole.com.co. Keep on hold until a different official business contact is verified."
+    },
+    {
+      "id": "cj-fit2run",
+      "name": "Fit2Run",
+      "status": "deactivated_on_network",
+      "programType": "CJ Affiliate advertiser programme",
+      "category": "Sports",
+      "subcategory": "Running / sports footwear and apparel",
+      "networkStatus": "CJ transactional notice received 2026-11-29: advertiser account deactivated. No commissions accrue for traffic driven while deactivated; prior eligible transactions remain subject to CJ terms.",
+      "contactEvidence": {
+        "source": "Gmail",
+        "threadId": "1a2254a65e799aad",
+        "messageId": "1a2254a65e799aad",
+        "sender": "noreply@cj.com",
+        "receivedAt": "2026-11-29T03:12:40Z",
+        "subject": "Notice: Fit2Run (8030369) Program has been deactivated"
+      },
+      "integration": {
+        "affiliateLink": "Do not promote while advertiser is deactivated",
+        "productFeed": "not verified",
+        "imagePermission": "not verified",
+        "conversionReporting": "not verified",
+        "productsImported": null,
+        "productsPublished": 0,
+        "clickTested": false,
+        "attributionTested": false,
+        "effectivelyPromotable": false
+      },
+      "nextAction": "Check CJ Invalid Links Generating Traffic report and stop using Fit2Run links while deactivated. Resume only after CJ confirms reactivation and current terms."
     }
   ],
   "cjAudit": {
