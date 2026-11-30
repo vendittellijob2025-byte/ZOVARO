@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T20:12:00-05:00",
+  "updatedAt": "2026-11-29T20:41:29-05:00",
   "partners": [],
   "products": [],
   "notes": [
@@ -8539,7 +8539,7 @@
       "contact": {
         "email": "makeno@makeno.com.co",
         "sourceUrl": "https://www.makeno.co/pages/contactanos",
-        "publishedEmail": "Shop@makeno.com.co"
+        "publishedEmail": "Shop@makeno.com.co; makeno@makeno.com.co"
       },
       "contactEvidence": {
         "source": "Gmail",
@@ -8550,7 +8550,7 @@
         "subject": "MAKENO × ZOVARO — colaboración para marcas colombianas y publicidad"
       },
       "emailDeliveryStatus": "sent_no_bounce_observed; delivery not confirmed",
-      "outreachSummary": "Individual Spanish-language introduction. Official site verifies the Colombian design concept store and its Fashion/Home selection. The message requested affiliate/feed details and presented the separate US$9.99/month or US$99/year advertising package. The official contact page visibly lists Shop@makeno.com.co, while the sent address was makeno@makeno.com.co; verify the alias before any further contact. The message stated no inventory or buyer payments, but did not explicitly state no warehousing, shipping, customer support or returns.",
+      "outreachSummary": "Individual Spanish-language introduction. Official contact page verifies the Colombian design concept store and publicly lists both Shop@makeno.com.co and makeno@makeno.com.co. The message requested affiliate/feed details and presented the separate US$9.99/month or US$99/year advertising package. The message stated no inventory or buyer payments, but did not explicitly state no warehousing, shipping, customer support or returns.",
       "integration": {
         "affiliateLink": "not supplied",
         "productFeed": "not verified",
@@ -8562,7 +8562,7 @@
         "attributionTested": false,
         "effectivelyPromotable": false
       },
-      "nextAction": "Await a response; do not resend. If no response, verify the published Shop@makeno.com.co contact before any future contact."
+      "nextAction": "Await a response; do not resend. Before publication, obtain written approval, territories, commission, tracking, feed/API and image rights."
     },
     {
       "id": "tropicalia-coffee-colombia",
@@ -8572,11 +8572,11 @@
       "category": "Food & Grocery",
       "subcategory": "Specialty coffee / Colombian roasted coffee",
       "country": "Colombia",
-      "sourceUrl": "https://www.tropicaliacoffee.com/pages/contacto",
+      "sourceUrl": "https://shop.tropicaliacoffee.com/pages/wholesale",
       "contact": {
         "email": "admin@tropicaliacoffee.com",
-        "sourceUrl": "https://www.tropicaliacoffee.com/pages/contacto",
-        "publishedEmail": "ADMIN@TROPICALIACOFFEE.COM"
+        "sourceUrl": "https://shop.tropicaliacoffee.com/pages/wholesale",
+        "publishedEmail": "admin@tropicaliacoffee.com"
       },
       "contactEvidence": {
         "source": "Gmail",
@@ -8587,7 +8587,7 @@
         "subject": "Tropicália Coffee × ZOVARO — partnership catalogo e promozione digitale"
       },
       "emailDeliveryStatus": "sent_no_bounce_observed; delivery not confirmed",
-      "outreachSummary": "Individual English-language introduction. Official site verifies specialty Colombian coffee, online store and contact address matching the sent address. The message requested affiliate/feed details and presented the separate US$9.99/month or US$99/year advertising package. The message stated no stock or buyer payments, but did not explicitly state no warehousing, shipping, customer support or returns.",
+      "outreachSummary": "Individual English-language introduction. The official wholesale page describes Colombian specialty coffee roasted at origin and explicitly publishes admin@tropicaliacoffee.com as the wholesale contact. The email requested a direct affiliate/catalogue partnership and presented a separate advertising package. It stated that ZOVARO does not hold stock or process buyer payments, but did not explicitly mention warehousing, shipping, customer support or returns.",
       "integration": {
         "affiliateLink": "not supplied",
         "productFeed": "not verified",
@@ -8612,7 +8612,11 @@
       "sourceUrl": "https://soleparis.com/policies/contact-information",
       "contact": {
         "email": "sales@sole.com.co",
-        "sourceUrl": "https://soleparis.com/policies/contact-information"
+        "sourceUrl": "https://soleparis.com/policies/contact-information",
+        "publicAlternatives": [
+          "info@sole.com.co",
+          "ventas@sole.com.co"
+        ]
       },
       "contactEvidence": {
         "source": "Gmail",
@@ -8626,7 +8630,7 @@
       "bounceAt": "2026-11-29T17:15:09Z",
       "bounceReason": "SMTP 550 5.7.0 — recipient address not found (No existe dicha persona en esta dirección).",
       "doNotRetryAddress": true,
-      "outreachSummary": "Individual Spanish-language introduction. Official site verifies Solé Paris as a cosmetics/skincare business and lists sales@sole.com.co, but the recipient server rejected that mailbox with a permanent 550 address-not-found response. The message stated no inventory and no buyer payments, but did not explicitly state no warehousing, shipping, customer support or returns.",
+      "outreachSummary": "Individual Spanish-language introduction. The official contact-information page publishes sales@sole.com.co, but the recipient server returned a permanent SMTP 550 address-not-found response. The same official site also publishes info@sole.com.co and ventas@sole.com.co; neither alternative was contacted. The email stated that ZOVARO does not buy or store inventory or process buyer payments, but did not explicitly mention warehousing, shipping, customer support or returns.",
       "integration": {
         "affiliateLink": "not supplied",
         "productFeed": "not verified",
@@ -8638,7 +8642,7 @@
         "attributionTested": false,
         "effectivelyPromotable": false
       },
-      "nextAction": "Do not retry sales@sole.com.co. Keep on hold until a different official business contact is verified."
+      "nextAction": "Do not retry sales@sole.com.co. Do not contact the alternative public addresses without a separate duplicate/recontact review. No affiliate programme, approval, tracking or product feed is verified."
     },
     {
       "id": "cj-fit2run",
