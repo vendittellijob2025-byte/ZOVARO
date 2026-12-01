@@ -1,0 +1,27 @@
+name: ZOVARO - Repair today's Buffer posts in place
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/repair-buffer-daily-slots.mjs"
+      - ".github/workflows/repair-buffer-daily-slots.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  repair-buffer-posts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Replace only the eight verified ZOVARO slots in place
+        env:
+          BUFFER_API_TOKEN: ${{ secrets.BUFFER_API_TOKEN }}
+          TARGET_DATE: "2026-12-01"
+        run: node scripts/repair-buffer-daily-slots.mjs
