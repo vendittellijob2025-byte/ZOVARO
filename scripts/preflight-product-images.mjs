@@ -3,7 +3,7 @@ import path from "node:path";
 
 const SELECTED_PATH = "data/selected-products.json";
 const CACHE_DIR = ".zovaro-image-cache";
-const REQUIRED = 24;
+const REQUIRED = 18;
 const MAX_BYTES = 15 * 1024 * 1024;
 const headers = {
   "User-Agent": "Mozilla/5.0 (compatible; ZOVARO-AffiliatePublisher/1.0)",
