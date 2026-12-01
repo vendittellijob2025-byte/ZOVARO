@@ -8,6 +8,8 @@ on:
     paths:
       - "scripts/create-category-videos.mjs"
       - "scripts/select-product.mjs"
+      - "scripts/split-selected-products.mjs"
+      - "scripts/create-tiktok-video.mjs"
       - "scripts/publish-daily-buffer-videos.mjs"
   schedule:
     - cron: "0 11 * * *"
@@ -34,30 +36,35 @@ jobs:
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-dejavu-core tesseract-ocr
-      - name: Generate one SHOP video
+      - name: Generate three distinct SHOP product-category videos
         run: |
+          set -euo pipefail
           node scripts/select-product.mjs
           node scripts/preflight-product-images.mjs
           node scripts/split-selected-products.mjs
           node scripts/create-promotion.mjs
           mkdir -p zovaro-shop-videos
-          SELECTED_PRODUCTS_PATH=".zovaro-shop-batches/products-1.json" VIDEO_OUTPUT_PATH="data/tiktok-video.mp4" node scripts/create-tiktok-video.mjs
-      - name: Generate JOB, LUXURY and ADVERTISERS videos
-        run: node scripts/create-category-videos.mjs zovaro-social-videos
-      - name: Verify four daily creatives and advertiser prices
+          for i in 1 2 3; do
+            if [ "$i" -eq 1 ]; then OUTPUT="data/tiktok-video.mp4"; else OUTPUT="zovaro-shop-videos/tiktok-video-$i.mp4"; fi
+            SELECTED_PRODUCTS_PATH=".zovaro-shop-batches/products-$i.json" VIDEO_OUTPUT_PATH="$OUTPUT" node scripts/create-tiktok-video.mjs
+          done
+      - name: Generate the fixed ADVERTISERS subscription video
+        run: node scripts/create-category-videos.mjs zovaro-social-videos advertiser-only
+      - name: Verify three distinct SHOP videos and correct advertiser prices
         run: |
           set -euo pipefail
-          SHOP=data/tiktok-video.mp4
-          JOBS=zovaro-social-videos/ZOVARO-JOBS-DAILY.mp4
-          LUXURY=zovaro-social-videos/ZOVARO-LUXURY-DAILY.mp4
+          SHOP1=data/tiktok-video.mp4
+          SHOP2=zovaro-shop-videos/tiktok-video-2.mp4
+          SHOP3=zovaro-shop-videos/tiktok-video-3.mp4
           ADS=zovaro-social-videos/ZOVARO-ADVERTISERS-DAILY.mp4
-          for FILE in "$SHOP" "$JOBS" "$LUXURY" "$ADS"; do
+          for FILE in "$SHOP1" "$SHOP2" "$SHOP3" "$ADS"; do
             test -s "$FILE"
             DURATION=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$FILE")
             awk -v d="$DURATION" 'BEGIN { if (d < 38 || d > 42) exit 1 }'
           done
-          CORE_HASHES=$(sha256sum "$SHOP" "$JOBS" "$LUXURY" | awk '{print $1}' | sort -u | wc -l)
+          CORE_HASHES=$(sha256sum "$SHOP1" "$SHOP2" "$SHOP3" | awk '{print $1}' | sort -u | wc -l)
           test "$CORE_HASHES" -eq 3
+          node -e 'const p=require("./zovaro-shop-videos/captions.json"); const v=p.videos||[]; const c=[...new Set(v.map(x=>x.category))]; if(v.length!==3||c.length!==3) throw new Error("Expected exactly three distinct SHOP categories"); console.log("Verified SHOP categories:",c.join(", "));'
           ffmpeg -y -ss 16 -i "$ADS" -frames:v 1 /tmp/zovaro-annual.png -loglevel error
           ffmpeg -y -ss 28 -i "$ADS" -frames:v 1 /tmp/zovaro-monthly.png -loglevel error
           tesseract /tmp/zovaro-annual.png stdout 2>/dev/null | tr '[:lower:]' '[:upper:]' > /tmp/zovaro-annual.txt
