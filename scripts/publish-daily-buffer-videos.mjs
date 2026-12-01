@@ -55,7 +55,7 @@ if(!release)release=await gh("/repos/"+owner+"/"+name+"/releases",{method:"POST"
 let fixedAdvertiserRelease=await gh("/repos/"+owner+"/"+name+"/releases/tags/zovaro-advertisers-fixed-v2").catch(()=>null);
 if(!fixedAdvertiserRelease){
   fixedAdvertiserRelease=await gh("/repos/"+owner+"/"+name+"/releases",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({
-    tag_name:"zovaro-advertisers-fixed-v1",
+    tag_name:"zovaro-advertisers-fixed-v2",
     name:"ZOVARO fixed advertiser subscription video v2",
     body:"Permanent approved advertiser creative: US$99/year (12 months paid once) and US$9.99/month. Reused unchanged for every daily publication."
   })});
