@@ -133,5 +133,18 @@ data.imagePreflight = {
   rejectedCount: rejected.length,
   rejected: rejected.slice(0, 100)
 };
+const HISTORY_PATH = "data/social-product-history.json";
+let historyRecords = [];
+try {
+  const parsedHistory = JSON.parse(await fs.readFile(HISTORY_PATH, "utf8"));
+  if (Array.isArray(parsedHistory)) historyRecords = parsedHistory;
+} catch {}
+const rotationDate = String(data.date || selectedCandidates[0]?.date || new Date().toISOString().slice(0, 10));
+const actualProductIds = approved.map(product => String(product.id || product.productId)).filter(Boolean);
+const historyIndex = historyRecords.findIndex(record => String(record.date || "") === rotationDate);
+if (historyIndex >= 0) historyRecords[historyIndex] = { ...historyRecords[historyIndex], productIds: actualProductIds };
+else historyRecords.push({ date: rotationDate, productIds: actualProductIds });
+await fs.writeFile(HISTORY_PATH, JSON.stringify(historyRecords, null, 2) + "\n", "utf8");
+
 await fs.writeFile(SELECTED_PATH, JSON.stringify(data, null, 2) + "\n", "utf8");
 console.log("IMAGE_PREFLIGHT_PASSED", approved.length, "official affiliate images cached locally. Video generation may start.");
