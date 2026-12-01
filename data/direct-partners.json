@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T20:41:29-05:00",
+  "updatedAt": "2026-11-30T20:02:23-05:00",
   "partners": [],
   "products": [],
   "notes": [
@@ -8653,7 +8653,7 @@
       "programType": "CJ Affiliate advertiser programme",
       "category": "Sports",
       "subcategory": "Running / sports footwear and apparel",
-      "networkStatus": "CJ transactional notice received 2026-11-29: advertiser account deactivated. No commissions accrue for traffic driven while deactivated; prior eligible transactions remain subject to CJ terms.",
+      "networkStatus": "CJ notice received 2026-11-30T16:11:49Z: Fit2Run reactivated after its 2026-11-29 deactivation. Reactivation does not verify that existing tracking links are valid or that current programme terms are unchanged.",
       "contactEvidence": {
         "source": "Gmail",
         "threadId": "1a2254a65e799aad",
@@ -8663,7 +8663,7 @@
         "subject": "Notice: Fit2Run (8030369) Program has been deactivated"
       },
       "integration": {
-        "affiliateLink": "Do not promote while advertiser is deactivated",
+        "affiliateLink": "Reactivation notice received; existing link validity not independently checked.",
         "productFeed": "not verified",
         "imagePermission": "not verified",
         "conversionReporting": "not verified",
@@ -8671,9 +8671,20 @@
         "productsPublished": 0,
         "clickTested": false,
         "attributionTested": false,
-        "effectivelyPromotable": false
+        "effectivelyPromotable": false,
+        "trackingLinkStatus": "Not verified after reactivation; no live click test."
       },
-      "nextAction": "Check CJ Invalid Links Generating Traffic report and stop using Fit2Run links while deactivated. Resume only after CJ confirms reactivation and current terms."
+      "nextAction": "Verify the current Fit2Run Advertiser Detail Page, programme terms and Invalid Links Generating Traffic report; test an authorised tracking link before resuming promotion.",
+      "reactivationEvidence": {
+        "source": "Gmail",
+        "threadId": "1a22d3a16c2ca2b3",
+        "messageId": "1a22d3a16c2ca2b3",
+        "sender": "noreply@cj.com",
+        "receivedAt": "2026-11-30T16:11:49Z",
+        "subject": "Notice: Fit2Run (8030369) Program has been reactivated"
+      },
+      "latestUpdateAt": "2026-11-30T16:11:49Z",
+      "latestUpdate": "CJ reactivation notice received after the 2026-11-29 deactivation. The programme is reactivated at network-account level, but link validity, current commission/cookie/territories and attribution remain unverified."
     }
   ],
   "cjAudit": {
