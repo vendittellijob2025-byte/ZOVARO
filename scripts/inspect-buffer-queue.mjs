@@ -27,10 +27,10 @@ const query='query { posts(first:100,input:{organizationId:"'+orgs[0].id+'",filt
 const mutationSchema=await gql('query { __type(name:"Mutation") { fields { name args { name type { kind name ofType { kind name ofType { kind name } } } } } } }',"Buffer mutation schema");
 const inputSchema=await gql('query { edit:__type(name:"EditPostInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } } delete:__type(name:"DeletePostInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } } create:__type(name:"CreatePostInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } } }',"Buffer post input schema");
 console.log("BUFFER POST INPUTS",JSON.stringify(inputSchema));
-const assetSchema=await gql('query { asset:__type(name:"AssetInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } metadata:__type(name:"PostInputMetaData") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } } }',"Buffer asset input schema");
-const editReturn=(mutationSchema?.__type?.fields||[]).find(field=>field.name==="editPost")?.type;
-console.log("BUFFER ASSET INPUTS",JSON.stringify(assetSchema));
-console.log("BUFFER EDIT RETURN",JSON.stringify(editReturn));
+const assetSchema=await gql('query { __type(name:"AssetInput") { kind name inputFields { name type { kind name } } } }',"Buffer asset input schema");
+const mutationReturnTypes=await gql('query { __type(name:"Mutation") { fields { name type { kind name } } } }',"Buffer mutation return types");
+console.log("BUFFER ASSET INPUT",JSON.stringify(assetSchema?.__type));
+console.log("BUFFER MUTATION RETURNS",JSON.stringify((mutationReturnTypes?.__type?.fields||[]).filter(field=>/^(editPost|createPost|deletePost)$/.test(field.name))));
 const postMutations=(mutationSchema?.__type?.fields||[])
   .filter(field=>/post/i.test(field.name))
   .map(field=>({name:field.name,args:field.args}));
