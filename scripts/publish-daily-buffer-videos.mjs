@@ -19,7 +19,7 @@ const slots=["08:00","12:00","17:00","21:00"];
 const dueAtFor=(time)=>new Date(targetDate+"T"+time+":00-05:00").toISOString();
 // Keep one release and its exact video URLs per local publishing day.
 // Same-day reruns reuse the already-uploaded videos and cannot duplicate posts.
-const tag="zovaro-social-"+day;
+const tag="zovaro-social-"+targetDate.replaceAll("-","");
 const shopPackage=JSON.parse(await fs.readFile("zovaro-shop-videos/captions.json","utf8"));
 const shopVideos=Array.isArray(shopPackage.videos)?shopPackage.videos:[];
 if(shopVideos.length!==3||new Set(shopVideos.map(item=>item.category)).size!==3) {
@@ -49,7 +49,7 @@ const channelIds=[tt.id,ig.id];
 const existingData=await gql('query { posts(first:100,input:{organizationId:"'+orgs[0].id+'",filter:{channelIds:'+JSON.stringify(channelIds)+'}}) { edges { node { id text dueAt channelId assets { ... on VideoAsset { source } } } } pageInfo { hasNextPage endCursor } } }',"existing scheduled posts");
 const existing=existingData?.posts?.edges?.map(e=>e.node)||[];
 let release=await gh("/repos/"+owner+"/"+name+"/releases/tags/"+tag).catch(()=>null);
-if(!release)release=await gh("/repos/"+owner+"/"+name+"/releases",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({tag_name:tag,name:"ZOVARO daily social videos "+day,body:"Daily generated ZOVARO social media videos. Public media links for Buffer."})});
+if(!release)release=await gh("/repos/"+owner+"/"+name+"/releases",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({tag_name:tag,name:"ZOVARO daily social videos "+targetDate,body:"Daily generated ZOVARO social media videos. Public media links for Buffer."})});
 // The advertiser creative is a permanent, versioned release asset. This
 // guarantees that every day's post uses the exact same approved video file.
 let fixedAdvertiserRelease=await gh("/repos/"+owner+"/"+name+"/releases/tags/zovaro-advertisers-fixed-v2").catch(()=>null);
