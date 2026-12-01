@@ -1,0 +1,26 @@
+name: ZOVARO - Read-only Buffer queue inspection
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "scripts/inspect-buffer-queue.mjs"
+      - ".github/workflows/inspect-buffer-queue.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  inspect-buffer:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Inspect today's ZOVARO Buffer slots without changing posts
+        env:
+          BUFFER_API_TOKEN: ${{ secrets.BUFFER_API_TOKEN }}
+        run: node scripts/inspect-buffer-queue.mjs
