@@ -2,16 +2,6 @@ name: ZOVARO - Generate 4 and publish 4 daily social videos
 
 on:
   workflow_dispatch:
-  push:
-    branches:
-      - main
-    paths:
-      - "scripts/create-category-videos.mjs"
-      - "scripts/select-product.mjs"
-      - "scripts/preflight-product-images.mjs"
-      - "scripts/split-selected-products.mjs"
-      - "scripts/create-tiktok-video.mjs"
-      - "scripts/publish-daily-buffer-videos.mjs"
   schedule:
     - cron: "0 11 * * *"
 
@@ -33,50 +23,36 @@ jobs:
         uses: actions/setup-node@v7
         with:
           node-version: 24
+      - name: Run the four-category Buffer plan contract tests
+        run: node scripts/test-daily-social-plan.mjs
       - name: Install FFmpeg
         run: |
           sudo apt-get update
           sudo apt-get install -y ffmpeg fonts-dejavu-core tesseract-ocr
-      - name: Generate three distinct SHOP product-category videos
+      - name: Generate one SHOP video from six validated products
         run: |
           set -euo pipefail
           node scripts/select-product.mjs
           node scripts/preflight-product-images.mjs
           node scripts/split-selected-products.mjs
           node scripts/create-promotion.mjs
-          mkdir -p zovaro-shop-videos
-          for i in 1 2 3; do
-            if [ "$i" -eq 1 ]; then OUTPUT="data/tiktok-video.mp4"; else OUTPUT="zovaro-shop-videos/tiktok-video-$i.mp4"; fi
-            SELECTED_PRODUCTS_PATH=".zovaro-shop-batches/products-$i.json" VIDEO_OUTPUT_PATH="$OUTPUT" node scripts/create-tiktok-video.mjs
-          done
-      - name: Generate the fixed ADVERTISERS subscription video
-        run: node scripts/create-category-videos.mjs zovaro-social-videos advertiser-only
-      - name: Verify three distinct SHOP videos and correct advertiser prices
+          SELECTED_PRODUCTS_PATH=".zovaro-shop-batches/products-1.json" VIDEO_OUTPUT_PATH="data/tiktok-video.mp4" node scripts/create-tiktok-video.mjs
+      - name: Generate one current JOBS video and one new LUXURY video
+        run: node scripts/create-category-videos.mjs zovaro-social-videos job-luxury-only
+      - name: Verify the three newly generated category videos
         run: |
           set -euo pipefail
-          SHOP1=data/tiktok-video.mp4
-          SHOP2=zovaro-shop-videos/tiktok-video-2.mp4
-          SHOP3=zovaro-shop-videos/tiktok-video-3.mp4
-          ADS=zovaro-social-videos/ZOVARO-ADVERTISERS-DAILY.mp4
-          for FILE in "$SHOP1" "$SHOP2" "$SHOP3" "$ADS"; do
+          for FILE in data/tiktok-video.mp4 zovaro-social-videos/ZOVARO-JOBS-DAILY.mp4 zovaro-social-videos/ZOVARO-LUXURY-DAILY.mp4; do
             test -s "$FILE"
             DURATION=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$FILE")
             awk -v d="$DURATION" 'BEGIN { if (d < 38 || d > 42) exit 1 }'
           done
-          CORE_HASHES=$(sha256sum "$SHOP1" "$SHOP2" "$SHOP3" | awk '{print $1}' | sort -u | wc -l)
-          test "$CORE_HASHES" -eq 3
-          node -e 'const p=require("./zovaro-shop-videos/captions.json"); const v=p.videos||[]; const c=[...new Set(v.map(x=>x.category))]; if(v.length!==3||c.length!==3) throw new Error("Expected exactly three distinct SHOP categories"); console.log("Verified SHOP categories:",c.join(", "));'
-          ffmpeg -y -ss 16 -i "$ADS" -frames:v 1 /tmp/zovaro-annual.png -loglevel error
-          ffmpeg -y -ss 28 -i "$ADS" -frames:v 1 /tmp/zovaro-monthly.png -loglevel error
-          tesseract /tmp/zovaro-annual.png stdout 2>/dev/null | tr '[:lower:]' '[:upper:]' > /tmp/zovaro-annual.txt
-          tesseract /tmp/zovaro-monthly.png stdout 2>/dev/null | tr '[:lower:]' '[:upper:]' > /tmp/zovaro-monthly.txt
-          grep -Eq '99.*YEAR|YEAR.*99' /tmp/zovaro-annual.txt
-          grep -Eq '9[.,]99.*MONTH|MONTH.*9[.,]99' /tmp/zovaro-monthly.txt
-      - name: Publish exactly eight posts to Buffer
+          node -e 'const shop=require("./zovaro-shop-videos/captions.json").videos||[]; const categories=require("./zovaro-social-videos/captions.json").videos||[]; if(shop.length!==1||new Set(shop.map(x=>x.category)).size!==1) throw new Error("Expected one SHOP category video"); if(categories.length!==2||!categories.some(x=>x.file==="ZOVARO-JOBS-DAILY.mp4")||!categories.some(x=>x.file==="ZOVARO-LUXURY-DAILY.mp4")) throw new Error("Expected exactly one JOBS and one LUXURY video"); console.log("Verified exactly one SHOP, one JOBS and one LUXURY asset.");'
+      - name: Publish exactly eight posts to Buffer without replacing existing posts
         env:
-          BUFFER_API_TOKEN: ${{ secrets.BUFFER_API_TOKEN }}
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          GITHUB_REPOSITORY: ${{ github.repository }}
+          BUFFER_API_TOKEN: \${{ secrets.BUFFER_API_TOKEN }}
+          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: \${{ github.repository }}
         run: node scripts/publish-daily-buffer-videos.mjs
       - name: Save successful SHOP product rotation history
         run: |
@@ -86,10 +62,18 @@ jobs:
           if ! git diff --cached --quiet; then
             git commit -m "chore: record daily ZOVARO product rotation"
             HISTORY_COMMIT="$(git rev-parse HEAD)"
-            # Other scheduled ZOVARO workflows may update catalog artifacts
-            # concurrently. Rebase only the history commit onto the newest main.
             git fetch origin main
             git reset --hard origin/main
-            git cherry-pick "$HISTORY_COMMIT"
-            git push origin main
+            if git cherry-pick "$HISTORY_COMMIT"; then
+              git push origin main
+            else
+              if git diff --quiet origin/main "$HISTORY_COMMIT" -- data/social-product-history.json; then
+                git cherry-pick --skip
+                echo "The same product history was already committed by a concurrent run."
+              else
+                git cherry-pick --abort || true
+                echo "::error::Product history conflicts with newer main data; remote history was preserved."
+                exit 1
+              fi
+            fi
           fi
