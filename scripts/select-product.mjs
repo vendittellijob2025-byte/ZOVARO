@@ -3,7 +3,9 @@ import fs from "node:fs/promises";
 const CATALOG_PATH = "data/catalog.json";
 const SELECTED_PATH = "data/selected-product.json";
 const SELECTED_PRODUCTS_PATH = "data/selected-products.json";
-const DAILY_PRODUCT_TARGET = 24;
+const DAILY_PRODUCT_TARGET = 18;
+const PRODUCTS_PER_VIDEO = 6;
+const DAILY_SHOP_VIDEO_COUNT = 3;
 
 const catalogText =
   await fs.readFile(
@@ -201,202 +203,73 @@ const regularProducts =
 
 
 /* =========================================================
-   ADVERTISER GROUPS
+   THREE DISTINCT PRODUCT-CATEGORY BATCHES
+   Six products per category video. Prefer unique advertisers
+   within each batch and rotate categories deterministically.
    ========================================================= */
 
-const advertisers =
-  new Map();
-
-
-for (
-  const product of validProducts
-) {
-
-  const advertiser =
-    String(
-      product.advertiserId ||
-      product.advertiserName ||
-      "unknown"
-    );
-
-
-  if (
-    !advertisers.has(
-      advertiser
-    )
-  ) {
-
-    advertisers.set(
-      advertiser,
-      []
-    );
-
-  }
-
-
-  advertisers
-    .get(advertiser)
-    .push(product);
-
+const categoryPools = new Map();
+for (const product of validProducts) {
+  const category = String(product.englishCategory || product.category || "").trim();
+  if (!category || /^(other|featured|uncategorized)$/i.test(category)) continue;
+  if (!categoryPools.has(category)) categoryPools.set(category, []);
+  categoryPools.get(category).push(product);
 }
 
+const eligibleCategories = [...categoryPools.entries()]
+  .filter(([, items]) => items.length >= PRODUCTS_PER_VIDEO)
+  .sort((a, b) => b[1].length - a[1].length || a[0].localeCompare(b[0]));
 
-/* =========================================================
-   SELECT ONE PRODUCT PER ADVERTISER
-   PRIORITIZING DISCOUNTS
-   ========================================================= */
-
-const selectedProducts = [];
-
-const usedProductIds =
-  new Set();
-
-
-for (
-  const [
-    advertiser,
-    advertiserProducts
-  ]
-  of advertisers
-) {
-
-  const discounted =
-    shuffle(
-      advertiserProducts.filter(
-        hasDiscount
-      )
-    );
-
-
-  const regular =
-    shuffle(
-      advertiserProducts.filter(
-        product =>
-          !hasDiscount(product)
-      )
-    );
-
-
-  const candidate =
-    discounted[0] ||
-    regular[0];
-
-
-  if (!candidate) {
-    continue;
-  }
-
-
-  selectedProducts.push(
-    candidate
-  );
-
-  usedProductIds.add(
-    String(candidate.id)
-  );
-
-
-  if (
-    selectedProducts.length >= DAILY_PRODUCT_TARGET
-  ) {
-    break;
-  }
-
-}
-
-
-/* =========================================================
-   FILL REMAINING POSITIONS
-   PRIORITY:
-   1. DISCOUNTED PRODUCTS
-   2. REGULAR PRODUCTS
-   ========================================================= */
-
-const remainingDiscounted =
-  discountedProducts.filter(
-    product =>
-      !usedProductIds.has(
-        String(product.id)
-      )
-  );
-
-
-for (
-  const product
-  of remainingDiscounted
-) {
-
-  if (
-    selectedProducts.length >= DAILY_PRODUCT_TARGET
-  ) {
-    break;
-  }
-
-
-  selectedProducts.push(
-    product
-  );
-
-  usedProductIds.add(
-    String(product.id)
-  );
-
-}
-
-
-/* =========================================================
-   FILL WITH REGULAR PRODUCTS IF NECESSARY
-   ========================================================= */
-
-if (
-  selectedProducts.length < DAILY_PRODUCT_TARGET
-) {
-
-  for (
-    const product
-    of regularProducts
-  ) {
-
-    if (
-      selectedProducts.length >= DAILY_PRODUCT_TARGET
-    ) {
-      break;
-    }
-
-
-    if (
-      usedProductIds.has(
-        String(product.id)
-      )
-    ) {
-      continue;
-    }
-
-
-    selectedProducts.push(
-      product
-    );
-
-    usedProductIds.add(
-      String(product.id)
-    );
-
-  }
-
-}
-
-
-if (
-  !selectedProducts.length
-) {
-
+if (eligibleCategories.length < DAILY_SHOP_VIDEO_COUNT) {
   throw new Error(
-    "Unable to select products for promotion."
+    "Three distinct SHOP category videos require at least three categories with six eligible products each; found " +
+    eligibleCategories.length + " eligible categories."
   );
-
 }
 
+const selectedCategories = shuffle(eligibleCategories.map(([category]) => category))
+  .slice(0, DAILY_SHOP_VIDEO_COUNT);
+const selectedProducts = [];
+const usedProductIds = new Set();
 
+for (const category of selectedCategories) {
+  const pool = categoryPools.get(category);
+  const discounted = shuffle(pool.filter(hasDiscount));
+  const regular = shuffle(pool.filter(product => !hasDiscount(product)));
+  const ordered = [...discounted, ...regular];
+  const batch = [];
+  const advertisersInBatch = new Set();
+
+  // First pass: maximize advertiser diversity inside this category video.
+  for (const product of ordered) {
+    if (batch.length >= PRODUCTS_PER_VIDEO) break;
+    const id = String(product.id);
+    const advertiser = String(product.advertiserId || product.advertiserName || "unknown");
+    if (usedProductIds.has(id) || advertisersInBatch.has(advertiser)) continue;
+    batch.push(product);
+    usedProductIds.add(id);
+    advertisersInBatch.add(advertiser);
+  }
+
+  // If a category has fewer than six distinct advertisers, fill with
+  // additional unique products from that same category.
+  for (const product of ordered) {
+    if (batch.length >= PRODUCTS_PER_VIDEO) break;
+    const id = String(product.id);
+    if (usedProductIds.has(id)) continue;
+    batch.push(product);
+    usedProductIds.add(id);
+  }
+
+  if (batch.length !== PRODUCTS_PER_VIDEO) {
+    throw new Error("Category " + category + " could not supply six unique products.");
+  }
+  selectedProducts.push(...batch);
+}
+
+if (selectedProducts.length !== DAILY_PRODUCT_TARGET) {
+  throw new Error("Expected exactly " + DAILY_PRODUCT_TARGET + " products across three SHOP categories.");
+}
 /* =========================================================
    ENGLISH CONTENT
    ========================================================= */
@@ -574,11 +447,14 @@ console.log(
 );
 
 console.log(
-  `Selected ${selectedData.length} products for the daily TikTok video.`
+  `Selected ${selectedData.length} products for three distinct SHOP category videos.`
 );
 
 console.log(
   `Different advertisers used: ${advertiserCount}`
+);
+console.log(
+  `SHOP video categories: ${selectedCategories.join(" | ")}`
 );
 
 
