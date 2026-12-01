@@ -360,7 +360,7 @@
       if (!response.ok) throw new Error("Curated job directory HTTP " + response.status);
       const source = await response.json();
       (Array.isArray(source) ? source : source.jobs || [])
-        .filter(item => item && item.status === "open" && /^https:\/\//i.test(item.applicationUrl || ""))
+        .filter(item => item && item.status === "open" && Number.isFinite(Date.parse(item.lastVerifiedAt || item.verifiedAt || "")) && Date.now() - Date.parse(item.lastVerifiedAt || item.verifiedAt) <= 7 * 86400000 && /^https:\/\//i.test(item.applicationUrl || ""))
         .forEach(item => {
           const key = keyFor(item);
           if (!seen.has(key)) {
@@ -378,7 +378,7 @@
       if (response.ok) {
         const feed = await response.json();
         (Array.isArray(feed.jobs) ? feed.jobs : [])
-          .filter(item => item && item.status === "open" && item.sourceType === "external-job-board" && /^https:\/\//i.test(item.applicationUrl || ""))
+          .filter(item => item && item.status === "open" && Number.isFinite(Date.parse(item.lastVerifiedAt || "")) && Date.now() - Date.parse(item.lastVerifiedAt) <= 72 * 60 * 60 * 1000 && item.sourceType === "external-job-board" && /^https:\/\//i.test(item.applicationUrl || ""))
           .forEach(item => {
             const key = keyFor(item);
             if (!seen.has(key)) { seen.add(key); jobItems.push(item); }
@@ -669,7 +669,7 @@
       if (!response.ok) throw new Error("Curated job directory unavailable.");
       const source = await response.json();
       const curated = (Array.isArray(source) ? source : source.jobs || [])
-        .filter(item => item.status === "open")
+        .filter(item => item.status === "open" && Number.isFinite(Date.parse(item.lastVerifiedAt || item.verifiedAt || "")) && Date.now() - Date.parse(item.lastVerifiedAt || item.verifiedAt) <= 7 * 86400000)
         .map(item => ({
           ...item,
           approvedAt: item.verifiedAt || null,
