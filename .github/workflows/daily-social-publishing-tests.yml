@@ -1,0 +1,37 @@
+name: ZOVARO - Test daily social publishing plan
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "scripts/select-product.mjs"
+      - "scripts/split-selected-products.mjs"
+      - "scripts/create-tiktok-video.mjs"
+      - "scripts/create-category-videos.mjs"
+      - "scripts/publish-daily-buffer-videos.mjs"
+      - "scripts/test-daily-social-plan.mjs"
+      - ".github/workflows/daily-social-publishing.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-daily-social-plan:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Check daily social script syntax
+        run: |
+          node --check scripts/select-product.mjs
+          node --check scripts/split-selected-products.mjs
+          node --check scripts/create-tiktok-video.mjs
+          node --check scripts/create-category-videos.mjs
+          node --check scripts/publish-daily-buffer-videos.mjs
+          node --check scripts/test-daily-social-plan.mjs
+      - name: Verify daily creative mix, price and Buffer schedule
+        run: node scripts/test-daily-social-plan.mjs
