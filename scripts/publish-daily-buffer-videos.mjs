@@ -135,6 +135,17 @@ async function readPosts() {
 }
 
 const existing = await readPosts();
+
+// The approved advertiser video is immutable. Check it before creating a daily
+// release so a missing fixed asset cannot leave an orphan release behind.
+const fixedAdvertiserRelease = await gh("/repos/" + owner + "/" + name + "/releases/tags/zovaro-advertisers-fixed-v2").catch(() => null);
+if (!fixedAdvertiserRelease) throw new Error("Permanent approved advertiser release is missing; refusing to regenerate or replace it.");
+const fixedAssets = await gh("/repos/" + owner + "/" + name + "/releases/" + fixedAdvertiserRelease.id + "/assets");
+const fixedAdvertiserAsset = (fixedAssets || []).find(asset => asset.name === "ZOVARO-ADVERTISERS-FIXED.mp4");
+if (!fixedAdvertiserAsset?.browser_download_url || Number(fixedAdvertiserAsset.size || 0) < 100000) {
+  throw new Error("Permanent approved advertiser video asset is missing or invalid; no replacement will be created.");
+}
+
 const releaseTag = "zovaro-social-" + targetDate.replaceAll("-", "");
 let release = await gh("/repos/" + owner + "/" + name + "/releases/tags/" + releaseTag).catch(() => null);
 if (!release) {
@@ -148,17 +159,6 @@ if (!release) {
     })
   });
 }
-
-// The approved advertiser video is immutable. If its permanent release asset is
-// missing, stop instead of creating, replacing or uploading a new advertiser video.
-const fixedAdvertiserRelease = await gh("/repos/" + owner + "/" + name + "/releases/tags/zovaro-advertisers-fixed-v2").catch(() => null);
-if (!fixedAdvertiserRelease) throw new Error("Permanent approved advertiser release is missing; refusing to regenerate or replace it.");
-const fixedAssets = await gh("/repos/" + owner + "/" + name + "/releases/" + fixedAdvertiserRelease.id + "/assets");
-const fixedAdvertiserAsset = (fixedAssets || []).find(asset => asset.name === "ZOVARO-ADVERTISERS-FIXED.mp4");
-if (!fixedAdvertiserAsset?.browser_download_url || Number(fixedAdvertiserAsset.size || 0) < 100000) {
-  throw new Error("Permanent approved advertiser video asset is missing or invalid; no replacement will be created.");
-}
-
 const dailyAssets = await gh("/repos/" + owner + "/" + name + "/releases/" + release.id + "/assets");
 const media = [];
 for (let i = 0; i < videos.length; i++) {
