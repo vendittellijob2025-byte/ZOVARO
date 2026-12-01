@@ -3005,8 +3005,8 @@ document
     <li>One advertising banner on the ZOVARO website.</li>
   </ul>
   <div class="zv-ad-plans" aria-label="Advertising prices">
+    <div class="zv-ad-plan"><strong>US$99.00</strong><span>12 months · paid once · annual plan</span></div>
     <div class="zv-ad-plan"><strong>US$9.99</strong><span>Per month · monthly plan</span></div>
-    <div class="zv-ad-plan"><strong>US$99.00</strong><span>12 months · paid once</span></div>
   </div>
   <form class="zv-ad-form" id="zvAdvertiserForm">
     <label>Business / contact name<input name="business" required maxlength="140" autocomplete="organization"></label>
@@ -3014,26 +3014,53 @@ document
     <label>Country<input name="country" required maxlength="80" autocomplete="country-name"></label>
     <label>Website or social profile<input name="website" type="url" maxlength="240" placeholder="https://"></label>
     <label>What do you want to promote?<select name="category" required><option value="">Select a category</option><option>Products / online shop</option><option>Services / professionals</option><option>Restaurant / food delivery</option><option>Business / local activity</option><option>Property / rentals / sales</option><option>Vehicles / luxury / charter</option><option>Jobs / recruitment</option><option>Other</option></select></label>
-    <label>Preferred plan<select name="plan" required><option value="US$9.99 per month">US$9.99 per month</option><option value="US$99 for 12 months, paid once">US$99 for 12 months · paid once</option></select></label>
+    <label>Preferred plan<select name="plan" required><option value="">Select a plan</option><option value="US$99 for 12 months, paid once">US$99 for 12 months · paid once</option><option value="US$9.99 per month">US$9.99 per month</option></select></label>
     <label class="zv-ad-wide">Describe what you want to advertise<textarea name="description" required maxlength="1800" placeholder="Describe your business, products or services, target countries and campaign goals."></textarea></label>
+    <div class="zv-ad-honeypot" aria-hidden="true"><input name="companyWebsite" tabindex="-1" autocomplete="off"></div>
+    <label class="zv-ad-consent zv-ad-wide"><input type="checkbox" name="consent" value="true" required><span>I agree that ZOVARO may contact me about this advertising request. See the <a href="/privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span></label>
     <button class="zv-ad-submit zv-ad-wide" type="submit">REQUEST ADVERTISING SERVICE</button>
   </form>
-  <p class="zv-ad-foot">Submitting this request does not activate a paid campaign or charge you. It opens an email addressed to ZOVARO for review and confirmation. ZOVARO is an advertising and discovery intermediary; third-party sellers remain responsible for their products, orders and customer service.</p>
+  <p class="zv-ad-foot">Submitting this request does not activate a paid campaign or charge you. Your details are stored privately for review and response. Campaign activation and payment are confirmed separately. ZOVARO is an advertising and discovery intermediary; third-party sellers remain responsible for their products, orders and customer service.</p>
   <p class="zv-ad-foot" id="zvAdStatus" role="status" aria-live="polite"></p>
 </section>
+<style>
+.zv-ad-honeypot{position:absolute!important;left:-10000px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important}
+.zv-ad-consent{display:flex!important;align-items:flex-start;gap:10px;line-height:1.5}
+.zv-ad-consent input{width:auto!important;flex:0 0 auto;margin:2px 0 0!important}
+.zv-ad-consent a{color:#7fdfff}
+.zv-ad-submit:disabled{opacity:.65;cursor:wait}
+</style>
 <script>
 (function(){
   const form=document.getElementById("zvAdvertiserForm");
   if(!form)return;
-  form.addEventListener("submit",event=>{
+  const status=document.getElementById("zvAdStatus");
+  const submit=form.querySelector('button[type="submit"]');
+  form.addEventListener("submit",async event=>{
     event.preventDefault();
-    const data=new FormData(form);
-    const fields=[["Business / contact","business"],["Email","email"],["Country","country"],["Website / social","website"],["Category","category"],["Plan","plan"],["Description","description"]];
-    const body=fields.map(([label,key])=>label+": "+(data.get(key)||"—")).join("\\n\\n");
-    const subject="ZOVARO Worldwide - Advertising service request";
-    const url="mailto:vendittellijob2025@gmail.com?subject="+encodeURIComponent(subject)+"&body="+encodeURIComponent(body);
-    document.getElementById("zvAdStatus").textContent="Your email app will open with the request ready to send. The request is not submitted until you press Send.";
-    window.location.href=url;
+    if(!form.reportValidity())return;
+    submit.disabled=true;
+    submit.textContent="SENDING REQUEST…";
+    status.textContent="";
+    const values=Object.fromEntries(new FormData(form).entries());
+    values.consent=values.consent==="true";
+    try{
+      const response=await fetch("/api/advertiser-lead",{
+        method:"POST",
+        headers:{"Content-Type":"application/json"},
+        credentials:"same-origin",
+        body:JSON.stringify(values)
+      });
+      const result=await response.json().catch(()=>({}));
+      if(!response.ok)throw new Error(result.error||"The request could not be submitted.");
+      form.reset();
+      status.textContent=(result.message||"Your request has been received.")+(result.request_id?" Reference: "+result.request_id:"");
+    }catch(error){
+      status.textContent=error.message||"Unable to submit the request. Please try again.";
+    }finally{
+      submit.disabled=false;
+      submit.textContent="REQUEST ADVERTISING SERVICE";
+    }
   });
 })();
 </script>
