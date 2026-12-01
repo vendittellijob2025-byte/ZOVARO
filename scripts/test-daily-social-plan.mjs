@@ -57,6 +57,10 @@ assert.match(publisher, /US\$99/);
 assert.match(publisher, /vendittellijob2025@gmail\.com/);
 assert.match(publisher, /scheduled !== 8 \|\| results\.length !== 8/);
 
+assert.match(workflow, /BUFFER_API_TOKEN:\s*\$\{\{\s*secrets\.BUFFER_API_TOKEN\s*\}\}/, "Buffer token must be interpolated from GitHub Secrets");
+assert.match(workflow, /GITHUB_TOKEN:\s*\$\{\{\s*secrets\.GITHUB_TOKEN\s*\}\}/, "GitHub token must be interpolated from GitHub Secrets");
+assert.match(workflow, /GITHUB_REPOSITORY:\s*\$\{\{\s*github\.repository\s*\}\}/, "Repository name must be interpolated from the GitHub context");
+assert.doesNotMatch(workflow, /\\\$\{\{/, "GitHub expressions must not have a leading backslash");
 assert.match(workflow, /cron: "0 11 \* \* \*"/);
 assert.match(workflow, /job-luxury-only/);
 assert.match(workflow, /Publish exactly eight posts to Buffer without replacing existing posts/);
