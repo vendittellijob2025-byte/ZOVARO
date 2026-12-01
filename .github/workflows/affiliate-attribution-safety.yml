@@ -12,6 +12,8 @@ on:
       - "lib/cj-d1.js"
       - "scripts/test-affiliate-attribution-safety.mjs"
       - "scripts/test-cj-tracking-hosts.mjs"
+      - "scripts/test-lead-sales-tracking-doc.mjs"
+      - "LEAD-SALES-TRACKING.md"
       - ".github/workflows/affiliate-attribution-safety.yml"
   pull_request:
     branches: [main]
@@ -53,7 +55,10 @@ jobs:
           node --check api/partner-postback.js
           node --check api/lead-admin-events.js
           node --check lib/cj-d1.js
+          node --check scripts/test-lead-sales-tracking-doc.mjs
       - name: Verify CJ host allowlists
         run: node scripts/test-cj-tracking-hosts.mjs
       - name: Verify end-to-end attribution safeguards
         run: node scripts/test-affiliate-attribution-safety.mjs
+      - name: Verify tracking documentation matches runtime behavior
+        run: node scripts/test-lead-sales-tracking-doc.mjs
