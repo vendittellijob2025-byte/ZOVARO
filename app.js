@@ -77,23 +77,37 @@ async function getUsdRate(currency) {
   if (!code || code === "USD") return 1;
   if (zovaroFxRates.has(code)) return zovaroFxRates.get(code);
   let rate = null;
+  const now = Date.now();
+  const maxFrankfurterAgeMs = 7 * 24 * 60 * 60 * 1000;
+  const maxExchangeApiAgeMs = 72 * 60 * 60 * 1000;
+
+  // Frankfurter returns ECB reference rates. Accept them only when the
+  // response date is recent; an HTTP 200 alone does not prove freshness.
   try {
     const response = await fetch("https://api.frankfurter.dev/v2/rate/" + encodeURIComponent(code.toLowerCase()) + "/usd");
     if (response.ok) {
       const data = await response.json();
+      const rateDate = Date.parse(String(data.date || "") + "T00:00:00Z");
       const value = Number(data.rate);
-      if (Number.isFinite(value) && value > 0) rate = value;
+      const age = now - rateDate;
+      if (Number.isFinite(rateDate) && age >= 0 && age <= maxFrankfurterAgeMs &&
+          Number.isFinite(value) && value > 0) rate = value;
     }
   } catch (_) {}
-  // Frankfurter covers ECB reference currencies; use the free open.er-api
-  // endpoint for additional currencies such as COP when needed.
+
+  // Use the free daily-updated source for currencies not covered by ECB,
+  // or whenever Frankfurter's published reference date is stale.
   if (!rate) {
     try {
       const response = await fetch("https://open.er-api.com/v6/latest/" + encodeURIComponent(code));
       if (response.ok) {
         const data = await response.json();
+        const updatedAt = Number(data?.time_last_update_unix) * 1000;
+        const age = now - updatedAt;
         const value = Number(data?.rates?.USD);
-        if (data?.result === "success" && Number.isFinite(value) && value > 0) rate = value;
+        if (data?.result === "success" && Number.isFinite(updatedAt) &&
+            age >= 0 && age <= maxExchangeApiAgeMs &&
+            Number.isFinite(value) && value > 0) rate = value;
       }
     } catch (_) {}
   }
