@@ -61,7 +61,7 @@ if(!fixedAdvertiserRelease){
   })});
 }
 const fixedAssets=await gh("/repos/"+owner+"/"+name+"/releases/"+fixedAdvertiserRelease.id+"/assets");
-let fixedAdvertiserAsset=(fixedAssets||[]).find(asset=>asset.name==="ZOVARO-ADVERTISERS-FIXED-V2.mp4");
+let fixedAdvertiserAsset=(fixedAssets||[]).find(asset=>asset.name==="ZOVARO-ADVERTISERS-FIXED.mp4");
 const dailyAssets=await gh("/repos/"+owner+"/"+name+"/releases/"+release.id+"/assets");
 const media=[];
 for(let i=0;i<videos.length;i++){
@@ -114,14 +114,31 @@ for(const channel of [tt,ig]){
       continue;
     }
     const occupied=existing.find(p=>p.channelId===channel.id&&p.dueAt===dueAt);
+    const instagramMetadata=channel.service.toLowerCase()==="instagram"?",metadata:{instagram:{type:reel,shouldShareToFeed:true}}":"";
     if(occupied){
-      failures++;
-      console.error("SLOT CONFLICT — NOT OVERWRITING",channel.name,label,occupied.id,dueAt);
-      results.push({channel:channel.name,label,status:"slot_conflict",id:occupied.id,dueAt});
+      const ownedByZovaro=String(occupied.text||"").includes("ZOVARO")&&
+        (occupied.assets||[]).some(asset=>String(asset.source||"").startsWith("https://github.com/"+owner+"/"+name+"/releases/"));
+      if(!ownedByZovaro){
+        failures++;
+        console.error("SLOT CONFLICT — NON-ZOVARO POST PROTECTED",channel.name,label,occupied.id,dueAt);
+        results.push({channel:channel.name,label,status:"slot_conflict",id:occupied.id,dueAt});
+        continue;
+      }
+      const editQuery="mutation { editPost(input:{id:"+JSON.stringify(occupied.id)+",text:"+JSON.stringify(text)+",dueAt:"+JSON.stringify(dueAt)+",schedulingType:automatic,mode:customScheduled,assets:[{video:{url:"+JSON.stringify(media[i].url)+",metadata:{thumbnailOffset:2000}}}]"+instagramMetadata+"}) { ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }";
+      try{
+        const d=await gql(editQuery,"update existing ZOVARO post "+label+" "+channel.name);
+        const result=d?.editPost;
+        if(!result?.post?.id)throw new Error(result?.message||JSON.stringify(result));
+        console.log("UPDATED OWNED ZOVARO POST",channel.name,label,result.post.id,result.post.dueAt);
+        results.push({channel:channel.name,label,status:"updated",id:result.post.id,dueAt:result.post.dueAt});
+      }catch(error){
+        failures++;
+        console.error("NOT UPDATED",channel.name,label,error.message);
+        results.push({channel:channel.name,label,status:"not_updated",id:occupied.id,error:error.message});
+      }
       continue;
     }
 
-    const instagramMetadata=channel.service.toLowerCase()==="instagram"?",metadata:{instagram:{type:reel,shouldShareToFeed:true}}":"";
     const query="mutation { createPost(input:{text:"+JSON.stringify(text)+",channelId:"+JSON.stringify(channel.id)+",schedulingType:automatic,mode:customScheduled,dueAt:"+JSON.stringify(dueAt)+instagramMetadata+",assets:[{video:{url:"+JSON.stringify(media[i].url)+",metadata:{thumbnailOffset:2000}}}]}) { ... on PostActionSuccess { post { id dueAt } } ... on MutationError { message } } }";
     try{
       const d=await gql(query,"schedule "+label+" "+channel.name);
@@ -138,7 +155,7 @@ for(const channel of [tt,ig]){
 }
 console.log(JSON.stringify({localDate:day,targetDate,timezone:"America/Bogota",slots,release:release.html_url,results},null,2));
 if(failures)process.exitCode=1;
-const scheduled=results.filter(x=>x.status==="scheduled"||x.status==="already_scheduled").length;
+const scheduled=results.filter(x=>x.status==="scheduled"||x.status==="already_scheduled"||x.status==="updated").length;
 console.log(JSON.stringify({
   targetDate, timezone:"America/Bogota", channels:[tt.name,ig.name],
   scheduled, failed:failures,
