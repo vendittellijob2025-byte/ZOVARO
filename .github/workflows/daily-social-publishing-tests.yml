@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - "scripts/select-product.mjs"
+      - "scripts/preflight-product-images.mjs"
       - "scripts/split-selected-products.mjs"
       - "scripts/create-tiktok-video.mjs"
       - "scripts/create-category-videos.mjs"
