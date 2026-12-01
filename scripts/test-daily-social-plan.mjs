@@ -25,7 +25,7 @@ assert.match(publisher, /shopVideos\.length!==3/);
 assert.match(publisher, /new Set\(shopVideos\.map\(item=>item\.category\)\)\.size!==3/);
 assert.match(publisher, /zovaro-advertisers-fixed-v2/);
 assert.match(publisher, /tag_name:"zovaro-advertisers-fixed-v2"/);
-assert.match(publisher, /ZOVARO-ADVERTISERS-FIXED-V2\\.mp4/);
+assert.match(publisher, /ZOVARO-ADVERTISERS-FIXED-V2\.mp4/);
 assert.match(publisher, /US\$99\/year.*US\$9\.99\/month/);
 assert.match(publisher, /scheduled !== 8 \|\| results\.length !== 8/);
 assert.match(workflow, /Generate three distinct SHOP product-category videos/);
