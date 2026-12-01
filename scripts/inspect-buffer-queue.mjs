@@ -25,6 +25,8 @@ if(!tt||!ig)throw new Error("Expected ZOVARO TikTok and Instagram channels were 
 const channelIds=[tt.id,ig.id];
 const query='query { posts(first:100,input:{organizationId:"'+orgs[0].id+'",filter:{channelIds:'+JSON.stringify(channelIds)+'}}) { edges { node { id text dueAt channelId assets { ... on VideoAsset { source } } } } pageInfo { hasNextPage endCursor } } }';
 const mutationSchema=await gql('query { __type(name:"Mutation") { fields { name args { name type { kind name ofType { kind name ofType { kind name } } } } } } }',"Buffer mutation schema");
+const inputSchema=await gql('query { edit:__type(name:"EditPostInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } } delete:__type(name:"DeletePostInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } } create:__type(name:"CreatePostInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } } }',"Buffer post input schema");
+console.log("BUFFER POST INPUTS",JSON.stringify(inputSchema));
 const postMutations=(mutationSchema?.__type?.fields||[])
   .filter(field=>/post/i.test(field.name))
   .map(field=>({name:field.name,args:field.args}));
