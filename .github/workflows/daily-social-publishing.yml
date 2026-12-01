@@ -8,6 +8,7 @@ on:
     paths:
       - "scripts/create-category-videos.mjs"
       - "scripts/select-product.mjs"
+      - "scripts/preflight-product-images.mjs"
       - "scripts/split-selected-products.mjs"
       - "scripts/create-tiktok-video.mjs"
       - "scripts/publish-daily-buffer-videos.mjs"
