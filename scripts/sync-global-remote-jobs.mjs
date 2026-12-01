@@ -150,7 +150,7 @@ function jobCategory(title, industryValues = [], tagValues = []) {
     [/environment|sustainability|climate|conservation|environmental/,"Environment & Sustainability"],
     [/sports|fitness|athletic|coach|recreation|personal trainer/,"Sports & Recreation"],
     [/travel|tourism|hotel|hospitality|tour guide|reservation|travel agent/,"Travel & Tourism"],
-    [/government|public sector|civil service|municipal|policy officer/,"Public Sector & Government"],
+    [/government|public sector|civil service|municipal|policy officer/,"Public Services & Government"],
     [/construction|carpenter|plumber|electrician|welder|mason|site manager/,"Construction & Skilled Trades"],
     [/manufacturing|production|factory|assembly|quality control/,"Manufacturing & Production"],
     [/logistics|supply chain|warehouse|delivery|fleet|transport|dispatcher/,"Transport & Logistics"],
