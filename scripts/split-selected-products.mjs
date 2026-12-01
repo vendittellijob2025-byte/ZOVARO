@@ -24,10 +24,12 @@ for (let index=0; index<BATCH_COUNT; index++) {
   await fs.writeFile(".zovaro-shop-batches/products-"+(index+1)+".json",JSON.stringify({products:batch},null,2)+"\n","utf8");
   const titles=batch.map(product=>product.englishTitle||product.title||"Product discovery").slice(0,3);
   const hashtag=category.replace(/[^a-zA-Z0-9]+/g,"").slice(0,28)||"Shopping";
+  const caption="ZOVARO "+category+" finds. Shop partner offers: https://zovaro.vercel.app/ #ZOVARO #"+hashtag;
+  if(caption.length>150) throw new Error("SHOP caption exceeds TikTok 150-character limit for "+category);
   captions.push({
     video:"tiktok-video-"+(index+1)+".mp4",
     category,
-    caption:"Discover "+category+" products on ZOVARO: "+titles.join(" | ")+". Explore more partner offers at https://zovaro.vercel.app/ #ZOVARO #Shopping #"+hashtag,
+    caption,
     products:batch.map(product=>({title:product.englishTitle||product.title||"Product",advertiser:product.advertiserName||product.advertiser||"Retailer"}))
   });
   console.log("Prepared SHOP category video "+(index+1)+" ("+category+"): "+batch.length+" unique products.");
