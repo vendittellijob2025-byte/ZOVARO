@@ -19,7 +19,8 @@ await fs.mkdir(OUTPUT, { recursive: true });
 const temp = path.join(OUTPUT, ".temp");
 await fs.mkdir(temp, { recursive: true });
 
-const day = Math.floor(Date.now() / 86400000);
+const localDate = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Bogota", year: "numeric", month: "2-digit", day: "2-digit" }).format(new Date());
+const day = Math.floor(Date.parse(localDate + "T00:00:00-05:00") / 86400000);
 const eligibleJobs = jobs.filter(job => {
   const verifiedTime = new Date(job.lastVerifiedAt || job.verifiedAt).getTime();
   const applicationUrl = String(job.applicationUrl || "");
