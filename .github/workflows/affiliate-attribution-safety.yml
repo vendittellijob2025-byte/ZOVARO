@@ -12,6 +12,12 @@ on:
       - "lib/cj-d1.js"
       - "scripts/test-affiliate-attribution-safety.mjs"
       - "scripts/test-cj-tracking-hosts.mjs"
+      - "scripts/test-vercel-hobby-function-budget.mjs"
+      - ".vercelignore"
+      - "api/**"
+      - "index.html"
+      - "marketplace.js"
+      - "lead-sales-dashboard.html"
       - ".github/workflows/affiliate-attribution-safety.yml"
   pull_request:
     branches: [main]
@@ -53,7 +59,10 @@ jobs:
           node --check api/partner-postback.js
           node --check api/lead-admin-events.js
           node --check lib/cj-d1.js
+          node --check scripts/test-vercel-hobby-function-budget.mjs
       - name: Verify CJ host allowlists
         run: node scripts/test-cj-tracking-hosts.mjs
       - name: Verify end-to-end attribution safeguards
         run: node scripts/test-affiliate-attribution-safety.mjs
+      - name: Verify Vercel Hobby function budget and advertiser form route
+        run: node scripts/test-vercel-hobby-function-budget.mjs
