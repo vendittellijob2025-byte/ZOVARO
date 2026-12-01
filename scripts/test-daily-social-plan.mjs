@@ -2,8 +2,9 @@ import assert from "node:assert/strict";
 import fs from "node:fs/promises";
 
 const read = path => fs.readFile(path, "utf8");
-const [selector, splitter, generator, publisher, workflow] = await Promise.all([
+const [selector, preflight, splitter, generator, publisher, workflow] = await Promise.all([
   read("scripts/select-product.mjs"),
+  read("scripts/preflight-product-images.mjs"),
   read("scripts/split-selected-products.mjs"),
   read("scripts/create-category-videos.mjs"),
   read("scripts/publish-daily-buffer-videos.mjs"),
@@ -11,6 +12,7 @@ const [selector, splitter, generator, publisher, workflow] = await Promise.all([
 ]);
 
 assert.match(selector, /DAILY_PRODUCT_TARGET = 18/);
+assert.match(preflight, /const REQUIRED = 18/);
 assert.match(selector, /PRODUCTS_PER_VIDEO = 6/);
 assert.match(selector, /DAILY_SHOP_VIDEO_COUNT = 3/);
 assert.match(selector, /eligibleCategories\.length < DAILY_SHOP_VIDEO_COUNT/);
