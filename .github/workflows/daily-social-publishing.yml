@@ -50,9 +50,9 @@ jobs:
           node -e 'const shop=require("./zovaro-shop-videos/captions.json").videos||[]; const categories=require("./zovaro-social-videos/captions.json").videos||[]; if(shop.length!==1||new Set(shop.map(x=>x.category)).size!==1) throw new Error("Expected one SHOP category video"); if(categories.length!==2||!categories.some(x=>x.file==="ZOVARO-JOBS-DAILY.mp4")||!categories.some(x=>x.file==="ZOVARO-LUXURY-DAILY.mp4")) throw new Error("Expected exactly one JOBS and one LUXURY video"); console.log("Verified exactly one SHOP, one JOBS and one LUXURY asset.");'
       - name: Publish exactly eight posts to Buffer without replacing existing posts
         env:
-          BUFFER_API_TOKEN: \${{ secrets.BUFFER_API_TOKEN }}
-          GITHUB_TOKEN: \${{ secrets.GITHUB_TOKEN }}
-          GITHUB_REPOSITORY: \${{ github.repository }}
+          BUFFER_API_TOKEN: ${{ secrets.BUFFER_API_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
         run: node scripts/publish-daily-buffer-videos.mjs
       - name: Save successful SHOP product rotation history
         run: |
