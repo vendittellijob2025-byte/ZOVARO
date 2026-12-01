@@ -32,10 +32,10 @@ jobs:
           sudo apt-get update
           sudo apt-get install -y ffmpeg
 
-      - name: Select 24 unique approved products
+      - name: Select 18 approved products across three categories
         run: node scripts/select-product.mjs
 
-      - name: Preflight and cache 24 approved product images
+      - name: Preflight and cache 18 approved product images
         run: node scripts/preflight-product-images.mjs
 
       - name: Prepare three product batches
