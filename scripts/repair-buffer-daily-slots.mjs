@@ -11,10 +11,10 @@ async function gql(query,label){
 const dateParts=Object.fromEntries(new Intl.DateTimeFormat("en-CA",{timeZone:"America/Bogota",year:"numeric",month:"2-digit",day:"2-digit"}).formatToParts(new Date()).map(x=>[x.type,x.value]));
 const targetDate=process.env.TARGET_DATE||dateParts.year+"-"+dateParts.month+"-"+dateParts.day;
 const desired=[
-  {time:"08:00",label:"SHOP · Beauty",text:"Discover Beauty products and partner offers on ZOVARO: explore verified brands and deals worldwide. https://zovaro.vercel.app/ #ZOVARO #Shopping #Beauty",url:"https://github.com/vendittellijob2025-byte/ZOVARO/releases/download/zovaro-social-20261201/daily-01-tiktok-video.mp4"},
-  {time:"12:00",label:"SHOP · Appliances",text:"Discover Appliances and home-tech finds on ZOVARO: compare products and partner offers worldwide. https://zovaro.vercel.app/ #ZOVARO #Shopping #Appliances",url:"https://github.com/vendittellijob2025-byte/ZOVARO/releases/download/zovaro-social-20261201/daily-02-tiktok-video-2.mp4"},
-  {time:"17:00",label:"SHOP · Fashion",text:"Discover Fashion finds on ZOVARO: explore clothing, accessories and partner offers worldwide. https://zovaro.vercel.app/ #ZOVARO #Shopping #Fashion",url:"https://github.com/vendittellijob2025-byte/ZOVARO/releases/download/zovaro-social-20261201/daily-03-tiktok-video-3.mp4"},
-  {time:"21:00",label:"ADVERTISERS · Promote your business",text:"Promote your business worldwide on ZOVARO: US$99/year or US$9.99/month. Details: https://zovaro.vercel.app/ #ZOVARO #Advertise",url:"https://github.com/vendittellijob2025-byte/ZOVARO/releases/download/zovaro-advertisers-fixed-v2/ZOVARO-ADVERTISERS-FIXED.mp4"}
+  {time:"08:00",label:"SHOP · Beauty",text:"ZOVARO Beauty finds. Shop partner offers: https://zovaro.vercel.app/ #ZOVARO #Beauty",url:"https://github.com/vendittellijob2025-byte/ZOVARO/releases/download/zovaro-social-20261201/daily-01-tiktok-video.mp4"},
+  {time:"12:00",label:"SHOP · Appliances",text:"ZOVARO Appliances finds. Shop partner offers: https://zovaro.vercel.app/ #ZOVARO #Appliances",url:"https://github.com/vendittellijob2025-byte/ZOVARO/releases/download/zovaro-social-20261201/daily-02-tiktok-video-2.mp4"},
+  {time:"17:00",label:"SHOP · Fashion",text:"ZOVARO Fashion finds. Shop partner offers: https://zovaro.vercel.app/ #ZOVARO #Fashion",url:"https://github.com/vendittellijob2025-byte/ZOVARO/releases/download/zovaro-social-20261201/daily-03-tiktok-video-3.mp4"},
+  {time:"21:00",label:"ADVERTISERS · Promote your business",text:"Promote your business on ZOVARO: US$99/year or US$9.99/month. https://zovaro.vercel.app/ #ZOVARO #Advertise",url:"https://github.com/vendittellijob2025-byte/ZOVARO/releases/download/zovaro-advertisers-fixed-v2/ZOVARO-ADVERTISERS-FIXED.mp4"}
 ].map(item=>({...item,dueAt:new Date(targetDate+"T"+item.time+":00-05:00").toISOString()}));
 const orgData=await gql("query { account { organizations { id } } }","organizations");
 const org=orgData?.account?.organizations?.[0];
