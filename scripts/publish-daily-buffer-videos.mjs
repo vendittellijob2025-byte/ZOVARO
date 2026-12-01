@@ -20,12 +20,21 @@ const dueAtFor=(time)=>new Date(targetDate+"T"+time+":00-05:00").toISOString();
 // Keep one release and its exact video URLs per local publishing day.
 // Same-day reruns reuse the already-uploaded videos and cannot duplicate posts.
 const tag="zovaro-social-"+day;
-const videos=[
-["SHOP · Daily discoveries","data/tiktok-video.mp4","Discover today's products and offers on ZOVARO Worldwide. https://zovaro.vercel.app/ #ZOVARO #Shopping"],
-["JOBS · Daily opportunities","zovaro-social-videos/ZOVARO-JOBS-DAILY.mp4","Explore employer-published job openings on ZOVARO JOBS. https://zovaro.vercel.app/?view=jobs #ZOVARO #Jobs"],
-["LUXURY · Daily discoveries","zovaro-social-videos/ZOVARO-LUXURY-DAILY.mp4","Discover luxury cars, yachts, private aviation, estates and watches. https://zovaro.vercel.app/ #ZOVARO #Luxury"],
-["ADVERTISERS · Promote your business","zovaro-social-videos/ZOVARO-ADVERTISERS-DAILY.mp4","Promote your business worldwide on ZOVARO: US$9.99/month or US$99/year. Details: https://zovaro.vercel.app/ #ZOVARO #Advertise"]
-];
+const shopPackage=JSON.parse(await fs.readFile("zovaro-shop-videos/captions.json","utf8"));
+const shopVideos=Array.isArray(shopPackage.videos)?shopPackage.videos:[];
+if(shopVideos.length!==3||new Set(shopVideos.map(item=>item.category)).size!==3) {
+  throw new Error("Buffer publishing requires exactly three different SHOP product categories.");
+}
+const videos=shopVideos.map((item,index)=>{
+  const file=index===0?"data/tiktok-video.mp4":"zovaro-shop-videos/tiktok-video-"+(index+1)+".mp4";
+  const category=String(item.category||"Products").trim();
+  return ["SHOP · "+category,file,String(item.caption||"Discover "+category+" products on ZOVARO.")+" #ZOVARO #Shopping"];
+});
+videos.push([
+  "ADVERTISERS · Promote your business",
+  "zovaro-social-videos/ZOVARO-ADVERTISERS-DAILY.mp4",
+  "Promote your business worldwide on ZOVARO: US$99/year (12 months paid once) or US$9.99/month. Details: https://zovaro.vercel.app/ #ZOVARO #Advertise"
+]);
 async function gh(path,options={}){const r=await fetch("https://api.github.com"+path,{...options,headers:{Accept:"application/vnd.github+json",Authorization:"Bearer "+token,"X-GitHub-Api-Version":"2022-11-28",...(options.headers||{})},signal:AbortSignal.timeout(180000)});const d=r.status===204?null:await r.json().catch(()=>null);if(!r.ok)throw new Error("GitHub "+r.status+" "+path+": "+JSON.stringify(d));return d;}
 async function gql(query,label){const r=await fetch("https://api.buffer.com",{method:"POST",headers:{"Content-Type":"application/json",Authorization:"Bearer "+bufferToken},body:JSON.stringify({query}),signal:AbortSignal.timeout(60000)});const d=await r.json().catch(()=>({}));if(!r.ok||d.errors?.length)throw new Error(label+": "+JSON.stringify(d.errors||d));return d.data;}
 for(const [,file,,url] of videos){if(url)continue;const st=await fs.stat(file).catch(()=>null);if(!st?.size)throw new Error("Required video missing: "+file);}
@@ -43,16 +52,16 @@ let release=await gh("/repos/"+owner+"/"+name+"/releases/tags/"+tag).catch(()=>n
 if(!release)release=await gh("/repos/"+owner+"/"+name+"/releases",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({tag_name:tag,name:"ZOVARO daily social videos "+day,body:"Daily generated ZOVARO social media videos. Public media links for Buffer."})});
 // The advertiser creative is a permanent, versioned release asset. This
 // guarantees that every day's post uses the exact same approved video file.
-let fixedAdvertiserRelease=await gh("/repos/"+owner+"/"+name+"/releases/tags/zovaro-advertisers-fixed-v1").catch(()=>null);
+let fixedAdvertiserRelease=await gh("/repos/"+owner+"/"+name+"/releases/tags/zovaro-advertisers-fixed-v2").catch(()=>null);
 if(!fixedAdvertiserRelease){
   fixedAdvertiserRelease=await gh("/repos/"+owner+"/"+name+"/releases",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({
     tag_name:"zovaro-advertisers-fixed-v1",
-    name:"ZOVARO fixed advertiser subscription video v1",
+    name:"ZOVARO fixed advertiser subscription video v2",
     body:"Permanent approved advertiser creative: US$99/year (12 months paid once) and US$9.99/month. Reused unchanged for every daily publication."
   })});
 }
 const fixedAssets=await gh("/repos/"+owner+"/"+name+"/releases/"+fixedAdvertiserRelease.id+"/assets");
-let fixedAdvertiserAsset=(fixedAssets||[]).find(asset=>asset.name==="ZOVARO-ADVERTISERS-FIXED.mp4");
+let fixedAdvertiserAsset=(fixedAssets||[]).find(asset=>asset.name==="ZOVARO-ADVERTISERS-FIXED-V2.mp4");
 const dailyAssets=await gh("/repos/"+owner+"/"+name+"/releases/"+release.id+"/assets");
 const media=[];
 for(let i=0;i<videos.length;i++){
@@ -133,7 +142,7 @@ const scheduled=results.filter(x=>x.status==="scheduled"||x.status==="already_sc
 console.log(JSON.stringify({
   targetDate, timezone:"America/Bogota", channels:[tt.name,ig.name],
   scheduled, failed:failures,
-  dailyCreativeRule:"new SHOP + new JOBS + new LUXURY; same fixed ADVERTISERS creative"
+  dailyCreativeRule:"three distinct SHOP product categories + same fixed ADVERTISERS creative"
 },null,2));
 if (scheduled !== 8 || results.length !== 8) {
   console.error("INCOMPLETE DAILY SCHEDULE: expected exactly 8 confirmed Buffer posts.");
