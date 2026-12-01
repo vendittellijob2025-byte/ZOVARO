@@ -314,6 +314,16 @@ const selectedData =
         productId:
           product.id,
 
+        id:
+          product.id,
+
+        joinedStatus:
+          product.joinedStatus,
+
+        englishTitle,
+        englishDescription,
+        englishCategory,
+
         title:
           englishTitle,
 
