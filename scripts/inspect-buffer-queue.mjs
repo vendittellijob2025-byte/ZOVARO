@@ -24,20 +24,18 @@ const ig=channels.find(x=>x.service?.toLowerCase()==="instagram"&&x.name==="zova
 if(!tt||!ig)throw new Error("Expected ZOVARO TikTok and Instagram channels were not found.");
 const channelIds=[tt.id,ig.id];
 const query='query { posts(first:100,input:{organizationId:"'+orgs[0].id+'",filter:{channelIds:'+JSON.stringify(channelIds)+'}}) { edges { node { id text dueAt channelId assets { ... on VideoAsset { source } } } } pageInfo { hasNextPage endCursor } } }';
-const mutationSchema=await gql('query { __type(name:"Mutation") { fields { name args { name type { kind name ofType { kind name ofType { kind name } } } } } } }',"Buffer mutation schema");
-const inputSchema=await gql('query { edit:__type(name:"EditPostInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } } delete:__type(name:"DeletePostInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } } create:__type(name:"CreatePostInput") { inputFields { name type { kind name ofType { kind name ofType { kind name } } } } } }',"Buffer post input schema");
-console.log("BUFFER POST INPUTS",JSON.stringify(inputSchema));
-const assetSchema=await gql('query { __type(name:"AssetInput") { kind name inputFields { name type { kind name } } } }',"Buffer asset input schema");
-const mutationReturnTypes=await gql('query { __type(name:"Mutation") { fields { name type { kind name } } } }',"Buffer mutation return types");
-console.log("BUFFER ASSET INPUT",JSON.stringify(assetSchema?.__type));
-console.log("BUFFER MUTATION RETURNS",JSON.stringify((mutationReturnTypes?.__type?.fields||[]).filter(field=>/^(editPost|createPost|deletePost)$/.test(field.name))));
-const postMutations=(mutationSchema?.__type?.fields||[])
-  .filter(field=>/post/i.test(field.name))
-  .map(field=>({name:field.name,args:field.args}));
-console.log("BUFFER POST MUTATIONS",JSON.stringify(postMutations));
 const data=await gql(query,"scheduled posts");
 const posts=(data?.posts?.edges||[]).map(x=>x.node);
 const names=new Map([[tt.id,tt.name],[ig.id,ig.name]]);
+const now=Date.now();
+const horizon=now+7*24*60*60*1000;
+const upcoming=posts.filter(post=>Number.isFinite(Date.parse(post.dueAt))&&Date.parse(post.dueAt)>=now&&Date.parse(post.dueAt)<=horizon).map(post=>({
+  id:post.id,
+  channel:names.get(post.channelId)||post.channelId,
+  dueAt:post.dueAt,
+  text:post.text,
+  videoUrls:(post.assets||[]).map(asset=>asset.source).filter(Boolean)
+}));
 const selected=posts.filter(post=>expected.includes(post.dueAt)).map(post=>({
   id:post.id,
   channel:names.get(post.channelId)||post.channelId,
@@ -51,5 +49,7 @@ console.log(JSON.stringify({
   queues:[{name:tt.name,paused:tt.isQueuePaused},{name:ig.name,paused:ig.isQueuePaused}],
   expectedSlots:expected,
   found:selected.length,
-  posts:selected
+  posts:selected,
+  upcomingNext7Days:upcoming.length,
+  upcomingPosts:upcoming
 },null,2));
