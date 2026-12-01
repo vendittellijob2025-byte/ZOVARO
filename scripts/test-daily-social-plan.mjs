@@ -12,7 +12,12 @@ const [selector, preflight, splitter, generator, publisher, workflow] = await Pr
 ]);
 
 assert.match(selector, /DAILY_PRODUCT_TARGET = 18/);
+assert.match(selector, /joinedStatus:\s*product\.joinedStatus/);
+assert.match(selector, /id:\s*product\.id/);
 assert.match(preflight, /const REQUIRED = 18/);
+assert.match(preflight, /const selectedCategories =/);
+assert.match(preflight, /categoryApproved < REQUIRED \/ 3/);
+assert.match(preflight, /productIds: actualProductIds/);
 assert.match(selector, /PRODUCTS_PER_VIDEO = 6/);
 assert.match(selector, /DAILY_SHOP_VIDEO_COUNT = 3/);
 assert.match(selector, /eligibleCategories\.length < DAILY_SHOP_VIDEO_COUNT/);
