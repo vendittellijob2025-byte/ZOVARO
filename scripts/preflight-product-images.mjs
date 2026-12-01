@@ -3,7 +3,7 @@ import path from "node:path";
 
 const SELECTED_PATH = "data/selected-products.json";
 const CACHE_DIR = ".zovaro-image-cache";
-const REQUIRED = 18;
+const REQUIRED = 6;
 const MAX_BYTES = 15 * 1024 * 1024;
 const headers = {
   "User-Agent": "Mozilla/5.0 (compatible; ZOVARO-AffiliatePublisher/1.0)",
@@ -17,14 +17,17 @@ const catalogCandidates = Array.isArray(catalog.products) ? catalog.products : [
 const selectedCategories = [...new Set(selectedCandidates
   .map(product => String(product?.englishCategory || product?.category || "").trim())
   .filter(Boolean))];
-if (selectedCategories.length !== 3) {
-  throw new Error("Image preflight requires exactly three selected SHOP categories; found " + selectedCategories.length + ".");
+if (selectedCategories.length !== 1) {
+  throw new Error("Image preflight requires exactly one selected SHOP category; found " + selectedCategories.length + ".");
 }
 const selectedIds = new Set(selectedCandidates.map(product => String(product?.id || product?.productId || "")));
 const eligibleProduct = product =>
   product && (product.id || product.productId) && product.joinedStatus === true &&
   typeof product.clickUrl === "string" && product.clickUrl.startsWith("https://") &&
-  typeof product.imageLink === "string";
+  typeof product.imageLink === "string" &&
+  Number.isFinite(Number(product.price)) && Number(product.price) > 0 &&
+  String(product.currency || "").trim() &&
+  String(product.advertiserName || product.advertiser || product.advertiserId || "").trim();
 await fs.mkdir(CACHE_DIR, { recursive: true });
 function safeId(value) {
   return String(value || "product").replace(/[^a-zA-Z0-9_-]/g, "_").slice(0, 100);
@@ -105,23 +108,23 @@ for (const category of selectedCategories) {
       rejected.push({ id, category: categoryKey, title: product.englishTitle || product.title, reason: result.reason });
       console.warn("IMAGE_PREFLIGHT_REJECTED", categoryKey, id, result.reason);
     }
-    if (categoryApproved >= REQUIRED / 3) break;
+    if (categoryApproved >= REQUIRED) break;
   }
 
-  if (categoryApproved < REQUIRED / 3) {
+  if (categoryApproved < REQUIRED) {
     console.error(JSON.stringify({
       category: categoryKey,
-      required: REQUIRED / 3,
+      required: REQUIRED,
       accessible: categoryApproved,
       rejected: rejected.filter(item => item.category === categoryKey)
     }, null, 2));
     throw new Error("Image preflight blocked SHOP category " + categoryKey + ": only " +
-      categoryApproved + " of " + (REQUIRED / 3) + " product images are accessible.");
+      categoryApproved + " of " + (REQUIRED) + " product images are accessible.");
   }
 }
 
 if (approved.length !== REQUIRED) {
-  throw new Error("Image preflight expected " + REQUIRED + " approved products across three categories; got " + approved.length + ".");
+  throw new Error("Image preflight expected " + REQUIRED + " approved products in one category; got " + approved.length + ".");
 }
 
 data.products = approved;
@@ -141,9 +144,15 @@ try {
 } catch {}
 const rotationDate = String(data.date || selectedCandidates[0]?.date || new Date().toISOString().slice(0, 10));
 const actualProductIds = approved.map(product => String(product.id || product.productId)).filter(Boolean);
-const historyIndex = historyRecords.findIndex(record => String(record.date || "") === rotationDate);
-if (historyIndex >= 0) historyRecords[historyIndex] = { ...historyRecords[historyIndex], productIds: actualProductIds };
-else historyRecords.push({ date: rotationDate, productIds: actualProductIds });
+const historyByDate = new Map();
+for (const record of historyRecords) {
+  const date = String(record.date || "").trim();
+  if (!date) continue;
+  const previousIds = historyByDate.get(date)?.productIds || [];
+  historyByDate.set(date, { date, productIds: [...new Set([...previousIds, ...(record.productIds || []).map(String)])] });
+}
+historyByDate.set(rotationDate, { date: rotationDate, productIds: actualProductIds });
+historyRecords = [...historyByDate.values()];
 await fs.writeFile(HISTORY_PATH, JSON.stringify(historyRecords, null, 2) + "\n", "utf8");
 
 await fs.writeFile(SELECTED_PATH, JSON.stringify(data, null, 2) + "\n", "utf8");
