@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-11-30T16:11:22.894Z",
-  "selectedProductCount": 22067,
-  "inventoryProductCount": 199858,
+  "generatedAt": "2026-12-01T01:59:21.988Z",
+  "selectedProductCount": 22097,
+  "inventoryProductCount": 199542,
   "uniqueAdvertiserCount": 25,
   "categories": [
     {
@@ -531,7 +531,7 @@
     },
     {
       "name": "Automotive",
-      "productCount": 1842,
+      "productCount": 1843,
       "unclassifiedProductCount": 0,
       "browseTree": [
         {
@@ -760,8 +760,8 @@
         {
           "name": "Vehicle Tools",
           "path": "Vehicle Tools",
-          "productCount": 106,
-          "directProductCount": 105,
+          "productCount": 107,
+          "directProductCount": 106,
           "children": [
             {
               "name": "Diagnostic Tools",
@@ -2399,7 +2399,7 @@
         {
           "name": "Music",
           "path": "Music",
-          "productCount": 144,
+          "productCount": 145,
           "directProductCount": 0,
           "children": [
             {
@@ -2412,8 +2412,8 @@
             {
               "name": "Vinyl Records",
               "path": "Music > Vinyl Records",
-              "productCount": 7,
-              "directProductCount": 7,
+              "productCount": 8,
+              "directProductCount": 8,
               "children": []
             },
             {
@@ -2466,14 +2466,14 @@
         {
           "name": "Movies & TV",
           "path": "Movies & TV",
-          "productCount": 854,
+          "productCount": 853,
           "directProductCount": 3,
           "children": [
             {
               "name": "DVD",
               "path": "Movies & TV > DVD",
-              "productCount": 849,
-              "directProductCount": 849,
+              "productCount": 848,
+              "directProductCount": 848,
               "children": []
             },
             {
@@ -2647,8 +2647,8 @@
     },
     {
       "name": "Electronics",
-      "productCount": 399,
-      "unclassifiedProductCount": 2,
+      "productCount": 425,
+      "unclassifiedProductCount": 28,
       "browseTree": [
         {
           "name": "Phones & Tablets",
@@ -3485,7 +3485,7 @@
     {
       "name": "Fashion",
       "productCount": 1801,
-      "unclassifiedProductCount": 179,
+      "unclassifiedProductCount": 177,
       "browseTree": [
         {
           "name": "Clothing",
@@ -3732,14 +3732,14 @@
         {
           "name": "Shoes",
           "path": "Shoes",
-          "productCount": 988,
-          "directProductCount": 49,
+          "productCount": 986,
+          "directProductCount": 52,
           "children": [
             {
               "name": "Sneakers",
               "path": "Shoes > Sneakers",
-              "productCount": 303,
-              "directProductCount": 303,
+              "productCount": 300,
+              "directProductCount": 300,
               "children": []
             },
             {
@@ -3759,8 +3759,8 @@
             {
               "name": "Sandals",
               "path": "Shoes > Sandals",
-              "productCount": 106,
-              "directProductCount": 106,
+              "productCount": 105,
+              "directProductCount": 105,
               "children": []
             },
             {
@@ -3794,8 +3794,8 @@
             {
               "name": "Kids' Shoes",
               "path": "Shoes > Kids' Shoes",
-              "productCount": 20,
-              "directProductCount": 20,
+              "productCount": 19,
+              "directProductCount": 19,
               "children": []
             }
           ]
@@ -3917,7 +3917,7 @@
         {
           "name": "Accessories",
           "path": "Accessories",
-          "productCount": 442,
+          "productCount": 446,
           "directProductCount": 15,
           "children": [
             {
@@ -3958,15 +3958,15 @@
             {
               "name": "Hair Accessories",
               "path": "Accessories > Hair Accessories",
-              "productCount": 93,
-              "directProductCount": 93,
+              "productCount": 96,
+              "directProductCount": 96,
               "children": []
             },
             {
               "name": "Wigs & Hair Extensions",
               "path": "Accessories > Wigs & Hair Extensions",
-              "productCount": 317,
-              "directProductCount": 317,
+              "productCount": 318,
+              "directProductCount": 318,
               "children": []
             },
             {
@@ -4384,20 +4384,20 @@
     },
     {
       "name": "Gaming",
-      "productCount": 185,
+      "productCount": 186,
       "unclassifiedProductCount": 1,
       "browseTree": [
         {
           "name": "Consoles",
           "path": "Consoles",
-          "productCount": 177,
+          "productCount": 178,
           "directProductCount": 0,
           "children": [
             {
               "name": "PlayStation",
               "path": "Consoles > PlayStation",
-              "productCount": 94,
-              "directProductCount": 94,
+              "productCount": 95,
+              "directProductCount": 95,
               "children": []
             },
             {
@@ -4821,13 +4821,13 @@
     },
     {
       "name": "Health & Wellness",
-      "productCount": 1266,
+      "productCount": 1267,
       "unclassifiedProductCount": 321,
       "browseTree": [
         {
           "name": "Nutrition",
           "path": "Nutrition",
-          "productCount": 316,
+          "productCount": 317,
           "directProductCount": 0,
           "children": [
             {
@@ -4897,7 +4897,7 @@
             {
               "name": "Vitamins, Minerals & Supplements",
               "path": "Nutrition > Vitamins, Minerals & Supplements",
-              "productCount": 272,
+              "productCount": 273,
               "directProductCount": 174,
               "children": [
                 {
@@ -4924,8 +4924,8 @@
                 {
                   "name": "Vitamin C",
                   "path": "Nutrition > Vitamins, Minerals & Supplements > Vitamin C",
-                  "productCount": 25,
-                  "directProductCount": 25,
+                  "productCount": 26,
+                  "directProductCount": 26,
                   "children": []
                 },
                 {
@@ -5998,13 +5998,13 @@
     {
       "name": "Industrial & Scientific",
       "productCount": 1780,
-      "unclassifiedProductCount": 1059,
+      "unclassifiedProductCount": 1057,
       "browseTree": [
         {
           "name": "Industrial Machinery",
           "path": "Industrial Machinery",
           "productCount": 267,
-          "directProductCount": 239,
+          "directProductCount": 238,
           "children": [
             {
               "name": "Manufacturing Equipment",
@@ -6023,8 +6023,8 @@
             {
               "name": "Welding Equipment",
               "path": "Industrial Machinery > Welding Equipment",
-              "productCount": 23,
-              "directProductCount": 23,
+              "productCount": 24,
+              "directProductCount": 24,
               "children": []
             },
             {
@@ -6161,28 +6161,28 @@
         {
           "name": "3D Printing & Additive Manufacturing",
           "path": "3D Printing & Additive Manufacturing",
-          "productCount": 413,
+          "productCount": 415,
           "directProductCount": 0,
           "children": [
             {
               "name": "3D Printer Filament",
               "path": "3D Printing & Additive Manufacturing > 3D Printer Filament",
-              "productCount": 243,
-              "directProductCount": 243,
+              "productCount": 244,
+              "directProductCount": 244,
               "children": []
             },
             {
               "name": "3D Printing Materials",
               "path": "3D Printing & Additive Manufacturing > 3D Printing Materials",
-              "productCount": 3,
-              "directProductCount": 3,
+              "productCount": 2,
+              "directProductCount": 2,
               "children": []
             },
             {
               "name": "Laser Engraving Equipment",
               "path": "3D Printing & Additive Manufacturing > Laser Engraving Equipment",
-              "productCount": 24,
-              "directProductCount": 24,
+              "productCount": 26,
+              "directProductCount": 26,
               "children": []
             },
             {
@@ -10347,14 +10347,14 @@
     },
     {
       "name": "Toys & Games",
-      "productCount": 440,
+      "productCount": 441,
       "unclassifiedProductCount": 100,
       "browseTree": [
         {
           "name": "Building & Construction",
           "path": "Building & Construction",
-          "productCount": 55,
-          "directProductCount": 53,
+          "productCount": 56,
+          "directProductCount": 54,
           "children": [
             {
               "name": "Building Sets",
@@ -10896,13 +10896,13 @@
     "taxonomyNodeCount": 1484,
     "usedTaxonomyNodeCount": 439,
     "emptyTaxonomyNodeCount": 1045,
-    "productsWithKnownSubcategory": 17270,
+    "productsWithKnownSubcategory": 17278,
     "productsWithInvalidSubcategory": 0,
-    "productsWithoutSubcategory": 4797,
+    "productsWithoutSubcategory": 4819,
     "unclassifiedByCategory": [
       {
         "category": "Industrial & Scientific",
-        "count": 1059
+        "count": 1057
       },
       {
         "category": "Books & Media",
@@ -10922,7 +10922,7 @@
       },
       {
         "category": "Fashion",
-        "count": 179
+        "count": 177
       },
       {
         "category": "Home & Living",
@@ -10949,6 +10949,10 @@
         "count": 32
       },
       {
+        "category": "Electronics",
+        "count": 28
+      },
+      {
         "category": "Travel",
         "count": 22
       },
@@ -10965,10 +10969,6 @@
         "count": 7
       },
       {
-        "category": "Electronics",
-        "count": 2
-      },
-      {
         "category": "Appliances",
         "count": 1
       },
@@ -10978,13 +10978,13 @@
       }
     ],
     "classificationStatusCounts": {
-      "needs_classification": 4797,
-      "provisional": 17270
+      "needs_classification": 4819,
+      "provisional": 17278
     },
     "amazonReference": {
       "productsWithBrowsePath": 0,
       "productsWithBrowseNodeId": 0,
-      "pendingReference": 22067
+      "pendingReference": 22097
     },
     "mostUsedBrowsePaths": [
       {
@@ -11001,7 +11001,7 @@
       },
       {
         "path": "Books & Media > Movies & TV > DVD",
-        "productCount": 849
+        "productCount": 848
       },
       {
         "path": "Arts, Crafts & Sewing > Sewing & Textiles",
@@ -11021,7 +11021,7 @@
       },
       {
         "path": "Fashion > Accessories > Wigs & Hair Extensions",
-        "productCount": 317
+        "productCount": 318
       },
       {
         "path": "Beauty > Hair Care > Wigs & Hair Extensions",
@@ -11029,7 +11029,7 @@
       },
       {
         "path": "Fashion > Shoes > Sneakers",
-        "productCount": 303
+        "productCount": 300
       },
       {
         "path": "Sports > Padel",
@@ -11049,7 +11049,7 @@
       },
       {
         "path": "Industrial & Scientific > 3D Printing & Additive Manufacturing > 3D Printer Filament",
-        "productCount": 243
+        "productCount": 244
       },
       {
         "path": "Sports > Sports Apparel > Sports Footwear",
@@ -11057,7 +11057,7 @@
       },
       {
         "path": "Industrial & Scientific > Industrial Machinery",
-        "productCount": 239
+        "productCount": 238
       },
       {
         "path": "Babies > Baby Clothing > Baby Sleepwear",
@@ -11112,11 +11112,11 @@
         "productCount": 108
       },
       {
-        "path": "Fashion > Shoes > Sandals",
+        "path": "Automotive > Vehicle Tools",
         "productCount": 106
       },
       {
-        "path": "Automotive > Vehicle Tools",
+        "path": "Fashion > Shoes > Sandals",
         "productCount": 105
       },
       {
@@ -11136,20 +11136,20 @@
         "productCount": 97
       },
       {
+        "path": "Fashion > Accessories > Hair Accessories",
+        "productCount": 96
+      },
+      {
         "path": "Toys & Games > Board Games & Puzzles",
+        "productCount": 95
+      },
+      {
+        "path": "Gaming > Consoles > PlayStation",
         "productCount": 95
       },
       {
         "path": "Automotive > Vehicle Electronics > Dash Cameras",
         "productCount": 94
-      },
-      {
-        "path": "Gaming > Consoles > PlayStation",
-        "productCount": 94
-      },
-      {
-        "path": "Fashion > Accessories > Hair Accessories",
-        "productCount": 93
       },
       {
         "path": "Automotive > Rims & Tires > Wheels & Rims",
@@ -11232,12 +11232,16 @@
         "productCount": 55
       },
       {
+        "path": "Toys & Games > Building & Construction",
+        "productCount": 54
+      },
+      {
         "path": "Food & Grocery > Beverages > Tea",
         "productCount": 54
       },
       {
-        "path": "Toys & Games > Building & Construction",
-        "productCount": 53
+        "path": "Fashion > Shoes",
+        "productCount": 52
       },
       {
         "path": "Books & Media > Books > Fiction",
@@ -11249,10 +11253,6 @@
       },
       {
         "path": "Office & Technology > Software > Utilities",
-        "productCount": 49
-      },
-      {
-        "path": "Fashion > Shoes",
         "productCount": 49
       },
       {
@@ -11360,15 +11360,19 @@
         "productCount": 26
       },
       {
+        "path": "Industrial & Scientific > 3D Printing & Additive Manufacturing > Laser Engraving Equipment",
+        "productCount": 26
+      },
+      {
         "path": "Health & Wellness > Nutrition > Vitamins, Minerals & Supplements > Vitamin C",
-        "productCount": 25
+        "productCount": 26
       },
       {
         "path": "Fashion > Men's Clothing > T-Shirts & Polos",
         "productCount": 24
       },
       {
-        "path": "Industrial & Scientific > 3D Printing & Additive Manufacturing > Laser Engraving Equipment",
+        "path": "Industrial & Scientific > Industrial Machinery > Welding Equipment",
         "productCount": 24
       },
       {
@@ -11381,10 +11385,6 @@
       },
       {
         "path": "Electronics > Phones & Tablets > Smartphones > Samsung Galaxy",
-        "productCount": 23
-      },
-      {
-        "path": "Toys & Games > Dolls & Figures > Action Figures",
         "productCount": 23
       }
     ],
@@ -12748,6 +12748,426 @@
     ],
     "missingSubcategoryExamples": [
       {
+        "title": "Yamaha MSP3 Monitors for Keyboard, pair",
+        "brand": "Yamaha",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Musical Instruments & Studio",
+        "description": "Yamaha MSP3 Monitory Odsłuchowe Do Keyboardu para",
+        "category": "Musical Instruments & Studio"
+      },
+      {
+        "title": "Yamaha MSP3 Active Studio Monitors 2 pcs",
+        "brand": "Yamaha",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Musical Instruments & Studio",
+        "description": "Yamaha MSP3 Aktywne Monitory Studyjne 2 szt para",
+        "category": "Musical Instruments & Studio"
+      },
+      {
+        "title": "Mini Djembe 8\" Meinl HDJ5-XXS Python Design",
+        "brand": "Meinl",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Musical Instruments & Studio",
+        "description": "<h1>Mini Djembe 8\" MEINL HDJ5-XXS Python Design</h1>\n<p>MNL0HDJ5-XXS</p> <ul><li>Wymiary: \n</li><li>Wysokość: 8\"</li> \n<li>Średnica: 4 1/2\"</li> \n \n<li>Materiał: Mahoń (Swietenia m",
+        "category": "Musical Instruments & Studio"
+      },
+      {
+        "title": "Rockcable kabel instrumentalny 6m z oplotem",
+        "brand": "Rockcable",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Musical Instruments & Studio",
+        "description": "<p>Przewód instrumentalny marki RockCable, model RCL30206TCCB.</p> <p>Jest to kabel standardowo używany do łączenia gitar oraz wszelkich instrumentów posiadających wyjścia liniowe ",
+        "category": "Musical Instruments & Studio"
+      },
+      {
+        "title": "Ubrania. Moja pierwsza książeczka",
+        "brand": "Literat",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Musical Instruments & Studio",
+        "description": "<h1>Moja pierwsza książeczka Ubrania. Kontrastowe obrazki. Harmonijka mała</h1> <p><b>Seria niewielkich książeczek sztywno-stronicowych - skierowana do najmłodszych dzieci i ich ro",
+        "category": "Musical Instruments & Studio"
+      },
+      {
+        "title": "Boss BIC-10A kabel instrumentalny 3m",
+        "brand": "BOSS",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Musical Instruments & Studio",
+        "description": "<p><b>Boss BIC-10A</b></p><p><b>kabel instrumentalny 3m</b></p><p>Profesjonalne złącza Jack 1/4\" proste na kątowe ze stykami pokrytymi 24-karatowym złotem. Wysoko wydajny, pleciony",
+        "category": "Musical Instruments & Studio"
+      },
+      {
+        "title": "Ibanez SI10BW kabel instrumentalny 3m",
+        "brand": "Ibanez",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Musical Instruments & Studio",
+        "description": "Ibanez SI10BW kabel instrumentalny 3m",
+        "category": "Musical Instruments & Studio"
+      },
+      {
+        "title": "Ibanez SI10-BG kabel instrumentalny 3m",
+        "brand": "Ibanez",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Musical Instruments & Studio",
+        "description": "Ibanez SI10-BG kabel instrumentalny 3m",
+        "category": "Musical Instruments & Studio"
+      },
+      {
+        "title": "Ibanez SI10 kabel instrumentalny 3m",
+        "brand": "Ibanez",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Musical Instruments & Studio",
+        "description": "Ibanez SI10 kabel instrumentalny 3m",
+        "category": "Musical Instruments & Studio"
+      },
+      {
+        "title": "Meinl MPIC-20 kabel instrumentalny 6 m",
+        "brand": "Meinl",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Musical Instruments & Studio",
+        "description": "Meinl MPIC-20 kabel instrumentalny 6 m",
+        "category": "Musical Instruments & Studio"
+      },
+      {
+        "title": "Zoom A1X Four Multiefekt Instrumentalny",
+        "brand": "Zoom",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Musical Instruments & Studio",
+        "description": "<p><b>ZOOM A1X FOUR</b></p><p>Zoom wprowadza swoje pierwsze multiefekty do instrumentów smyczkowych i dętych, Zoom A1 Four i A1X Four. Oba modele zawierają nowe, specjalnie zaproje",
+        "category": "Musical Instruments & Studio"
+      },
+      {
+        "title": "Red's Music GC0150 kabel instrumentalny Economic",
+        "brand": "Red's music",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Musical Instruments & Studio",
+        "description": "<h1>Red's Music Economic GC0150 - kabel gitarowy - 5m</h1> <p>Kable gitarowe Red's Music z serii Economic, to świetna i niedroga seria, charakteryzująca się wysoką jakością, bardzo",
+        "category": "Musical Instruments & Studio"
+      },
+      {
+        "title": "Ortega OECI-15 Kabel Gitarowy Jack Kątowy 4,5M",
+        "brand": "Ortega",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Musical Instruments & Studio",
+        "description": "<h1>Przedmiotem tej aukcji jest&#xa0; kabel instrumentalny firmy ORTEGA</h1><h1>z końcówkami jack - jack kątowy o długości 4,5mb</h1><h1>model: OECI-15</h1><p>Profesjonalny kabel i",
+        "category": "Musical Instruments & Studio"
+      },
+      {
+        "title": "Ortega OTCI-15 Kabel Gitarowy J-jk 4,5M Silent",
+        "brand": "Ortega",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Musical Instruments & Studio",
+        "description": "<h1>Przedmiotem tej aukcji jest&#xa0; kabel instrumentalny firmy ORTEGA</h1><h1>z końcówkami jack - jack kątowy o długości 4,5mb</h1><h1>model: OTCI-15</h1><p>Profesjonalny kabel i",
+        "category": "Musical Instruments & Studio"
+      },
+      {
+        "title": "Canto pokrowiec do gitary klasycznej BCL15",
+        "brand": "Canto",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Musical Instruments & Studio",
+        "description": "<p>Canto pokrowiec do gitary klasycznej BCL15</p><p><b>Canto BCL-1,5 BCL15 Pokrowiec na gitarę klasyczną</b></p><p> Pokrowiec do gitary klasycznej </p><p> Materiał: Kodura 600D </p",
+        "category": "Musical Instruments & Studio"
+      },
+      {
+        "title": "Nylonowy pokrowiec torba na gitarę 1/2 Thomann Eco",
+        "brand": "Thomann",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Musical Instruments & Studio",
+        "description": "<p>Nylonowy pokrowiec na gitarę klasyczną 1/2 Thomann&#xa0;z komorą&#xa0;główną oraz dodatkową kieszenią na akcesoria, odporny na zachlapania.</p> <p><b>Specyfikacja :</b></p> <ul>",
+        "category": "Musical Instruments & Studio"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Collage Retro Vintage Obudowa Pokrowiec",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Psy Pieski Psiaki Obudowa Pokrowiec Case",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Minerały Kamienie Szlachetne Kryształy",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Wzór Zwierzęta Pieski Kotki Lamy Domowe Case",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Tropic Tropikalne Tropiki Egzotyka Case",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Liście Liściaste Natura Obudowa Pokrowiec",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E TOP100 Design Z Nadrukiem Obudowa +szkło",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<h1>&#9745;&#65039; SZKŁO HARTOWANE 9H [GRATIS]</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZ",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Awokado Avocado Owoc Obudowa Pokrowiec",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Marmur Marble Kamienie Naturalne Obudowa",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Różowe Złoto Róż Obudowa Pokrowiec Case",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Liski Lisy Fox Obudowa Pokrowiec Case",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Kwiaty Kwieciste Flower Obudowa Pokrowiec",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Candy Cukierki Słodycze Słodkie Obudowa",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Floral Botanika Bukiety Obudowa Pokrowiec",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Lgbt Równość Pride Obudowa Pokrowiec Case",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Zima Śnieg Śnieżynki Winter Obudowa Case",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Stylowe Luksusowe Obudowa Case",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Abstrakcja Kształty Obudowa Case",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Vintage Retro Klasyczne Obudowa Pokrowiec",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Nowa Szafka Rtv Pod Telewizor Tv Meble Klasyczne",
+        "brand": "Polomeble",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<p>STYLOWA SZAFKA RTV Z KOLEKCJI CLASSIC</p><p>Zapraszam do zakupu stylowej szafki rtv. Wykonana została z&nbsp; drewna egzotycznego - pochodnego mahoniu.&nbsp; Posiada szufladę, d",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Boho Łapacz Snów Pióra Obudowa Pokrowiec",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Mozaika Sztuka Kolorowa Obudowa Pokrowiec",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Dla Gracza Gracz Gamer Game Over Obudowa",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Continuous Line-art Kreska Linie Obudowa",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Etui Do Samsung Galaxy S10E Bez Tła Naklejki Sticker Obudowa Case",
+        "brand": "Hello Case",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h1>&#9745;&#65039; ETUI DO TELEFONU SAMSUNG GALAXY S10E</h1>\n<p>––––––––––––––––––––––––</p><p>&#9989; <b>NAJLEPSZE ZABEZPIECZENIE</b> twojego telefonu. Dedykowany case z unikalny",
+        "category": "Electronics"
+      },
+      {
+        "title": "Listwa Ogrzewania Podłogowego Siłowniki Auraton Smart Multizone Controller",
+        "brand": "Auraton",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Electronics",
+        "description": "<h2>Przedmiotem aukcji jest</h2><h2>Zestaw do ogrzewania podłogowego – AURATON SMART Multizone Controller</h2><p><b>Inteligentna, bezprzewodowa listwa AURATON Floor Heating Control",
+        "category": "Electronics"
+      },
+      {
         "title": "Really?",
         "brand": "Insignis",
         "advertiser": "Allegro.pl",
@@ -13826,426 +14246,6 @@
         "sourceCategory": "Books & Media",
         "description": "<h1>Hobbit: or There and Back Again (exp. ed) black</h1><h2>J.R.R. Tolkien</h2> <ul>\n<li>\nWydawca: Harper Collins\n</li>\n<li>\nRok wydania: 2006\n</li>\n<li>\nOprawa: Miękka\n</li>\n</ul>",
         "category": "Books & Media"
-      },
-      {
-        "title": "The Hobbit Tolkien J.r.r.",
-        "brand": "Harper Collins Polska",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Hobbit: or There and Back Again (exp. ed) black</h1><h2>J.R.R. Tolkien</h2> <ul>\n<li>\nWydawca: Harper Collins\n</li>\n<li>\nRok wydania: 2006\n</li>\n<li>\nOprawa: Miękka\n</li>\n</ul>",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Fahrenheit 451 Ray Bradbury",
-        "brand": "HarperCollins Publishers UK",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Fahrenheit 451</h1><h2>Ray Bradbury</h2> <ul>\n<li>\nWydawca: Harper Collins\n</li>\n<li>\nRok wydania: 2008\n</li>\n<li>\nOprawa: Miękka\n</li>\n</ul>\n <p>The hauntingly prophetic class",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Fahrenheit 451 Ray Bradbury",
-        "brand": "HarperCollins Publishers UK",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Fahrenheit 451</h1><h2>Ray Bradbury</h2> <ul>\n<li>\nWydawca: Harper Collins\n</li>\n<li>\nRok wydania: 2008\n</li>\n<li>\nOprawa: Miękka\n</li>\n</ul>\n <p>The hauntingly prophetic class",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Peep Inside Space Anna Milbourne",
-        "brand": "Usborne",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Peep inside Space</h1><h2>Anna Milbourne</h2> <ul>\n<li>\nWydawca: Usborne\n</li>\n<li>\nRok wydania: 2021\n</li>\n<li>\nOprawa: Kartonowa\n</li>\n<li>\nFormat: 16.5x19.5cm\n</li>\n<li>\nIlo",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Sapiens Noah Yuval Harari",
-        "brand": "Vintage",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Sapiens: A Brief History of Humankind. Harari, Yuval Noah</h1><h2>Noah Yuval Harari</h2> <ul>\n<li>\nWydawca: Random House\n</li>\n<li>\nRok wydania: 2015\n</li>\n<li>\nOprawa: Miękka\n",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Sapiens Noah Yuval Harari",
-        "brand": "Vintage",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Sapiens: A Brief History of Humankind. Harari, Yuval Noah</h1><h2>Noah Yuval Harari</h2> <ul>\n<li>\nWydawca: Random House\n</li>\n<li>\nRok wydania: 2015\n</li>\n<li>\nOprawa: Miękka\n",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Lift-the-flap Very First Questions And Answers W..",
-        "brand": "Usborne",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Lift-the-flap Very First Questions and Answers What is the Moon?</h1><h2></h2> <ul>\n<li>\nWydawca: Usborne\n</li>\n<li>\nRok wydania: 2020\n</li>\n<li>\nOprawa: Twarda\n</li>\n<li>\nForm",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Lift-the-flap Very First Questions And Answers W..",
-        "brand": "Usborne",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Lift-the-flap Very First Questions and Answers What is the Moon?</h1><h2></h2> <ul>\n<li>\nWydawca: Usborne\n</li>\n<li>\nRok wydania: 2020\n</li>\n<li>\nOprawa: Twarda\n</li>\n<li>\nForm",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Memories, Dreams, Reflections Jung Carl",
-        "brand": "William Collins Books",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Memories, Dreams, Reflections</h1><h2>Jung Carl</h2> <ul>\n<li>\nWydawca: William Collins Books\n</li>\n<li>\nRok wydania: 2022\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nIlość stron: 490",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Thinking, Fast And Slow Daniel Kahneman",
-        "brand": "Penguin",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Thinking, Fast and Slow wer. angielska</h1><h2>Daniel Kahneman</h2> <ul>\n<li>\nWydawca: Penguin Books Ltd\n</li>\n<li>\nRok wydania: 2011\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nIlość",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Thinking, Fast And Slow Daniel Kahneman",
-        "brand": "Penguin",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Thinking, Fast and Slow wer. angielska</h1><h2>Daniel Kahneman</h2> <ul>\n<li>\nWydawca: Penguin Books Ltd\n</li>\n<li>\nRok wydania: 2011\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nIlość",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Essential Grammar In Use Supplementary Exercis W..",
-        "brand": "Cambridge University Press",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Essential Grammar in Use Supplementary Exercis with answers</h1><h2>Helen Naylor, Raymond Murphy</h2> <ul>\n<li>\nWydawca: Cambridge University Press\n</li>\n<li>\nRok wydania: 2022",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Work Rules! Bock Laszlo",
-        "brand": "John Murray",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Work Rules!</h1><h2>Bock Laszlo</h2> <ul>\n<li>\nWydawca: John Murray\n</li>\n<li>\nRok wydania: 2022\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nIlość stron: 406\n</li>\n</ul>\n <p>NEW YORK ",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Wine Folly Magnum Edition Madeline..",
-        "brand": "Penguin",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Wine Folly Magnum Edition</h1><h2>Madeline Puckette, Justin Hammack</h2> <ul>\n<li>\nWydawca: Penguin Books\n</li>\n<li>\nRok wydania: 2023\n</li>\n<li>\nOprawa: Twarda\n</li>\n<li>\nForm",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Indiana Jones I Królestwo Kryształowej Czaszki Bd",
-        "brand": "ImageMovers Digital",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>INDIANA JONES I KRÓLESTWO KRYSZTAŁOWEJ CZASZKI BLU-RAY</h1>\n<p>[POLSKI LEKTOR I POLSKIE NAPISY]</p>\n<h2>OPIS:</h2>\n<p>Indiana Jones i Królestwo Kryształowej Czaszki ukazuje Ind",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Sonnets",
-        "brand": "Vintage Classics",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Sonnets. Vintage Classics Library</h1><h2>William Shakespeare</h2> <ul>\n<li>\nWydawca: Penguin\n</li>\n<li>\nRok wydania: 2020\n</li>\n<li>\nOprawa: Miękka\n</li>\n</ul>\n <p>'Love alter",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Diary Of A Wimpy Kid The Long Haul Jeff Kinney",
-        "brand": "Penguin",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Diary of a Wimpy Kid. Book 9. Long Haul</h1><h2>Jeff Kinney</h2> <ul>\n<li>\nWydawca: Puffin Books\n</li>\n<li>\nRok wydania: 2016\n</li>\n<li>\nOprawa: Miękka\n</li>\n</ul>\n <p>\nA famil",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Diary Of A Wimpy Kid The Ugly Truth Jeff Kinney",
-        "brand": "Puffin Books",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Diary of a Wimpy Kid The Ugly Truth</h1><h2>Jeff Kinney</h2> <ul>\n<li>\nWydawca: Puffin Books\n</li>\n<li>\nRok wydania: 2023\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nFormat: 13.0x20.0",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Diary Of A Wimpy Kid The Ugly Truth Jeff Kinney",
-        "brand": "Puffin Books",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Diary of a Wimpy Kid The Ugly Truth</h1><h2>Jeff Kinney</h2> <ul>\n<li>\nWydawca: Puffin Books\n</li>\n<li>\nRok wydania: 2023\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nFormat: 13.0x20.0",
-        "category": "Books & Media"
-      },
-      {
-        "title": "The Hate U Give Angie Thomas",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>The Hate U Give</h1><h2>Angie Thomas</h2> <ul>\n<li>\nWydawca: Walker\n</li>\n<li>\nRok wydania: 2022\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nIlość stron: 464\n</li>\n</ul>\n <p>A powerfu",
-        "category": "Books & Media"
-      },
-      {
-        "title": "The Hunger Games 2 Catching Fire",
-        "brand": "Scholastic",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>The Hunger Games 2 Catching Fire</h1><h2>Suzanne Collins</h2> <ul>\n<li>\nWydawca: Scholastic\n</li>\n<li>\nRok wydania: 2023\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nFormat: 13.0x20.0c",
-        "category": "Books & Media"
-      },
-      {
-        "title": "One Of Us Is Next Karen Mcmanus",
-        "brand": "Penguin",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>One Of Us Is Next</h1><h2>Karen McManus</h2> <ul>\n<li>\nWydawca: Penguin Books\n</li>\n<li>\nRok wydania: 2022\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nIlość stron: 384\n</li>\n</ul>\n <p",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Daisy Jones And The Six Reid..",
-        "brand": "Arrow",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Daisy Jones and The Six</h1><h2>Reid Taylor Reid Taylor Reid Taylor Jenkins Jenkins Jenkins</h2> <ul>\n<li>\nWydawca: Nowa Era\n</li>\n<li>\nRok wydania: 2022\n</li>\n<li>\nOprawa: Mię",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Into The Wild Jon Krakauer",
-        "brand": "PAN Books",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Into the wild</h1><h2>Jon Krakauer</h2> <ul>\n<li>\nWydawca: PAN Books\n</li>\n<li>\nRok wydania: 2022\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nIlość stron: 212\n</li>\n</ul>\n <p>Jon Krak",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Podróże W Czasie James Gleick",
-        "brand": "Zysk i S-ka",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Podróże w czasie</h1><h2>James Gleick</h2> <ul>\n<li>\nWydawca: Zysk i S-ka\n</li>\n<li>\nRok wydania: 2018\n</li>\n<li>\nOprawa: twarda z obwolutą\n</li>\n<li>\nIlość stron: 408\n</li>\n</",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Bridget Jones`s Diary Helen Fielding",
-        "brand": "Picador",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Bridget Jones`s Diary</h1><h2>Helen Fielding</h2> <ul>\n<li>\nWydawca: Picador\n</li>\n<li>\nRok wydania: 2022\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nIlość stron: 310\n</li>\n</ul>\n <p>",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Bridget Jones`s Diary Helen Fielding",
-        "brand": "Picador",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Bridget Jones`s Diary</h1><h2>Helen Fielding</h2> <ul>\n<li>\nWydawca: Picador\n</li>\n<li>\nRok wydania: 2022\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nIlość stron: 310\n</li>\n</ul>\n <p>",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Bridget Jones`s Diary Helen Fielding",
-        "brand": "Picador",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Bridget Jones`s Diary</h1><h2>Helen Fielding</h2> <ul>\n<li>\nWydawca: Picador\n</li>\n<li>\nRok wydania: 2022\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nIlość stron: 310\n</li>\n</ul>\n <p>",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Start With Why Simon Sinek",
-        "brand": "Penguin",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Start With Why</h1><h2>Simon Sinek</h2> <ul>\n<li>\nWydawca: Penguin Books\n</li>\n<li>\nRok wydania: 2022\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nIlość stron: 246\n</li>\n</ul>\n <p>Simo",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Start With Why Simon Sinek",
-        "brand": "Penguin",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Start With Why</h1><h2>Simon Sinek</h2> <ul>\n<li>\nWydawca: Penguin Books\n</li>\n<li>\nRok wydania: 2022\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nIlość stron: 246\n</li>\n</ul>\n <p>Simo",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Start With Why Simon Sinek",
-        "brand": "Penguin",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Start With Why</h1><h2>Simon Sinek</h2> <ul>\n<li>\nWydawca: Penguin Books\n</li>\n<li>\nRok wydania: 2022\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nIlość stron: 246\n</li>\n</ul>\n <p>Simo",
-        "category": "Books & Media"
-      },
-      {
-        "title": "100 Things To Know About History Federico..",
-        "brand": "Usborne",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>100 things to know about history</h1><h2>Federico Mariani, Polo Parko</h2> <ul>\n<li>\nWydawca: Usborne\n</li>\n<li>\nRok wydania: 2021\n</li>\n<li>\nOprawa: Twarda\n</li>\n<li>\nFormat: ",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Hyperfocus Bailey Chris",
-        "brand": "Macmillan",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Hyperfocus</h1><h2>Bailey Chris</h2> <ul>\n<li>\nWydawca: Macmillan\n</li>\n<li>\nRok wydania: 2021\n</li>\n<li>\nOprawa: Miękka\n</li>\n<li>\nIlość stron: 244\n</li>\n</ul>\n <p>A practical",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Essential Grammar In Use Supplementary Exercis W..",
-        "brand": "Cambridge University Press",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Essential Grammar in Use Supplementary Exercis with answers</h1><h2>Helen Naylor, Raymond Murphy</h2> <ul>\n<li>\nWydawca: Cambridge University Press\n</li>\n<li>\nRok wydania: 2022",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Eyes Open 4 Workbook Practice Anderson...",
-        "brand": "Cambridge University Press",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Eyes Open 4 Workbook + Online Practice</h1><h2>Anderson Vicki</h2> <ul>\n<li>\nWydawca: Cambridge University Press\n</li>\n<li>\nRok wydania: 2022\n</li>\n<li>\nOprawa: Miękka\n</li>\n<l",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Eyes Open 3 Workbook Practice Vicki..",
-        "brand": "Cambridge University Press",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Eyes Open 3 WB with Online Practice</h1><h2>Vicki Anderson, With Eoin Higgins</h2> <ul>\n<li>\nWydawca: Cambridge University Press\n</li>\n<li>\nRok wydania: 2015\n</li>\n<li>\nOprawa:",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Practice Tests Plus Cambridge Advanced 2 Key",
-        "brand": "Pearson",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Cambridge Advanced Practice Tests Plus New Edition (2015) Students' Book with Key</h1><h2>praca zbiorowa</h2> <ul>\n<li>\nWydawca: PEARSON\n</li>\n<li>\nOprawa: Nie dotyczy\n</li>\n<l",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Praktyczny przewodnik po konstelacjach rodzinnych",
-        "brand": "New Dawn",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Praktyczny przewodnik po konstelacjach rodzinnych</h1>\n<p>Autor: <b>Joy Manne</b></p><p>EAN: <b>9788392809814</b></p><p>Typ publikacji: <b>książka</b></p><p>Strony: <b>80</b></",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Truskawki przekąski obiady desery napoje",
-        "brand": "Olimp Media",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Truskawki - przekąski, obiady, desery, napoje</h1>\n<p>Podtytuł: <b>przekąski, obiady, desery, napoje</b></p><p>Autor: <b>praca zbiorowa</b></p><p>EAN: <b>9788377071861</b></p><",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Byle Zapomnieć Folia Lektor Klasyk Sklep",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<p><b>WITAM.</b></p><p><b>PRZEDMIOTEM AUKCJI JEST UNIKAT NA DVD</b></p><p><b>BYLE ZAPOMNIEĆ&#xa0; [DVD]</b></p><p><b>KLASYKA</b></p><p><b>FILM Z&#xa0; POLSKIMI NAPISAMI LUB POLSKIM",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Poptropica English Islands 2 Komplet",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Poptropica English Islands 2 KOMPLET (Podręcznik + Ćwiczeniówka)</h1> <h2>Podręcznik + zeszyt ćwiczeń&#xa0;Poptropica English Islands 2</h2><p><b>Komplet podręcznika i ćwiczeni",
-        "category": "Books & Media"
-      },
-      {
-        "title": "No Limits: Blow The Cap Off Your Capacity",
-        "brand": "Hachette",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>NO LIMITS: BLOW THE CAP OFF YOUR CAPACITY</h1> <ul><li><b>Wydawca:&#xa0;</b>Hachette Book</li><li><b>Autor:&#xa0;</b>John C. Maxwell</li><li><b>Rok wydania:</b> 2017</li><li><b",
-        "category": "Books & Media"
       }
     ]
   },
@@ -14512,17 +14512,17 @@
   "focusedProductCoverage": {
     "televisions": 61,
     "smartphones": 64,
-    "playstationConsoles": 94,
-    "gamingConsoles": 177,
+    "playstationConsoles": 95,
+    "gamingConsoles": 178,
     "fashionClothing": 159,
     "tennisShoes": 47,
-    "fashionSneakers": 303,
+    "fashionSneakers": 300,
     "sportsFootwear": 242
   },
   "productCompleteness": {
-    "withTrackedHttpsLinks": 22067,
-    "withImages": 22067,
-    "withPositivePrices": 22067
+    "withTrackedHttpsLinks": 22097,
+    "withImages": 22097,
+    "withPositivePrices": 22097
   },
   "sources": [
     {
