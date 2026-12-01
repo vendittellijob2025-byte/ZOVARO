@@ -6,6 +6,8 @@ import { promisify } from "node:util";
 const execFileAsync = promisify(execFile);
 const ROOT = process.cwd();
 const OUTPUT = process.argv[2] || "zovaro-social-videos";
+const MODE = process.argv[3] || "all";
+if (!["all", "advertiser-only"].includes(MODE)) throw new Error("Unknown video mode: " + MODE);
 const WIDTH = 1080, HEIGHT = 1920, DURATION = 40, FPS = 30;
 const FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf";
 const MUSIC_DEFAULT = "assets/ZOVARO_AFFILIATE.MP3";
@@ -167,6 +169,7 @@ const luxuryScenes=[
 ];
 
 const results=[];
+if (MODE !== "advertiser-only") {
 const jobVideoNames=["ZOVARO-JOBS-DAILY"];
 for (let index=0; index<jobVideoNames.length; index++) {
   const job=selectedJobs[index];
@@ -194,6 +197,8 @@ if (await fs.access(MUSIC_LUXURY).then(()=>true).catch(()=>false)) {
   console.log("LUXURY video skipped: approved audio file is not yet present at "+MUSIC_LUXURY);
 }
 
+}
+
 results.push(await makeVideo({
   name:"ZOVARO-ADVERTISERS-DAILY",
   background:"assets/job-visual.png",
@@ -213,6 +218,6 @@ await fs.writeFile(path.join(OUTPUT,"captions.json"),JSON.stringify({
   createdAt:new Date().toISOString(),
   videos:results.map(item=>({file:path.basename(item.file),duration:item.duration,musicSource:item.music,caption:item.caption,hashtags:item.hashtags}))
 },null,2)+"\n","utf8");
-console.log("ZOVARO daily category videos generated.");
+console.log(MODE === "advertiser-only" ? "ZOVARO fixed advertiser subscription video generated." : "ZOVARO daily category videos generated.");
 for(const item of results)console.log(path.basename(item.file)+": "+item.duration.toFixed(1)+"s; audio="+item.music);
 if(results.some(item=>item.music===MUSIC_DEFAULT&&item.file.includes("LUXURY")))console.log("Luxury audio fallback in use: upload the approved Suno track as assets/ZOVARO_LUXURY.MP3 to use it automatically.");

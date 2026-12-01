@@ -3,7 +3,7 @@ import path from "node:path";
 
 const SELECTED_PATH = "data/selected-products.json";
 const CACHE_DIR = ".zovaro-image-cache";
-const REQUIRED = 24;
+const REQUIRED = 18;
 const MAX_BYTES = 15 * 1024 * 1024;
 const headers = {
   "User-Agent": "Mozilla/5.0 (compatible; ZOVARO-AffiliatePublisher/1.0)",
@@ -14,13 +14,18 @@ const data = JSON.parse(await fs.readFile(SELECTED_PATH, "utf8"));
 const selectedCandidates = Array.isArray(data.products) ? data.products : [];
 const catalog = JSON.parse(await fs.readFile("data/catalog.json", "utf8"));
 const catalogCandidates = Array.isArray(catalog.products) ? catalog.products : [];
-const seenIds = new Set(selectedCandidates.map(p => String(p?.id || "")));
-const candidates = [
-  ...selectedCandidates,
-  ...catalogCandidates.filter(p => p?.id && !seenIds.has(String(p.id)))
-];
+const selectedCategories = [...new Set(selectedCandidates
+  .map(product => String(product?.englishCategory || product?.category || "").trim())
+  .filter(Boolean))];
+if (selectedCategories.length !== 3) {
+  throw new Error("Image preflight requires exactly three selected SHOP categories; found " + selectedCategories.length + ".");
+}
+const selectedIds = new Set(selectedCandidates.map(product => String(product?.id || product?.productId || "")));
+const eligibleProduct = product =>
+  product && (product.id || product.productId) && product.joinedStatus === true &&
+  typeof product.clickUrl === "string" && product.clickUrl.startsWith("https://") &&
+  typeof product.imageLink === "string";
 await fs.mkdir(CACHE_DIR, { recursive: true });
-
 function safeId(value) {
   return String(value || "product").replace(/[^a-zA-Z0-9_-]/g, "_").slice(0, 100);
 }
@@ -71,34 +76,52 @@ async function probeAndCache(product) {
   return { ok: false, reason: lastReason };
 }
 
-const eligible = candidates.filter(p =>
-  p && p.id && p.joinedStatus === true &&
-  typeof p.clickUrl === "string" && p.clickUrl.startsWith("https://") &&
-  typeof p.imageLink === "string"
-);
-
 const approved = [];
 const rejected = [];
-for (const product of eligible) {
-  const result = await probeAndCache(product);
-  if (result.ok) {
-    approved.push({ ...product, preflightImagePath: result.cachePath });
-    console.log("IMAGE_PREFLIGHT_OK", product.id, result.bytes, result.contentType);
-  } else {
-    rejected.push({ id: product.id, title: product.englishTitle || product.title, reason: result.reason });
-    console.warn("IMAGE_PREFLIGHT_REJECTED", product.id, result.reason);
+for (const category of selectedCategories) {
+  const categoryKey = String(category).trim();
+  const selectedForCategory = selectedCandidates.filter(product =>
+    String(product.englishCategory || product.category || "").trim() === categoryKey
+  );
+  const fallbackForCategory = catalogCandidates.filter(product =>
+    String(product.englishCategory || product.category || "").trim() === categoryKey &&
+    !selectedIds.has(String(product.id || "")) &&
+    eligibleProduct(product)
+  );
+  const categoryCandidates = [...selectedForCategory, ...fallbackForCategory];
+  const seenCategoryIds = new Set();
+  let categoryApproved = 0;
+
+  for (const product of categoryCandidates) {
+    const id = String(product.id || product.productId || "");
+    if (!eligibleProduct(product) || !id || seenCategoryIds.has(id)) continue;
+    seenCategoryIds.add(id);
+    const result = await probeAndCache(product);
+    if (result.ok) {
+      approved.push({ ...product, preflightImagePath: result.cachePath });
+      categoryApproved++;
+      console.log("IMAGE_PREFLIGHT_OK", categoryKey, id, result.bytes, result.contentType);
+    } else {
+      rejected.push({ id, category: categoryKey, title: product.englishTitle || product.title, reason: result.reason });
+      console.warn("IMAGE_PREFLIGHT_REJECTED", categoryKey, id, result.reason);
+    }
+    if (categoryApproved >= REQUIRED / 3) break;
   }
-  if (approved.length >= REQUIRED) break;
+
+  if (categoryApproved < REQUIRED / 3) {
+    console.error(JSON.stringify({
+      category: categoryKey,
+      required: REQUIRED / 3,
+      accessible: categoryApproved,
+      rejected: rejected.filter(item => item.category === categoryKey)
+    }, null, 2));
+    throw new Error("Image preflight blocked SHOP category " + categoryKey + ": only " +
+      categoryApproved + " of " + (REQUIRED / 3) + " product images are accessible.");
+  }
 }
 
-if (approved.length < REQUIRED) {
-  console.error(JSON.stringify({
-    required: REQUIRED,
-    accessible: approved.length,
-    rejectedCount: rejected.length,
-    rejected: rejected.slice(0, 40)
-  }, null, 2));
-  throw new Error("Image preflight blocked video generation: only " + approved.length + " of " + REQUIRED + " required affiliate product images are accessible. No SHOP videos will be generated or published.");
+if (approved.length !== REQUIRED) {
+  throw new Error("Image preflight expected " + REQUIRED + " approved products across three categories; got " + approved.length + ".");
 }
 
 data.products = approved;
@@ -110,5 +133,18 @@ data.imagePreflight = {
   rejectedCount: rejected.length,
   rejected: rejected.slice(0, 100)
 };
+const HISTORY_PATH = "data/social-product-history.json";
+let historyRecords = [];
+try {
+  const parsedHistory = JSON.parse(await fs.readFile(HISTORY_PATH, "utf8"));
+  if (Array.isArray(parsedHistory)) historyRecords = parsedHistory;
+} catch {}
+const rotationDate = String(data.date || selectedCandidates[0]?.date || new Date().toISOString().slice(0, 10));
+const actualProductIds = approved.map(product => String(product.id || product.productId)).filter(Boolean);
+const historyIndex = historyRecords.findIndex(record => String(record.date || "") === rotationDate);
+if (historyIndex >= 0) historyRecords[historyIndex] = { ...historyRecords[historyIndex], productIds: actualProductIds };
+else historyRecords.push({ date: rotationDate, productIds: actualProductIds });
+await fs.writeFile(HISTORY_PATH, JSON.stringify(historyRecords, null, 2) + "\n", "utf8");
+
 await fs.writeFile(SELECTED_PATH, JSON.stringify(data, null, 2) + "\n", "utf8");
 console.log("IMAGE_PREFLIGHT_PASSED", approved.length, "official affiliate images cached locally. Video generation may start.");
