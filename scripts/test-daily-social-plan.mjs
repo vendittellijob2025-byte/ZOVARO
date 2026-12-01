@@ -39,7 +39,7 @@ assert.match(generator, /ZOVARO-LUXURY-DAILY/);
 assert.match(generator, /MUSIC_JOB/);
 assert.match(generator, /MUSIC_LUXURY/);
 assert.match(generator, /LUXURY WATCHES & JEWELRY/);
-assert.match(generator, /Luxury Cars & Hypercars/);
+assert.match(generator, /LUXURY CARS & HYPERCARS/);
 assert.doesNotMatch(generator, /guideJobs|olderPreviouslyVerifiedJobs|ZOVARO-ADVERTISERS-DAILY|Private Helicopters & Aviation|Yachts & Boats/);
 
 assert.match(publisher, /shopVideos\.length !== 1/);
