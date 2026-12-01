@@ -60,6 +60,7 @@ for (const job of jobs) {
     if (pageText.includes(normalize(job.sourceTitle))) {
       job.status = "open";
       job.verifiedAt = TODAY;
+      job.lastVerifiedAt = new Date().toISOString();
       job.statusReason = "";
       job.verificationNote = "Official employer source checked on " + TODAY + "; the role title is still present on the source page.";
       open++;
