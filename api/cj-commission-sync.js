@@ -170,11 +170,20 @@ export default async function handler(req, res) {
       "INSERT INTO cj_sync_state(state_key,state_value,updated_at) VALUES(?,?,?) ON CONFLICT(state_key) DO UPDATE SET state_value=excluded.state_value, updated_at=excluded.updated_at",
       ["last_synced_at", new Date().toISOString(), new Date().toISOString()]
     );
+    const summary = {
+      pages_read: pages,
+      records_received: received,
+      records_upserted: saved,
+      sale_records: sales,
+      lead_records: leads,
+      backfill_window_days: BACKFILL_DAYS
+    };
+    // Emit a privacy-safe operational summary so the daily import can be
+    // verified in Vercel runtime logs without exposing order or shopper data.
+    console.log("ZOVARO_CJ_D1_SYNC_COMPLETED", JSON.stringify(summary));
     return res.status(200).json({
-      success: true, publisher_cid: PUBLISHER_CID, pages_read: pages,
-      records_received: received, records_upserted: saved,
-      sale_records: sales, lead_records: leads, max_commission_id: latestCursor,
-      backfill_window_days: BACKFILL_DAYS, completed_at: new Date().toISOString()
+      success: true, publisher_cid: PUBLISHER_CID, ...summary,
+      max_commission_id: latestCursor, completed_at: new Date().toISOString()
     });
   } catch (error) {
     console.error("ZOVARO CJ D1 commission sync error:", error);
