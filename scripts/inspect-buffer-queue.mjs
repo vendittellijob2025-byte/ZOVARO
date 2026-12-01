@@ -24,6 +24,11 @@ const ig=channels.find(x=>x.service?.toLowerCase()==="instagram"&&x.name==="zova
 if(!tt||!ig)throw new Error("Expected ZOVARO TikTok and Instagram channels were not found.");
 const channelIds=[tt.id,ig.id];
 const query='query { posts(first:100,input:{organizationId:"'+orgs[0].id+'",filter:{channelIds:'+JSON.stringify(channelIds)+'}}) { edges { node { id text dueAt channelId assets { ... on VideoAsset { source } } } } pageInfo { hasNextPage endCursor } } }';
+const mutationSchema=await gql('query { __type(name:"Mutation") { fields { name args { name type { kind name ofType { kind name ofType { kind name } } } } } } }',"Buffer mutation schema");
+const postMutations=(mutationSchema?.__type?.fields||[])
+  .filter(field=>/post/i.test(field.name))
+  .map(field=>({name:field.name,args:field.args}));
+console.log("BUFFER POST MUTATIONS",JSON.stringify(postMutations));
 const data=await gql(query,"scheduled posts");
 const posts=(data?.posts?.edges||[]).map(x=>x.node);
 const names=new Map([[tt.id,tt.name],[ig.id,ig.name]]);
