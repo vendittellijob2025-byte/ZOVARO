@@ -26,6 +26,8 @@ on:
       - "lib/cj-d1.js"
       - "scripts/test-affiliate-attribution-safety.mjs"
       - "scripts/test-cj-tracking-hosts.mjs"
+      - "scripts/test-lead-sales-tracking-doc.mjs"
+      - "LEAD-SALES-TRACKING.md"
       - ".github/workflows/affiliate-attribution-safety.yml"
   workflow_dispatch:
 
