@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-01T04:58:07.824Z",
-  "selectedProductCount": 22097,
-  "inventoryProductCount": 199542,
+  "generatedAt": "2026-12-02T02:15:01.482Z",
+  "selectedProductCount": 22234,
+  "inventoryProductCount": 200241,
   "uniqueAdvertiserCount": 25,
   "categories": [
     {
@@ -157,14 +157,14 @@
     },
     {
       "name": "Appliances",
-      "productCount": 21,
+      "productCount": 24,
       "unclassifiedProductCount": 1,
       "browseTree": [
         {
           "name": "Kitchen Appliances",
           "path": "Kitchen Appliances",
-          "productCount": 6,
-          "directProductCount": 4,
+          "productCount": 7,
+          "directProductCount": 5,
           "children": [
             {
               "name": "Coffee Machines",
@@ -263,8 +263,8 @@
         {
           "name": "Floor Care",
           "path": "Floor Care",
-          "productCount": 6,
-          "directProductCount": 2,
+          "productCount": 7,
+          "directProductCount": 3,
           "children": [
             {
               "name": "Vacuum Cleaners",
@@ -299,7 +299,7 @@
         {
           "name": "Climate Control",
           "path": "Climate Control",
-          "productCount": 8,
+          "productCount": 9,
           "directProductCount": 0,
           "children": [
             {
@@ -319,8 +319,8 @@
             {
               "name": "Heaters",
               "path": "Climate Control > Heaters",
-              "productCount": 8,
-              "directProductCount": 8,
+              "productCount": 9,
+              "directProductCount": 9,
               "children": []
             },
             {
@@ -580,8 +580,8 @@
         {
           "name": "Car Accessories",
           "path": "Car Accessories",
-          "productCount": 1260,
-          "directProductCount": 1252,
+          "productCount": 1258,
+          "directProductCount": 1250,
           "children": [
             {
               "name": "Interior Accessories",
@@ -760,8 +760,8 @@
         {
           "name": "Vehicle Tools",
           "path": "Vehicle Tools",
-          "productCount": 107,
-          "directProductCount": 106,
+          "productCount": 106,
+          "directProductCount": 105,
           "children": [
             {
               "name": "Diagnostic Tools",
@@ -1047,14 +1047,14 @@
         {
           "name": "Car Parts",
           "path": "Car Parts",
-          "productCount": 144,
+          "productCount": 147,
           "directProductCount": 0,
           "children": [
             {
               "name": "Mirrors & Glass",
               "path": "Car Parts > Mirrors & Glass",
-              "productCount": 0,
-              "directProductCount": 0,
+              "productCount": 3,
+              "directProductCount": 3,
               "children": []
             },
             {
@@ -1219,8 +1219,8 @@
     },
     {
       "name": "Babies",
-      "productCount": 428,
-      "unclassifiedProductCount": 36,
+      "productCount": 430,
+      "unclassifiedProductCount": 38,
       "browseTree": [
         {
           "name": "Baby Clothing",
@@ -1831,8 +1831,8 @@
     },
     {
       "name": "Beauty",
-      "productCount": 1812,
-      "unclassifiedProductCount": 270,
+      "productCount": 1815,
+      "unclassifiedProductCount": 273,
       "browseTree": [
         {
           "name": "Beauty Accessories & Tools",
@@ -2647,7 +2647,7 @@
     },
     {
       "name": "Electronics",
-      "productCount": 425,
+      "productCount": 428,
       "unclassifiedProductCount": 28,
       "browseTree": [
         {
@@ -3103,14 +3103,14 @@
         {
           "name": "Audio",
           "path": "Audio",
-          "productCount": 176,
-          "directProductCount": 75,
+          "productCount": 179,
+          "directProductCount": 77,
           "children": [
             {
               "name": "Headphones",
               "path": "Audio > Headphones",
-              "productCount": 89,
-              "directProductCount": 89,
+              "productCount": 90,
+              "directProductCount": 90,
               "children": []
             },
             {
@@ -3485,7 +3485,7 @@
     {
       "name": "Fashion",
       "productCount": 1801,
-      "unclassifiedProductCount": 177,
+      "unclassifiedProductCount": 176,
       "browseTree": [
         {
           "name": "Clothing",
@@ -3732,14 +3732,14 @@
         {
           "name": "Shoes",
           "path": "Shoes",
-          "productCount": 986,
-          "directProductCount": 52,
+          "productCount": 985,
+          "directProductCount": 54,
           "children": [
             {
               "name": "Sneakers",
               "path": "Shoes > Sneakers",
-              "productCount": 300,
-              "directProductCount": 300,
+              "productCount": 297,
+              "directProductCount": 297,
               "children": []
             },
             {
@@ -3759,8 +3759,8 @@
             {
               "name": "Sandals",
               "path": "Shoes > Sandals",
-              "productCount": 105,
-              "directProductCount": 105,
+              "productCount": 104,
+              "directProductCount": 104,
               "children": []
             },
             {
@@ -3794,8 +3794,8 @@
             {
               "name": "Kids' Shoes",
               "path": "Shoes > Kids' Shoes",
-              "productCount": 19,
-              "directProductCount": 19,
+              "productCount": 20,
+              "directProductCount": 20,
               "children": []
             }
           ]
@@ -3917,7 +3917,7 @@
         {
           "name": "Accessories",
           "path": "Accessories",
-          "productCount": 446,
+          "productCount": 448,
           "directProductCount": 15,
           "children": [
             {
@@ -3958,8 +3958,8 @@
             {
               "name": "Hair Accessories",
               "path": "Accessories > Hair Accessories",
-              "productCount": 96,
-              "directProductCount": 96,
+              "productCount": 98,
+              "directProductCount": 98,
               "children": []
             },
             {
@@ -4821,13 +4821,13 @@
     },
     {
       "name": "Health & Wellness",
-      "productCount": 1267,
-      "unclassifiedProductCount": 321,
+      "productCount": 1387,
+      "unclassifiedProductCount": 331,
       "browseTree": [
         {
           "name": "Nutrition",
           "path": "Nutrition",
-          "productCount": 317,
+          "productCount": 320,
           "directProductCount": 0,
           "children": [
             {
@@ -4840,7 +4840,7 @@
             {
               "name": "Sports Supplements",
               "path": "Nutrition > Sports Supplements",
-              "productCount": 37,
+              "productCount": 40,
               "directProductCount": 10,
               "children": [
                 {
@@ -4867,8 +4867,8 @@
                 {
                   "name": "Post-Workout",
                   "path": "Nutrition > Sports Supplements > Post-Workout",
-                  "productCount": 5,
-                  "directProductCount": 5,
+                  "productCount": 8,
+                  "directProductCount": 8,
                   "children": []
                 },
                 {
@@ -5134,7 +5134,7 @@
         {
           "name": "Wellness",
           "path": "Wellness",
-          "productCount": 280,
+          "productCount": 325,
           "directProductCount": 0,
           "children": [
             {
@@ -5154,14 +5154,14 @@
             {
               "name": "Massage & Relaxation",
               "path": "Wellness > Massage & Relaxation",
-              "productCount": 8,
+              "productCount": 32,
               "directProductCount": 0,
               "children": [
                 {
                   "name": "Massage Guns",
                   "path": "Wellness > Massage & Relaxation > Massage Guns",
-                  "productCount": 8,
-                  "directProductCount": 8,
+                  "productCount": 32,
+                  "directProductCount": 32,
                   "children": []
                 }
               ]
@@ -5169,14 +5169,14 @@
             {
               "name": "Alternative Therapies",
               "path": "Wellness > Alternative Therapies",
-              "productCount": 269,
+              "productCount": 289,
               "directProductCount": 5,
               "children": [
                 {
                   "name": "Essential Oils",
                   "path": "Wellness > Alternative Therapies > Essential Oils",
-                  "productCount": 264,
-                  "directProductCount": 264,
+                  "productCount": 284,
+                  "directProductCount": 284,
                   "children": []
                 }
               ]
@@ -5184,8 +5184,8 @@
             {
               "name": "Sleep & Relaxation",
               "path": "Wellness > Sleep & Relaxation",
-              "productCount": 3,
-              "directProductCount": 1,
+              "productCount": 4,
+              "directProductCount": 2,
               "children": [
                 {
                   "name": "Sleep Masks",
@@ -5199,8 +5199,8 @@
             {
               "name": "Sleep & Relaxation",
               "path": "Wellness > Sleep & Relaxation",
-              "productCount": 3,
-              "directProductCount": 1,
+              "productCount": 4,
+              "directProductCount": 2,
               "children": []
             }
           ]
@@ -5296,14 +5296,14 @@
         {
           "name": "Oral Hygiene",
           "path": "Oral Hygiene",
-          "productCount": 229,
+          "productCount": 276,
           "directProductCount": 40,
           "children": [
             {
               "name": "Toothbrushes",
               "path": "Oral Hygiene > Toothbrushes",
-              "productCount": 138,
-              "directProductCount": 138,
+              "productCount": 185,
+              "directProductCount": 185,
               "children": []
             },
             {
@@ -5467,7 +5467,7 @@
         {
           "name": "First Aid & Wound Care",
           "path": "First Aid & Wound Care",
-          "productCount": 11,
+          "productCount": 26,
           "directProductCount": 0,
           "children": [
             {
@@ -5536,8 +5536,8 @@
             {
               "name": "Hot & Cold Therapies",
               "path": "First Aid & Wound Care > Hot & Cold Therapies",
-              "productCount": 3,
-              "directProductCount": 3,
+              "productCount": 18,
+              "directProductCount": 18,
               "children": []
             }
           ]
@@ -5618,7 +5618,7 @@
     },
     {
       "name": "Home & Living",
-      "productCount": 1773,
+      "productCount": 1774,
       "unclassifiedProductCount": 120,
       "browseTree": [
         {
@@ -5724,8 +5724,8 @@
         {
           "name": "Bedding & Bath",
           "path": "Bedding & Bath",
-          "productCount": 49,
-          "directProductCount": 49,
+          "productCount": 50,
+          "directProductCount": 50,
           "children": [
             {
               "name": "Sheets & Pillowcases",
@@ -5781,8 +5781,8 @@
         {
           "name": "Home Décor",
           "path": "Home Décor",
-          "productCount": 1278,
-          "directProductCount": 1209,
+          "productCount": 1282,
+          "directProductCount": 1226,
           "children": [
             {
               "name": "Wall Art",
@@ -5815,8 +5815,8 @@
             {
               "name": "Decorative Objects",
               "path": "Home Décor > Decorative Objects",
-              "productCount": 64,
-              "directProductCount": 64,
+              "productCount": 51,
+              "directProductCount": 51,
               "children": []
             },
             {
@@ -5874,8 +5874,8 @@
         {
           "name": "Cleaning & Household",
           "path": "Cleaning & Household",
-          "productCount": 55,
-          "directProductCount": 4,
+          "productCount": 49,
+          "directProductCount": 3,
           "children": [
             {
               "name": "Cleaning Tools",
@@ -5908,8 +5908,8 @@
             {
               "name": "Air Fresheners",
               "path": "Cleaning & Household > Air Fresheners",
-              "productCount": 50,
-              "directProductCount": 50,
+              "productCount": 45,
+              "directProductCount": 45,
               "children": []
             }
           ]
@@ -5917,7 +5917,7 @@
         {
           "name": "Lighting",
           "path": "Lighting",
-          "productCount": 3,
+          "productCount": 5,
           "directProductCount": 0,
           "children": [
             {
@@ -5937,8 +5937,8 @@
             {
               "name": "Desk Lamps",
               "path": "Lighting > Desk Lamps",
-              "productCount": 1,
-              "directProductCount": 1,
+              "productCount": 3,
+              "directProductCount": 3,
               "children": []
             },
             {
@@ -5998,13 +5998,13 @@
     {
       "name": "Industrial & Scientific",
       "productCount": 1780,
-      "unclassifiedProductCount": 1057,
+      "unclassifiedProductCount": 1063,
       "browseTree": [
         {
           "name": "Industrial Machinery",
           "path": "Industrial Machinery",
-          "productCount": 267,
-          "directProductCount": 238,
+          "productCount": 264,
+          "directProductCount": 235,
           "children": [
             {
               "name": "Manufacturing Equipment",
@@ -6161,14 +6161,14 @@
         {
           "name": "3D Printing & Additive Manufacturing",
           "path": "3D Printing & Additive Manufacturing",
-          "productCount": 415,
+          "productCount": 412,
           "directProductCount": 0,
           "children": [
             {
               "name": "3D Printer Filament",
               "path": "3D Printing & Additive Manufacturing > 3D Printer Filament",
-              "productCount": 244,
-              "directProductCount": 244,
+              "productCount": 243,
+              "directProductCount": 243,
               "children": []
             },
             {
@@ -6181,8 +6181,8 @@
             {
               "name": "Laser Engraving Equipment",
               "path": "3D Printing & Additive Manufacturing > Laser Engraving Equipment",
-              "productCount": 26,
-              "directProductCount": 26,
+              "productCount": 23,
+              "directProductCount": 23,
               "children": []
             },
             {
@@ -6195,8 +6195,8 @@
             {
               "name": "Laser Engraving Materials",
               "path": "3D Printing & Additive Manufacturing > Laser Engraving Materials",
-              "productCount": 10,
-              "directProductCount": 10,
+              "productCount": 11,
+              "directProductCount": 11,
               "children": []
             }
           ]
@@ -6550,8 +6550,8 @@
     },
     {
       "name": "Pets",
-      "productCount": 93,
-      "unclassifiedProductCount": 34,
+      "productCount": 94,
+      "unclassifiedProductCount": 35,
       "browseTree": [
         {
           "name": "Dogs",
@@ -7326,7 +7326,7 @@
     },
     {
       "name": "Luxury & Prestige",
-      "productCount": 1724,
+      "productCount": 1725,
       "unclassifiedProductCount": 7,
       "browseTree": [
         {
@@ -7601,8 +7601,8 @@
         {
           "name": "Luxury Watches & Jewelry",
           "path": "Luxury Watches & Jewelry",
-          "productCount": 1687,
-          "directProductCount": 1659,
+          "productCount": 1688,
+          "directProductCount": 1660,
           "children": [
             {
               "name": "Rolex",
@@ -8189,7 +8189,7 @@
     {
       "name": "Sports",
       "productCount": 1802,
-      "unclassifiedProductCount": 262,
+      "unclassifiedProductCount": 265,
       "browseTree": [
         {
           "name": "Sports Apparel",
@@ -8751,14 +8751,14 @@
         {
           "name": "Running",
           "path": "Running",
-          "productCount": 230,
+          "productCount": 229,
           "directProductCount": 2,
           "children": [
             {
               "name": "Running Shoes",
               "path": "Running > Running Shoes",
-              "productCount": 228,
-              "directProductCount": 228,
+              "productCount": 227,
+              "directProductCount": 227,
               "children": []
             },
             {
@@ -9373,8 +9373,8 @@
         {
           "name": "Padel",
           "path": "Padel",
-          "productCount": 368,
-          "directProductCount": 295,
+          "productCount": 367,
+          "directProductCount": 294,
           "children": [
             {
               "name": "Padel Rackets",
@@ -9533,7 +9533,7 @@
         {
           "name": "Fishing",
           "path": "Fishing",
-          "productCount": 100,
+          "productCount": 99,
           "directProductCount": 0,
           "children": [
             {
@@ -9560,8 +9560,8 @@
             {
               "name": "Fishing Tackle",
               "path": "Fishing > Fishing Tackle",
-              "productCount": 90,
-              "directProductCount": 90,
+              "productCount": 89,
+              "directProductCount": 89,
               "children": []
             },
             {
@@ -10347,14 +10347,14 @@
     },
     {
       "name": "Toys & Games",
-      "productCount": 441,
+      "productCount": 442,
       "unclassifiedProductCount": 100,
       "browseTree": [
         {
           "name": "Building & Construction",
           "path": "Building & Construction",
-          "productCount": 56,
-          "directProductCount": 54,
+          "productCount": 57,
+          "directProductCount": 55,
           "children": [
             {
               "name": "Building Sets",
@@ -10593,8 +10593,8 @@
     },
     {
       "name": "Travel",
-      "productCount": 64,
-      "unclassifiedProductCount": 22,
+      "productCount": 67,
+      "unclassifiedProductCount": 25,
       "browseTree": [
         {
           "name": "Luggage",
@@ -10885,24 +10885,24 @@
     "Food Delivery & Restaurant Orders",
     "Real Estate"
   ],
-  "otherProductCount": 1794,
+  "otherProductCount": 1793,
   "unknownCategories": [
     {
       "name": "Other",
-      "count": 1794
+      "count": 1793
     }
   ],
   "categoryQuality": {
     "taxonomyNodeCount": 1484,
-    "usedTaxonomyNodeCount": 439,
-    "emptyTaxonomyNodeCount": 1045,
-    "productsWithKnownSubcategory": 17278,
+    "usedTaxonomyNodeCount": 440,
+    "emptyTaxonomyNodeCount": 1044,
+    "productsWithKnownSubcategory": 17389,
     "productsWithInvalidSubcategory": 0,
-    "productsWithoutSubcategory": 4819,
+    "productsWithoutSubcategory": 4845,
     "unclassifiedByCategory": [
       {
         "category": "Industrial & Scientific",
-        "count": 1057
+        "count": 1063
       },
       {
         "category": "Books & Media",
@@ -10910,19 +10910,19 @@
       },
       {
         "category": "Health & Wellness",
-        "count": 321
+        "count": 331
       },
       {
         "category": "Beauty",
-        "count": 270
+        "count": 273
       },
       {
         "category": "Sports",
-        "count": 262
+        "count": 265
       },
       {
         "category": "Fashion",
-        "count": 177
+        "count": 176
       },
       {
         "category": "Home & Living",
@@ -10938,11 +10938,11 @@
       },
       {
         "category": "Babies",
-        "count": 36
+        "count": 38
       },
       {
         "category": "Pets",
-        "count": 34
+        "count": 35
       },
       {
         "category": "Food & Grocery",
@@ -10954,7 +10954,7 @@
       },
       {
         "category": "Travel",
-        "count": 22
+        "count": 25
       },
       {
         "category": "Musical Instruments & Studio",
@@ -10978,26 +10978,26 @@
       }
     ],
     "classificationStatusCounts": {
-      "needs_classification": 4819,
-      "provisional": 17278
+      "needs_classification": 4845,
+      "provisional": 17389
     },
     "amazonReference": {
       "productsWithBrowsePath": 0,
       "productsWithBrowseNodeId": 0,
-      "pendingReference": 22097
+      "pendingReference": 22234
     },
     "mostUsedBrowsePaths": [
       {
         "path": "Luxury & Prestige > Luxury Watches & Jewelry",
-        "productCount": 1659
+        "productCount": 1660
       },
       {
         "path": "Automotive > Car Accessories",
-        "productCount": 1252
+        "productCount": 1250
       },
       {
         "path": "Home & Living > Home Décor",
-        "productCount": 1209
+        "productCount": 1226
       },
       {
         "path": "Books & Media > Movies & TV > DVD",
@@ -11029,19 +11029,19 @@
       },
       {
         "path": "Fashion > Shoes > Sneakers",
-        "productCount": 300
+        "productCount": 297
       },
       {
         "path": "Sports > Padel",
-        "productCount": 295
+        "productCount": 294
+      },
+      {
+        "path": "Health & Wellness > Wellness > Alternative Therapies > Essential Oils",
+        "productCount": 284
       },
       {
         "path": "Sports > Cycling > Bicycles",
         "productCount": 279
-      },
-      {
-        "path": "Health & Wellness > Wellness > Alternative Therapies > Essential Oils",
-        "productCount": 264
       },
       {
         "path": "Musical Instruments & Studio > Instruments",
@@ -11049,7 +11049,7 @@
       },
       {
         "path": "Industrial & Scientific > 3D Printing & Additive Manufacturing > 3D Printer Filament",
-        "productCount": 244
+        "productCount": 243
       },
       {
         "path": "Sports > Sports Apparel > Sports Footwear",
@@ -11057,7 +11057,7 @@
       },
       {
         "path": "Industrial & Scientific > Industrial Machinery",
-        "productCount": 238
+        "productCount": 235
       },
       {
         "path": "Babies > Baby Clothing > Baby Sleepwear",
@@ -11065,7 +11065,11 @@
       },
       {
         "path": "Sports > Running > Running Shoes",
-        "productCount": 228
+        "productCount": 227
+      },
+      {
+        "path": "Health & Wellness > Oral Hygiene > Toothbrushes",
+        "productCount": 185
       },
       {
         "path": "Home & Living > Kitchen & Dining > Drinkware",
@@ -11086,10 +11090,6 @@
       {
         "path": "TVs & Home Cinema > Home Cinema",
         "productCount": 141
-      },
-      {
-        "path": "Health & Wellness > Oral Hygiene > Toothbrushes",
-        "productCount": 138
       },
       {
         "path": "Books & Media > Music > CDs",
@@ -11113,11 +11113,11 @@
       },
       {
         "path": "Automotive > Vehicle Tools",
-        "productCount": 106
+        "productCount": 105
       },
       {
         "path": "Fashion > Shoes > Sandals",
-        "productCount": 105
+        "productCount": 104
       },
       {
         "path": "Books & Media > Books > Children's Books",
@@ -11128,16 +11128,16 @@
         "productCount": 99
       },
       {
+        "path": "Fashion > Accessories > Hair Accessories",
+        "productCount": 98
+      },
+      {
         "path": "Beauty > Skincare > Serums & Essences",
         "productCount": 98
       },
       {
         "path": "Beauty > Makeup > Face Makeup",
         "productCount": 97
-      },
-      {
-        "path": "Fashion > Accessories > Hair Accessories",
-        "productCount": 96
       },
       {
         "path": "Toys & Games > Board Games & Puzzles",
@@ -11156,15 +11156,15 @@
         "productCount": 92
       },
       {
+        "path": "Electronics > Audio > Headphones",
+        "productCount": 90
+      },
+      {
         "path": "Books & Media > Books",
         "productCount": 90
       },
       {
         "path": "Sports > Fishing > Fishing Tackle",
-        "productCount": 90
-      },
-      {
-        "path": "Electronics > Audio > Headphones",
         "productCount": 89
       },
       {
@@ -11173,7 +11173,7 @@
       },
       {
         "path": "Electronics > Audio",
-        "productCount": 75
+        "productCount": 77
       },
       {
         "path": "Books & Media > Books > Education & Reference",
@@ -11204,10 +11204,6 @@
         "productCount": 65
       },
       {
-        "path": "Home & Living > Home Décor > Decorative Objects",
-        "productCount": 64
-      },
-      {
         "path": "Musical Instruments & Studio > Instruments > Wind Instruments",
         "productCount": 63
       },
@@ -11224,6 +11220,10 @@
         "productCount": 56
       },
       {
+        "path": "Toys & Games > Building & Construction",
+        "productCount": 55
+      },
+      {
         "path": "Fashion > Shoes > Boots",
         "productCount": 55
       },
@@ -11232,7 +11232,7 @@
         "productCount": 55
       },
       {
-        "path": "Toys & Games > Building & Construction",
+        "path": "Fashion > Shoes",
         "productCount": 54
       },
       {
@@ -11240,23 +11240,19 @@
         "productCount": 54
       },
       {
-        "path": "Fashion > Shoes",
-        "productCount": 52
+        "path": "Home & Living > Home Décor > Decorative Objects",
+        "productCount": 51
       },
       {
         "path": "Books & Media > Books > Fiction",
         "productCount": 50
       },
       {
-        "path": "Home & Living > Cleaning & Household > Air Fresheners",
+        "path": "Home & Living > Bedding & Bath",
         "productCount": 50
       },
       {
         "path": "Office & Technology > Software > Utilities",
-        "productCount": 49
-      },
-      {
-        "path": "Home & Living > Bedding & Bath",
         "productCount": 49
       },
       {
@@ -11285,6 +11281,10 @@
       },
       {
         "path": "Arts, Crafts & Sewing > Crafts & Creative DIY > Paper Crafts > Scrapbooking",
+        "productCount": 45
+      },
+      {
+        "path": "Home & Living > Cleaning & Household > Air Fresheners",
         "productCount": 45
       },
       {
@@ -11332,6 +11332,10 @@
         "productCount": 33
       },
       {
+        "path": "Health & Wellness > Wellness > Massage & Relaxation > Massage Guns",
+        "productCount": 32
+      },
+      {
         "path": "Toys & Games > Board Games & Puzzles > Board Games",
         "productCount": 31
       },
@@ -11357,10 +11361,6 @@
       },
       {
         "path": "Electronics > Cameras & Photography",
-        "productCount": 26
-      },
-      {
-        "path": "Industrial & Scientific > 3D Printing & Additive Manufacturing > Laser Engraving Equipment",
         "productCount": 26
       },
       {
@@ -11391,7 +11391,7 @@
     "otherByAdvertiser": [
       {
         "advertiser": "Allegro.pl",
-        "productCount": 1794
+        "productCount": 1793
       }
     ],
     "otherExamples": [
@@ -11655,186 +11655,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Home & Living",
         "description": "<h1>✅ Tusz do Drukarki HP - Model GT51 XL</h1><p><b>Certyfikaty ISO 9001 - ISO 14001 / Jakość Premium </b>/ <b>Pojemność XL</b></p><p><b>✅ TUSZ GT-51 XL DO HP</b></p><ul><li>Marka:"
-      },
-      {
-        "title": "Kosiarka Elektryczna Oleo-mac K 40 P 1300W Kosz 40L Szerokość 38CM 15KG",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Kosiarka Elektryczna OLEO-MAC K 40P 1300W - ORYGINAŁ</h1><p>Kosiarka elektryczna <b>włoskiej firmy</b> Oleo-Mac K40 P to znakomite urządzenie do koszenia trawy w ogrodach przyd"
-      },
-      {
-        "title": "Kosiarka Spalinowa Oleo-mac G 44 Pb Comfort B&s 125CM3 41 CM 3,5 Km",
-        "brand": "Oleo-Mac",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Kosiarka Spalinowa OLEO-MAC G 44 PB Comfort PLUS Briggs&amp;Stratton 450E Series 3,5 KM 41 CM - ORYGINAŁ</h1><p>Włoska firma Oleo-Mac jest to jedna z największych i renomowanyc"
-      },
-      {
-        "title": "Rękawiczki Rękawice Nitrylowe Python Grip Mocne XL",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h2>RĘKAWICZKI RĘKAWICE NITRYLOWE WARSZTATOWE XL</h2><ul><li><b>Są wielokrotnie bardziej wytrzymałe niż inne, standardowe rękawiczki dostępne na rynku</b></li></ul><p>Ponadto, nitr"
-      },
-      {
-        "title": "Kosiarka Spalinowa Oleo-mac GV25+ 53 Tke ALLROAD4 Rozruch Elektryczny 5,5KM",
-        "brand": "Oleo-Mac",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Kosiarka Spalinowa OLEO-MAC GMC 53 TKE ALLROAD PLUS 4 EMAK K655i 5,5 KM 51 CM Z Napędem - ORYGINAŁ</h1><p>Kosiarki Oleo-Mac w nowej odsłonie MASTER CLASS (GMC). Wytrzymałe i pe"
-      },
-      {
-        "title": "Kosa Spalinowa Oleo-Mac Sparta 381 T 2,0KM Gratisy",
-        "brand": "Oleo-Mac",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Sklep Elektromix24</h1><h1>Kosa Spalinowa OLEO-MAC Sparta 381 T + GRATISY</h1><p><b>Zaprojektowane do intensywnej, ciągłej eksploatacji w trudnych warunkach (miejsca, &nbsp;w k"
-      },
-      {
-        "title": "Trymer Podkaszarka Spalinowa Oleo Mac Sparta 250 Tr 250TR",
-        "brand": "Oleo-Mac",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Sklep Elektromix24</h1><h1>Trymer Podcinarka Podkaszarka Kosa Spalinowa OLEO-MAC Sparta 250 TR + GRATISY</h1><p>Kosy spalinowe przystosowane do domowych prac przy pielęgnacji o"
-      },
-      {
-        "title": "Kosiarka Oleo-mac Gv 25+ 53 Tke Allroad4 Napęd 5w1",
-        "brand": "Oleo-Mac",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Sklep Elektromix24</h1><h1>Kosiarka Spalinowa Z Napędem OLEO-MAC GMC 53 TKE Allroad4 - ROZRUCH ELEKTRYCZNY + RĘCZNY!</h1><p>Kosiarki Oleo-Mac w nowej odsłonie MASTER CLASS (GMC"
-      },
-      {
-        "title": "Kosiarka Spalinowa Oleo-Mac Gv 53 25+ Tke 6,0 Km",
-        "brand": "Oleo-Mac",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Sklep Elektromix24</h1><h1>Kosiarka Spalinowa Z Napędem OLEO-MAC GMC TKE Allroad4 - ROZRUCH ELEKTRYCZNY I RĘCZNY W STANDARDZIE !!!</h1><p>Kosiarki Oleo-Mac w nowej odsłonie MAS"
-      },
-      {
-        "title": "Kosiarka Spalinowa Z Napędem Oleo-Mac Gv 25+ 53 Tk",
-        "brand": "Oleo-Mac",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Kosiarka Spalinowa Z Napędem OLEO-MAC GMC 53 TK Allroad 4 6,5 KM ! - NOWA GV 25+</h1><p>Kosiarka&nbsp;do trawy ze stalową obudową, o szerokości cięcia&nbsp; 51 cm, charakteryzu"
-      },
-      {
-        "title": "Kosiarka Spalinowa Oleo-Mac Gv 25+ 53 Tk Allroad4",
-        "brand": "Oleo-Mac",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Sklep Elektromix24</h1><h1>Kosiarka Spalinowa Z Napędem OLEO-MAC GMC 53 TK Allroad 4 6,5 KM ! - NOWA GV 25+</h1><p>Kosiarka&nbsp;do trawy ze stalową obudową, o szerokości cięci"
-      },
-      {
-        "title": "Kosa Spalinowa Oleo-Mac Bc 300 T 1,7 Km 30 CM3",
-        "brand": "Oleo-Mac",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Sklep Elektromix24</h1><h1>Kosa Spalinowa OLEO-MAC BC 300 T + GRATISY</h1><p>Maszyny godne użytkowników profesjonalnych, lecz przeznaczone dla wszystkich.&nbsp;Kosy spalinowe B"
-      },
-      {
-        "title": "Nożyce Do Żywopłotu Oleo-Mac Hc 605 E 600W 3,6 Kg",
-        "brand": "Oleo-Mac",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Sklep Elektromix24</h1><h1>Elektryczne Nożyce Do Żywopłotu OLEO-MAC HC 605 E + GRATISY</h1><p>Model wyróżniający się niewielkim ciężarem, kompaktowym rozmiarem i wyjątkowo łatw"
-      },
-      {
-        "title": "Kosiarka Spalinowa Oleo-Mac Gv 53 Tk 6,5 Km Mocna!!",
-        "brand": "Oleo-Mac",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Sklep Elektromix24</h1><h1>Kosiarka Spalinowa Oleo-Mac GV53 TK Allroad4</h1><p>Włoska firma <b>Oleo-Mac</b> jest to jedna z największych i renomowanych firm produkujących kosia"
-      },
-      {
-        "title": "Kosiarka Spalinowa Oleo-Mac GV53 Tk AllRoad4 196cm",
-        "brand": "Oleo-Mac",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Sklep Elektromix24</h1><h1>Kosiarka Oleo-Mac GV53 TK Allroad 4</h1><p>Włoska firma <b>Oleo-Mac</b> jest to jedna z największych i renomowanych firm produkujących kosiarki spali"
-      },
-      {
-        "title": "Podkaszarka Kosa Elektryczna Oleo-mac Tr 61 E 600W",
-        "brand": "Oleo-Mac",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Podkaszarka Kosa Elektryczna OLEO-MAC TR 61E 600W&nbsp; - ORYGINAŁ</h1><p>Włoska firma Oleo-Mac jest to jedna z największych i renomowanych firm produkujących kosiarki spalinow"
-      },
-      {
-        "title": "Podkaszarka Kosa Elektryczna Oleo-mac Tr 91 E 850W",
-        "brand": "Oleo-Mac",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Podkaszarka Kosa Elektryczna OLEO-MAC TR 91E 850W&nbsp; - ORYGINAŁ</h1><p>Włoska firma Oleo-Mac jest to jedna z największych i renomowanych firm produkujących kosiarki spalinow"
-      },
-      {
-        "title": "Folia Fundamentowa Wilgotność SikaMur InjectoCream 100 Zestaw 10 szt 560 ml",
-        "brand": "SikaMur",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Pełen zestaw do osuszania murów, złożony z produktów renomowanych firm:</h1><h1>SIKA, STALCO i HOGERT!</h1><p>Całość została tak przemyślana, byś od razu po otwarciu paczki móg"
-      },
-      {
-        "title": "Migomat Spawarka Magnum Mig 330 W Mag Mma 330A",
-        "brand": "Magnum",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Tylko kupując na naszych aukcjach, otrzymujesz:</h1><ul><li>pełne bezpłatne wsparcie pozakupowe</li><li>w każdej chwili możesz do nas zadzwonić, a my pomożemy w nastawie parame"
-      },
-      {
-        "title": "Medisept Velodes Soft 500ml Dezynfekcja rąk",
-        "brand": "Medisept",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h2>Medisept Velodes Soft 500 ml - dezynfekcja rąk</h2><p>Gotowy do użycia alkoholowy preparat, przeznaczony do higienicznej i chirurgicznej dezynfekcji rąk. Posiada</p><p>potwierd"
-      },
-      {
-        "title": "Spawarka Tig DC Sherman 200A Hf Mma Vrd Puls",
-        "brand": "Sherman",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "<h1>Spawarka TIG DC Sherman 200A HF MMA VRD PULS</h1><p>Rewelacyjny stosunek cena/jakość oraz cena/możliwości -&nbsp;lider w tej klasie urządzeń.</p><p>PRODUCENT:&nbsp;<b>SHERMAN&n"
       },
       {
         "title": "Hak Zaczep Haczyk na Zakupy do Xiaomi M365/PRO/PRO 2/1S/Mi 3/Essential",
@@ -12744,6 +12564,186 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "Tabliczka Mnożenia Kwadraty do nauki -8 kart+pisak"
+      },
+      {
+        "title": "Ślubna Elastyczna Żorżeta Z Połyskiem CYG254 Ivory",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h2>ŚLUBNA ELASTYCZNA ŻORŻETA Z POŁYSKIEM CYG254 Ivory</h2>\n<p>Wysokiej jakości lekka, średniej grubości tkanina o splocie żorżetowym. Elastyczna, matowa, lekko prześwitująca. Idea"
+      },
+      {
+        "title": "Tabliczka Mnożenia Duże Kwadraty (8 kart pisak)",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Tabliczka Mnożenia Duże Kwadraty (8 kart pisak)"
+      },
+      {
+        "title": "Drewniane Pudełko Z Przegródkami Na Kości Żetony",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Ułatwia przechowywanie i bezpieczny transport 2 decków, każdy po 100 kart, w rozmiarze MTG + deck protecor. Przestrzeń nie zajętą przez karty (lub jedną z przegródek) można wyko"
+      },
+      {
+        "title": "Kwadraty z tabliczką mnożenia (8 kart pisak)",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h2>Kwadraty&#xa0;- do nauki i ćwiczenie tabliczki mnożenia do 100 </h2>\n<p>(8&#xa0;plansz + pisak suchościeralny) \n</p>\n<p>&#xa0;</p> \n<p><b>Zestaw składa się z kwadratowej plansz"
+      },
+      {
+        "title": "Zimowy żołnierz Daniel Mason -V",
+        "brand": "Dom Wydawniczy Rebis",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Zimowy żołnierz Daniel Mason -V"
+      },
+      {
+        "title": "Małpa Blur [szybka Wysyłka]",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Małpa Blur [szybka Wysyłka]"
+      },
+      {
+        "title": "Porno Jak oni to robią? Robert Ziębiński",
+        "brand": "Mova",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Porno Jak oni to robią? Robert Ziębiński"
+      },
+      {
+        "title": "Janek Pęczak Jestem [szybka Wysyłka]",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Janek Pęczak Jestem [szybka Wysyłka]"
+      },
+      {
+        "title": "Karta pracy Mnożenie i Dzielenie\" pisak",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Karta pracy Mnożenie i Dzielenie\" pisak"
+      },
+      {
+        "title": "Karta pracy Mnożenie i Dzielenie pisak",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Karta pracy Mnożenie i Dzielenie pisak"
+      },
+      {
+        "title": "Termofor Gumowy W Pokrowcu Polarowym 2L Ogrzewacz",
+        "brand": "Liderhoff",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>TERMOFOR W POLAROWYM POKROWCU</h1>\n<h2>2 LITRY</h2><p><b>GUMOWY TERMOFOR NA GORĄCĄ WODĘ</b></p>\n<ul><li>wykonany z solidnej gumy</li><li>wykręcany korek - zapobiega wylewaniu s"
+      },
+      {
+        "title": "Plansze Alfabet Literki Duże A4, foliowane, 24 szt",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h2>Alfabet - literki pisane i drukowane</h2>\n<p>(zestaw 24 foliowanych kart A4) \n</p>\n<p>&#xa0;</p> \n<p>Zestaw zawiera 24 jednostronnie foliowane plansze formatu A4 (297mm x 210mm"
+      },
+      {
+        "title": "Pichtosept 24 pastylki Alter Medica do ssania",
+        "brand": "Alter Medica",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h2>Pichtosept 24 pastylki do ssania Alter Medica</h2> <p>suplement diety</p> <p><b>Pastylki do ssania z olejkiem pichtowym</b>, otrzymywanym z syberyjskiej jodły białokorej. Zawar"
+      },
+      {
+        "title": "Termofor Gumowy W Pokrowcu Polarowym 2L Ogrzewacz",
+        "brand": "Liderhoff",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<h1>TERMOFOR W POLAROWYM POKROWCU</h1>\n<h2>2 LITRY</h2><p><b>GUMOWY TERMOFOR NA GORĄCĄ WODĘ</b></p>\n<ul><li>wykonany z solidnej gumy</li><li>wykręcany korek - zapobiega wylewaniu s"
+      },
+      {
+        "title": "Bieżnik komunijny Tiul złoty Brokatowy w rolce 9m",
+        "brand": "Party Deco",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p>Tiul w rolce w kolorze złotym brokatowym.</p> \n<p>Tiul stanowić będzie piękny dodatek na stół, zmieniając zwykły obrus w elegancką aranżację stołową.</p> \n<p>Rolka szerokości 15"
+      },
+      {
+        "title": "Plansze Alfabet Literki do nauki foliowane",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Plansze Alfabet Literki do nauki foliowane"
+      },
+      {
+        "title": "Onomatopeje karty obrazkowe (zestaw 42 kart)",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Onomatopeje karty obrazkowe (zestaw 42 kart)"
+      },
+      {
+        "title": "Kroolik Underwood Łapacz Snów [szybka Wysyłka]",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Kroolik Underwood Łapacz Snów [szybka Wysyłka]"
+      },
+      {
+        "title": "Słoik, pojemnik szklany brązowy 180 ml Premium",
+        "brand": "Lonaen",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "<p><b>Pojemnik, słoik apteczny brązowy 180 ml nakrętką czarną</b></p><p>Opis produktu</p><p>Słoiki kosmetyczne w kolorze brązowym wraz z pasującą nakrętką są wspaniałym rozwiązanie"
+      },
+      {
+        "title": "Hzop The Haze [szybka Wysyłka]",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "Hzop The Haze [szybka Wysyłka]"
       }
     ],
     "missingSubcategoryExamples": [
@@ -14516,13 +14516,13 @@
     "gamingConsoles": 178,
     "fashionClothing": 159,
     "tennisShoes": 47,
-    "fashionSneakers": 300,
+    "fashionSneakers": 297,
     "sportsFootwear": 242
   },
   "productCompleteness": {
-    "withTrackedHttpsLinks": 22097,
-    "withImages": 22097,
-    "withPositivePrices": 22097
+    "withTrackedHttpsLinks": 22234,
+    "withImages": 22234,
+    "withPositivePrices": 22234
   },
   "sources": [
     {
