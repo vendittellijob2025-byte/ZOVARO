@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-04T07:56:59.482Z",
-  "selectedProductCount": 20653,
-  "inventoryProductCount": 199736,
+  "generatedAt": "2026-12-04T20:49:42.273Z",
+  "selectedProductCount": 20691,
+  "inventoryProductCount": 197324,
   "uniqueAdvertiserCount": 24,
   "categories": [
     {
@@ -2330,13 +2330,13 @@
     {
       "name": "Books & Media",
       "productCount": 1798,
-      "unclassifiedProductCount": 445,
+      "unclassifiedProductCount": 441,
       "browseTree": [
         {
           "name": "Books",
           "path": "Books",
-          "productCount": 349,
-          "directProductCount": 91,
+          "productCount": 353,
+          "directProductCount": 95,
           "children": [
             {
               "name": "Fiction",
@@ -2647,26 +2647,26 @@
     },
     {
       "name": "Electronics",
-      "productCount": 449,
-      "unclassifiedProductCount": 30,
+      "productCount": 492,
+      "unclassifiedProductCount": 37,
       "browseTree": [
         {
           "name": "Phones & Tablets",
           "path": "Phones & Tablets",
-          "productCount": 99,
+          "productCount": 131,
           "directProductCount": 0,
           "children": [
             {
               "name": "Smartphones",
               "path": "Phones & Tablets > Smartphones",
-              "productCount": 76,
+              "productCount": 107,
               "directProductCount": 0,
               "children": [
                 {
                   "name": "Apple iPhone",
                   "path": "Phones & Tablets > Smartphones > Apple iPhone",
-                  "productCount": 41,
-                  "directProductCount": 41,
+                  "productCount": 72,
+                  "directProductCount": 72,
                   "children": []
                 },
                 {
@@ -2801,8 +2801,8 @@
             {
               "name": "Power Banks & Portable Chargers",
               "path": "Phones & Tablets > Power Banks & Portable Chargers",
-              "productCount": 8,
-              "directProductCount": 8,
+              "productCount": 9,
+              "directProductCount": 9,
               "children": []
             },
             {
@@ -2831,14 +2831,14 @@
         {
           "name": "Computers",
           "path": "Computers",
-          "productCount": 57,
+          "productCount": 60,
           "directProductCount": 28,
           "children": [
             {
               "name": "Laptops",
               "path": "Computers > Laptops",
-              "productCount": 6,
-              "directProductCount": 6,
+              "productCount": 9,
+              "directProductCount": 9,
               "children": [
                 {
                   "name": "Apple MacBook",
@@ -3103,14 +3103,14 @@
         {
           "name": "Audio",
           "path": "Audio",
-          "productCount": 180,
+          "productCount": 181,
           "directProductCount": 78,
           "children": [
             {
               "name": "Headphones",
               "path": "Audio > Headphones",
-              "productCount": 90,
-              "directProductCount": 90,
+              "productCount": 91,
+              "directProductCount": 91,
               "children": []
             },
             {
@@ -3485,7 +3485,7 @@
     {
       "name": "Fashion",
       "productCount": 1801,
-      "unclassifiedProductCount": 176,
+      "unclassifiedProductCount": 175,
       "browseTree": [
         {
           "name": "Clothing",
@@ -3733,13 +3733,13 @@
           "name": "Shoes",
           "path": "Shoes",
           "productCount": 984,
-          "directProductCount": 46,
+          "directProductCount": 54,
           "children": [
             {
               "name": "Sneakers",
               "path": "Shoes > Sneakers",
-              "productCount": 302,
-              "directProductCount": 302,
+              "productCount": 296,
+              "directProductCount": 296,
               "children": []
             },
             {
@@ -3794,8 +3794,8 @@
             {
               "name": "Kids' Shoes",
               "path": "Shoes > Kids' Shoes",
-              "productCount": 22,
-              "directProductCount": 22,
+              "productCount": 20,
+              "directProductCount": 20,
               "children": []
             }
           ]
@@ -3917,7 +3917,7 @@
         {
           "name": "Accessories",
           "path": "Accessories",
-          "productCount": 449,
+          "productCount": 450,
           "directProductCount": 15,
           "children": [
             {
@@ -3958,8 +3958,8 @@
             {
               "name": "Hair Accessories",
               "path": "Accessories > Hair Accessories",
-              "productCount": 99,
-              "directProductCount": 99,
+              "productCount": 100,
+              "directProductCount": 100,
               "children": []
             },
             {
@@ -5618,7 +5618,7 @@
     },
     {
       "name": "Home & Living",
-      "productCount": 1774,
+      "productCount": 1775,
       "unclassifiedProductCount": 120,
       "browseTree": [
         {
@@ -5781,8 +5781,8 @@
         {
           "name": "Home Décor",
           "path": "Home Décor",
-          "productCount": 1282,
-          "directProductCount": 1226,
+          "productCount": 1283,
+          "directProductCount": 1227,
           "children": [
             {
               "name": "Wall Art",
@@ -5998,13 +5998,13 @@
     {
       "name": "Industrial & Scientific",
       "productCount": 1780,
-      "unclassifiedProductCount": 1059,
+      "unclassifiedProductCount": 1060,
       "browseTree": [
         {
           "name": "Industrial Machinery",
           "path": "Industrial Machinery",
-          "productCount": 267,
-          "directProductCount": 238,
+          "productCount": 264,
+          "directProductCount": 235,
           "children": [
             {
               "name": "Manufacturing Equipment",
@@ -6161,14 +6161,14 @@
         {
           "name": "3D Printing & Additive Manufacturing",
           "path": "3D Printing & Additive Manufacturing",
-          "productCount": 413,
+          "productCount": 415,
           "directProductCount": 0,
           "children": [
             {
               "name": "3D Printer Filament",
               "path": "3D Printing & Additive Manufacturing > 3D Printer Filament",
-              "productCount": 243,
-              "directProductCount": 243,
+              "productCount": 245,
+              "directProductCount": 245,
               "children": []
             },
             {
@@ -6181,22 +6181,22 @@
             {
               "name": "Laser Engraving Equipment",
               "path": "3D Printing & Additive Manufacturing > Laser Engraving Equipment",
-              "productCount": 26,
-              "directProductCount": 26,
+              "productCount": 22,
+              "directProductCount": 22,
               "children": []
             },
             {
               "name": "3D Printer Accessories",
               "path": "3D Printing & Additive Manufacturing > 3D Printer Accessories",
-              "productCount": 133,
-              "directProductCount": 133,
+              "productCount": 134,
+              "directProductCount": 134,
               "children": []
             },
             {
               "name": "Laser Engraving Materials",
               "path": "3D Printing & Additive Manufacturing > Laser Engraving Materials",
-              "productCount": 9,
-              "directProductCount": 9,
+              "productCount": 12,
+              "directProductCount": 12,
               "children": []
             }
           ]
@@ -6206,13 +6206,13 @@
     {
       "name": "Musical Instruments & Studio",
       "productCount": 474,
-      "unclassifiedProductCount": 7,
+      "unclassifiedProductCount": 5,
       "browseTree": [
         {
           "name": "Instruments",
           "path": "Instruments",
-          "productCount": 357,
-          "directProductCount": 263,
+          "productCount": 359,
+          "directProductCount": 265,
           "children": [
             {
               "name": "Guitars & Basses",
@@ -8189,7 +8189,7 @@
     {
       "name": "Sports",
       "productCount": 1802,
-      "unclassifiedProductCount": 266,
+      "unclassifiedProductCount": 265,
       "browseTree": [
         {
           "name": "Sports Apparel",
@@ -9533,7 +9533,7 @@
         {
           "name": "Fishing",
           "path": "Fishing",
-          "productCount": 99,
+          "productCount": 100,
           "directProductCount": 0,
           "children": [
             {
@@ -9553,8 +9553,8 @@
             {
               "name": "Lines & Hooks",
               "path": "Fishing > Lines & Hooks",
-              "productCount": 0,
-              "directProductCount": 0,
+              "productCount": 1,
+              "directProductCount": 1,
               "children": []
             },
             {
@@ -10347,14 +10347,14 @@
     },
     {
       "name": "Toys & Games",
-      "productCount": 446,
+      "productCount": 447,
       "unclassifiedProductCount": 101,
       "browseTree": [
         {
           "name": "Building & Construction",
           "path": "Building & Construction",
-          "productCount": 58,
-          "directProductCount": 56,
+          "productCount": 59,
+          "directProductCount": 57,
           "children": [
             {
               "name": "Building Sets",
@@ -10885,28 +10885,28 @@
     "Food Delivery & Restaurant Orders",
     "Real Estate"
   ],
-  "otherProductCount": 1795,
+  "otherProductCount": 1788,
   "unknownCategories": [
     {
       "name": "Other",
-      "count": 1795
+      "count": 1788
     }
   ],
   "categoryQuality": {
     "taxonomyNodeCount": 1484,
-    "usedTaxonomyNodeCount": 441,
-    "emptyTaxonomyNodeCount": 1043,
-    "productsWithKnownSubcategory": 15815,
+    "usedTaxonomyNodeCount": 442,
+    "emptyTaxonomyNodeCount": 1042,
+    "productsWithKnownSubcategory": 15860,
     "productsWithInvalidSubcategory": 0,
-    "productsWithoutSubcategory": 4838,
+    "productsWithoutSubcategory": 4831,
     "unclassifiedByCategory": [
       {
         "category": "Industrial & Scientific",
-        "count": 1059
+        "count": 1060
       },
       {
         "category": "Books & Media",
-        "count": 445
+        "count": 441
       },
       {
         "category": "Health & Wellness",
@@ -10918,11 +10918,11 @@
       },
       {
         "category": "Sports",
-        "count": 266
+        "count": 265
       },
       {
         "category": "Fashion",
-        "count": 176
+        "count": 175
       },
       {
         "category": "Home & Living",
@@ -10941,16 +10941,16 @@
         "count": 40
       },
       {
+        "category": "Electronics",
+        "count": 37
+      },
+      {
         "category": "Pets",
         "count": 36
       },
       {
         "category": "Food & Grocery",
         "count": 32
-      },
-      {
-        "category": "Electronics",
-        "count": 30
       },
       {
         "category": "Travel",
@@ -10962,7 +10962,7 @@
       },
       {
         "category": "Musical Instruments & Studio",
-        "count": 7
+        "count": 5
       },
       {
         "category": "Appliances",
@@ -10974,13 +10974,13 @@
       }
     ],
     "classificationStatusCounts": {
-      "needs_classification": 4838,
-      "provisional": 15815
+      "needs_classification": 4831,
+      "provisional": 15860
     },
     "amazonReference": {
       "productsWithBrowsePath": 0,
       "productsWithBrowseNodeId": 0,
-      "pendingReference": 20653
+      "pendingReference": 20691
     },
     "mostUsedBrowsePaths": [
       {
@@ -10989,7 +10989,7 @@
       },
       {
         "path": "Home & Living > Home Décor",
-        "productCount": 1226
+        "productCount": 1227
       },
       {
         "path": "Books & Media > Movies & TV > DVD",
@@ -11021,7 +11021,7 @@
       },
       {
         "path": "Fashion > Shoes > Sneakers",
-        "productCount": 302
+        "productCount": 296
       },
       {
         "path": "Sports > Padel",
@@ -11037,19 +11037,19 @@
       },
       {
         "path": "Musical Instruments & Studio > Instruments",
-        "productCount": 263
+        "productCount": 265
+      },
+      {
+        "path": "Industrial & Scientific > 3D Printing & Additive Manufacturing > 3D Printer Filament",
+        "productCount": 245
       },
       {
         "path": "Sports > Sports Apparel > Sports Footwear",
         "productCount": 244
       },
       {
-        "path": "Industrial & Scientific > 3D Printing & Additive Manufacturing > 3D Printer Filament",
-        "productCount": 243
-      },
-      {
         "path": "Industrial & Scientific > Industrial Machinery",
-        "productCount": 238
+        "productCount": 235
       },
       {
         "path": "Babies > Baby Clothing > Baby Sleepwear",
@@ -11093,7 +11093,7 @@
       },
       {
         "path": "Industrial & Scientific > 3D Printing & Additive Manufacturing > 3D Printer Accessories",
-        "productCount": 133
+        "productCount": 134
       },
       {
         "path": "Accessible & Adaptive Living > Mobility & Independence",
@@ -11117,7 +11117,7 @@
       },
       {
         "path": "Fashion > Accessories > Hair Accessories",
-        "productCount": 99
+        "productCount": 100
       },
       {
         "path": "Beauty > Beauty Accessories & Tools > Makeup Tools & Brushes",
@@ -11136,6 +11136,10 @@
         "productCount": 96
       },
       {
+        "path": "Books & Media > Books",
+        "productCount": 95
+      },
+      {
         "path": "Gaming > Consoles > PlayStation",
         "productCount": 95
       },
@@ -11148,12 +11152,8 @@
         "productCount": 92
       },
       {
-        "path": "Books & Media > Books",
-        "productCount": 91
-      },
-      {
         "path": "Electronics > Audio > Headphones",
-        "productCount": 90
+        "productCount": 91
       },
       {
         "path": "Sports > Fishing > Fishing Tackle",
@@ -11166,6 +11166,10 @@
       {
         "path": "Electronics > Audio",
         "productCount": 78
+      },
+      {
+        "path": "Electronics > Phones & Tablets > Smartphones > Apple iPhone",
+        "productCount": 72
       },
       {
         "path": "Books & Media > Books > Education & Reference",
@@ -11208,15 +11212,15 @@
         "productCount": 63
       },
       {
+        "path": "Toys & Games > Building & Construction",
+        "productCount": 57
+      },
+      {
         "path": "Fashion > Clothing > T-Shirts & Tops",
         "productCount": 57
       },
       {
         "path": "Musical Instruments & Studio > Instrument Accessories > Strings & Reeds",
-        "productCount": 56
-      },
-      {
-        "path": "Toys & Games > Building & Construction",
         "productCount": 56
       },
       {
@@ -11226,6 +11230,10 @@
       {
         "path": "Gaming > Consoles > Xbox",
         "productCount": 55
+      },
+      {
+        "path": "Fashion > Shoes",
+        "productCount": 54
       },
       {
         "path": "Food & Grocery > Beverages > Tea",
@@ -11260,10 +11268,6 @@
         "productCount": 47
       },
       {
-        "path": "Fashion > Shoes",
-        "productCount": 46
-      },
-      {
         "path": "Automotive > Motorcycles, Accessories & Parts",
         "productCount": 45
       },
@@ -11286,10 +11290,6 @@
       {
         "path": "Beauty > Makeup > Lip Makeup",
         "productCount": 45
-      },
-      {
-        "path": "Electronics > Phones & Tablets > Smartphones > Apple iPhone",
-        "productCount": 41
       },
       {
         "path": "Pets > Cats",
@@ -11364,10 +11364,6 @@
         "productCount": 26
       },
       {
-        "path": "Industrial & Scientific > 3D Printing & Additive Manufacturing > Laser Engraving Equipment",
-        "productCount": 26
-      },
-      {
         "path": "Health & Wellness > Nutrition > Vitamins, Minerals & Supplements > Vitamin C",
         "productCount": 26
       },
@@ -11382,12 +11378,20 @@
       {
         "path": "Industrial & Scientific > Industrial Machinery > Welding Equipment",
         "productCount": 24
+      },
+      {
+        "path": "Health & Wellness > Eye Care > Eye Drops & Lubricants",
+        "productCount": 24
       }
     ],
     "otherByAdvertiser": [
       {
         "advertiser": "Allegro.pl",
-        "productCount": 1795
+        "productCount": 1784
+      },
+      {
+        "advertiser": "Soundcore",
+        "productCount": 4
       }
     ],
     "otherExamples": [
@@ -11698,6 +11702,15 @@
         "description": "<h1>GWH L4818 MiG-29 SMT Fulcrum 9-19 1:48</h1><p>Zestaw zawiera jeden nie złożony i nie pomalowany plastikowy model do sklejania. Zestaw nie zawiera farb, pędzla oraz kleju.</p><p"
       },
       {
+        "title": "Anker Universal Charger (4-in-1, 100W, Smart Display, 1 - Pack) Iron Gray",
+        "brand": "Soundcore",
+        "advertiser": "Soundcore",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "200+ Countries, One Charger: Built-in US / UK / EU plugs support use in 200+ countries and regions. At just 3.74 × 1.98 × 1.59 in and 0.58 lb, the compact charger fits easily into "
+      },
+      {
         "title": "Maple Leaf Gumka Hop-Up Mr Hop 50 Vsr, Gbb",
         "brand": "Maple Leaf",
         "advertiser": "Allegro.pl",
@@ -11714,6 +11727,15 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "<p><b>Zapraszamy do zakupu dresowej dzianiny bawełnianej :</b></p><p><b>Skład 95% bawełna, 5% elastan, </b><b>szerokość ok. 180 cm, gramatura ok. 240 g/m2;</b></p><p><b>Nadruk wyko"
+      },
+      {
+        "title": "Anker Universal Charger (4-in-1, 100W, Smart Display, 1 - Pack) Starlight Silver",
+        "brand": "Soundcore",
+        "advertiser": "Soundcore",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "200+ Countries, One Charger: Built-in US / UK / EU plugs support use in 200+ countries and regions. At just 3.74 × 1.98 × 1.59 in and 0.58 lb, the compact charger fits easily into "
       },
       {
         "title": "Dętka do wózka 6 SV90/17,5 zawór wygięty Sv Mitas",
@@ -11734,6 +11756,15 @@
         "description": "<h2>Zestaw 12 pędzli płaskich - w etui</h2><ul><li>Rozmiary pędzli w zestawie : od 1 do 12</li><li>Włosie syntetyczne</li><li>Profesjonalne do malarstwa artystycznego</li><li>Trzon"
       },
       {
+        "title": "Anker MagStand Charging Station Black",
+        "brand": "Soundcore",
+        "advertiser": "Soundcore",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "New All-in-One Design for Better Bedside Charging: Enjoy wireless and wired charging in one sleek station with a 25W max Qi2.2 magnetic charging pad, a 60W max retractable USB-C ca"
+      },
+      {
         "title": "Saszetka Nerka Friends Przyjaciele Biodrówka",
         "brand": "",
         "advertiser": "Allegro.pl",
@@ -11750,6 +11781,15 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "Onomatopeje karty obrazkowe (zestaw 42 kart)"
+      },
+      {
+        "title": "eufy PoE NVR Security System E41",
+        "brand": "Soundcore",
+        "advertiser": "Soundcore",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Other",
+        "description": "eufy PoE NVR Security System E41"
       },
       {
         "title": "Onomatopeje karty obrazkowe (zestaw 42 kart)",
@@ -12704,42 +12744,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Other",
         "description": "Plansze Alfabet Literki do nauki foliowane"
-      },
-      {
-        "title": "Onomatopeje karty obrazkowe (zestaw 42 kart)",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Onomatopeje karty obrazkowe (zestaw 42 kart)"
-      },
-      {
-        "title": "Kroolik Underwood Łapacz Snów [szybka Wysyłka]",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Kroolik Underwood Łapacz Snów [szybka Wysyłka]"
-      },
-      {
-        "title": "Słoik, pojemnik szklany brązowy 180 ml Premium",
-        "brand": "Lonaen",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "<p><b>Pojemnik, słoik apteczny brązowy 180 ml nakrętką czarną</b></p><p>Opis produktu</p><p>Słoiki kosmetyczne w kolorze brązowym wraz z pasującą nakrętką są wspaniałym rozwiązanie"
-      },
-      {
-        "title": "Hzop The Haze [szybka Wysyłka]",
-        "brand": "",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Other",
-        "description": "Hzop The Haze [szybka Wysyłka]"
       }
     ],
     "missingSubcategoryExamples": [
@@ -12750,7 +12754,7 @@
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Musical Instruments & Studio",
-        "description": "Yamaha MSP3 Monitors for Keyboard, pair",
+        "description": "Yamaha MSP3 Monitory Odsłuchowe Do Keyboardu para",
         "category": "Musical Instruments & Studio"
       },
       {
@@ -12760,7 +12764,7 @@
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Musical Instruments & Studio",
-        "description": "Yamaha MSP3 Active Studio Monitors 2 pcs",
+        "description": "Yamaha MSP3 Aktywne Monitory Studyjne 2 szt para",
         "category": "Musical Instruments & Studio"
       },
       {
@@ -12791,26 +12795,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Musical Instruments & Studio",
         "description": "<h1>Red's Music Economic GC0150 - kabel gitarowy - 5m</h1> <p>Kable gitarowe Red's Music z serii Economic, to świetna i niedroga seria, charakteryzująca się wysoką jakością, bardzo",
-        "category": "Musical Instruments & Studio"
-      },
-      {
-        "title": "Canto pokrowiec do gitary klasycznej BCL15",
-        "brand": "Canto",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Musical Instruments & Studio",
-        "description": "<p>Canto pokrowiec do gitary klasycznej BCL15</p><p><b>Canto BCL-1,5 BCL15 Pokrowiec na gitarę klasyczną</b></p><p> Pokrowiec do gitary klasycznej </p><p> Materiał: Kodura 600D </p",
-        "category": "Musical Instruments & Studio"
-      },
-      {
-        "title": "Nylonowy pokrowiec torba na gitarę 1/2 Thomann Eco",
-        "brand": "Thomann",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Musical Instruments & Studio",
-        "description": "<p>Nylonowy pokrowiec na gitarę klasyczną 1/2 Thomann&#xa0;z komorą&#xa0;główną oraz dodatkową kieszenią na akcesoria, odporny na zachlapania.</p> <p><b>Specyfikacja :</b></p> <ul>",
         "category": "Musical Instruments & Studio"
       },
       {
@@ -12884,7 +12868,7 @@
         "category": "Books & Media"
       },
       {
-        "title": "27 Śmierci Toby'ego Obeda Joanna Gierak-Onoszko",
+        "title": "The 27 Deaths of Toby Obed Joanna Gierak-Onoszko",
         "brand": "Fundacja Instytutu Reportażu",
         "advertiser": "Allegro.pl",
         "productType": "",
@@ -12894,7 +12878,7 @@
         "category": "Books & Media"
       },
       {
-        "title": "Okręt Das Boot Lothar-Gunther Buchheim",
+        "title": "Okręt The boat Lothar-Gunther Buchheim",
         "brand": "Aleksandria",
         "advertiser": "Allegro.pl",
         "productType": "",
@@ -12914,7 +12898,7 @@
         "category": "Books & Media"
       },
       {
-        "title": "Lukrecja I Dziwny Świat Dorosłych Anne Goscinny Tw",
+        "title": "Lucrezia and the Strange World of Adults Anne Goscinny Tw",
         "brand": "Znak Społeczny Instytut Wydawniczy Sp. z o. o.",
         "advertiser": "Allegro.pl",
         "productType": "",
@@ -12924,7 +12908,7 @@
         "category": "Books & Media"
       },
       {
-        "title": "Samotność w sieci",
+        "title": "Loneliness on the Internet",
         "brand": "Wielka Litera",
         "advertiser": "Allegro.pl",
         "productType": "",
@@ -12934,7 +12918,7 @@
         "category": "Books & Media"
       },
       {
-        "title": "Oxford Matura Trainer Podstawowy Wieloletni MP3",
+        "title": "Oxford Matura Trainer Basic Multi-Year MP3",
         "brand": "Oxford",
         "advertiser": "Allegro.pl",
         "productType": "",
@@ -12944,7 +12928,7 @@
         "category": "Books & Media"
       },
       {
-        "title": "Promethea Tom 3 Alan Moore Nowy folia",
+        "title": "Promethea Volume 3 Alan Moore New foil",
         "brand": "Egmont",
         "advertiser": "Allegro.pl",
         "productType": "",
@@ -13004,17 +12988,7 @@
         "category": "Books & Media"
       },
       {
-        "title": "Dzieci. Książeczka dżwięków. Świat Szkraba.",
-        "brand": "Pasja",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Dzieci. Książeczka dżwięków. Świat Szkraba.</h1>\n<p>Podtytuł: <b>Dzieci</b></p><p>Autor: <b>Ernest Błędowski</b></p><p>EAN: <b>9788365485373</b></p><p>Strony: <b>18</b></p><p>O",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Safari obrazki maluszka",
+        "title": "Safari baby pictures",
         "brand": "AWM Agencja Wydawnicza Jerzy Mostowski",
         "advertiser": "Allegro.pl",
         "productType": "",
@@ -13024,43 +12998,13 @@
         "category": "Books & Media"
       },
       {
-        "title": "Piramida edukacyjna. Literki książeczka.",
-        "brand": "Aksjomat",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Piramida edukacyjna. Literki + książeczka.</h1>\n<p>Autor: <b>praca zbiorowa</b></p>\n<p>EAN: <b>9788381063579</b></p>\n<p>Wydawnictwo: <b>Aksjomat</b></p> <h1>Piramida edukacyjna",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Piramida edukacyjna. Literki książeczka.",
-        "brand": "Aksjomat Kraków",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<h1>Piramida edukacyjna. Literki + książeczka.</h1>\n<p>Autor: <b>praca zbiorowa</b></p>\n<p>EAN: <b>9788381063579</b></p>\n<p>Wydawnictwo: <b>Aksjomat</b></p> <h1>Piramida edukacyjna",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Pierwsze słowa Pojazdy harmonijka",
+        "title": "First words Accordion vehicles",
         "brand": "Aksjomat",
         "advertiser": "Allegro.pl",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Books & Media",
         "description": "<p>ZDJĘCIE ILUSTRACYJNE (G)</p><p>Książeczka harmonijka</p><p>pierwsze słowa. Pojazdy</p><p>9788381061698</p><p>Wydawnictwo:Aksjomat</p><p>Rok wydania:2018</p><p>Oprawa:twarda</p><",
-        "category": "Books & Media"
-      },
-      {
-        "title": "Książeczka Pierwsze słowa W lesie harmonijka",
-        "brand": "Aksjomat",
-        "advertiser": "Allegro.pl",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Books & Media",
-        "description": "<p>ZDJĘCIE ILUSTRACYJNE (G)</p><p>Książeczka harmonijka</p><p>Pierwsze słowa. W lesie</p><p>9788381061711</p><p>Wydawnictwo:Aksjomat</p><p>Rok wydania:2018</p><p>Oprawa:twarda</p><",
         "category": "Books & Media"
       },
       {
@@ -13080,7 +13024,7 @@
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Books & Media",
-        "description": "Sny dzieci nocną porą Recie Saunders",
+        "description": "Children's dreams at night, Reta Saunders",
         "category": "Books & Media"
       },
       {
@@ -13100,7 +13044,7 @@
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Books & Media",
-        "description": "Korpus Gwardii w bitwie pod Gorlicami",
+        "description": "Guard Corps in the Battle of Gorlice",
         "category": "Books & Media"
       },
       {
@@ -13120,7 +13064,7 @@
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Books & Media",
-        "description": "Eduwidma Rzeczy i miejsca nawiedzone",
+        "description": "Eduwidma Haunted things and places",
         "category": "Books & Media"
       },
       {
@@ -13260,7 +13204,7 @@
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Books & Media",
-        "description": "To nie deszcz, to ludzie. Halina Birenbaum.",
+        "description": "It's not rain, it's people. Halina Birenbaum.",
         "category": "Books & Media"
       },
       {
@@ -13510,7 +13454,7 @@
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Books & Media",
-        "description": "Ulica szalonej rzeki Joy Fielding",
+        "description": "Mad River Street by Joy Fielding",
         "category": "Books & Media"
       },
       {
@@ -13520,7 +13464,7 @@
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Books & Media",
-        "description": "Pętla sokolnika Mary Hoffman",
+        "description": "Mary Hoffman's Falconry Loop",
         "category": "Books & Media"
       },
       {
@@ -13530,7 +13474,7 @@
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Books & Media",
-        "description": "Śmierć Achillesa Boris Akunin",
+        "description": "The Death of Achilles Boris Akunin",
         "category": "Books & Media"
       },
       {
@@ -13540,7 +13484,7 @@
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Books & Media",
-        "description": "Zawrót głowy Peter Abrahams",
+        "description": "Vertigo by Peter Abrahams",
         "category": "Books & Media"
       },
       {
@@ -13550,7 +13494,7 @@
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Books & Media",
-        "description": "Szczypta śmierci Megan Abbott",
+        "description": "Megan Abbott's pinch of death",
         "category": "Books & Media"
       },
       {
@@ -13604,7 +13548,7 @@
         "category": "Books & Media"
       },
       {
-        "title": "Kiedy się wypełniły dni w 70 rocznicę Kampanii",
+        "title": "When the days of the 70th anniversary of the Campaign were fulfilled",
         "brand": "",
         "advertiser": "Allegro.pl",
         "productType": "",
@@ -14242,6 +14186,66 @@
         "sourceCategory": "Books & Media",
         "description": "<h1>Eyes Open 4 Workbook + Online Practice</h1><h2>Anderson Vicki</h2> <ul>\n<li>\nWydawca: Cambridge University Press\n</li>\n<li>\nRok wydania: 2022\n</li>\n<li>\nOprawa: Miękka\n</li>\n<l",
         "category": "Books & Media"
+      },
+      {
+        "title": "Eyes Open 3 Workbook Practice Vicki..",
+        "brand": "Cambridge University Press",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Books & Media",
+        "description": "<h1>Eyes Open 3 WB with Online Practice</h1><h2>Vicki Anderson, With Eoin Higgins</h2> <ul>\n<li>\nWydawca: Cambridge University Press\n</li>\n<li>\nRok wydania: 2015\n</li>\n<li>\nOprawa:",
+        "category": "Books & Media"
+      },
+      {
+        "title": "Practice Tests Plus Cambridge Advanced 2 Key",
+        "brand": "Pearson",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Books & Media",
+        "description": "<h1>Cambridge Advanced Practice Tests Plus New Edition (2015) Students' Book with Key</h1><h2>praca zbiorowa</h2> <ul>\n<li>\nWydawca: PEARSON\n</li>\n<li>\nOprawa: Nie dotyczy\n</li>\n<l",
+        "category": "Books & Media"
+      },
+      {
+        "title": "Praktyczny przewodnik po konstelacjach rodzinnych",
+        "brand": "New Dawn",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Books & Media",
+        "description": "<h1>Praktyczny przewodnik po konstelacjach rodzinnych</h1>\n<p>Autor: <b>Joy Manne</b></p><p>EAN: <b>9788392809814</b></p><p>Typ publikacji: <b>książka</b></p><p>Strony: <b>80</b></",
+        "category": "Books & Media"
+      },
+      {
+        "title": "Truskawki przekąski obiady desery napoje",
+        "brand": "Olimp Media",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Books & Media",
+        "description": "<h1>Truskawki - przekąski, obiady, desery, napoje</h1>\n<p>Podtytuł: <b>przekąski, obiady, desery, napoje</b></p><p>Autor: <b>praca zbiorowa</b></p><p>EAN: <b>9788377071861</b></p><",
+        "category": "Books & Media"
+      },
+      {
+        "title": "Byle Zapomnieć Folia Lektor Klasyk Sklep",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Books & Media",
+        "description": "<p><b>WITAM.</b></p><p><b>PRZEDMIOTEM AUKCJI JEST UNIKAT NA DVD</b></p><p><b>BYLE ZAPOMNIEĆ&#xa0; [DVD]</b></p><p><b>KLASYKA</b></p><p><b>FILM Z&#xa0; POLSKIMI NAPISAMI LUB POLSKIM",
+        "category": "Books & Media"
+      },
+      {
+        "title": "Poptropica English Islands 2 Komplet",
+        "brand": "",
+        "advertiser": "Allegro.pl",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Books & Media",
+        "description": "<h1>Poptropica English Islands 2 KOMPLET (Podręcznik + Ćwiczeniówka)</h1> <h2>Podręcznik + zeszyt ćwiczeń&#xa0;Poptropica English Islands 2</h2><p><b>Komplet podręcznika i ćwiczeni",
+        "category": "Books & Media"
       }
     ]
   },
@@ -14507,18 +14511,18 @@
   },
   "focusedProductCoverage": {
     "televisions": 63,
-    "smartphones": 76,
+    "smartphones": 107,
     "playstationConsoles": 95,
     "gamingConsoles": 178,
     "fashionClothing": 159,
     "tennisShoes": 47,
-    "fashionSneakers": 302,
+    "fashionSneakers": 296,
     "sportsFootwear": 244
   },
   "productCompleteness": {
-    "withTrackedHttpsLinks": 20653,
-    "withImages": 20653,
-    "withPositivePrices": 20653
+    "withTrackedHttpsLinks": 20691,
+    "withImages": 20691,
+    "withPositivePrices": 20691
   },
   "sources": [
     {
