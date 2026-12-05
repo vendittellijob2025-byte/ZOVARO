@@ -47,11 +47,16 @@ h1{font-size:clamp(27px,4vw,38px);margin:30px 0 5px;letter-spacing:-1px}.sub{col
 <div class="metric"><span>Commissioni CJ in attesa (USD)</span><strong id="mCjPending">—</strong></div>
 <div class="metric"><span>Record CJ con referral SID</span><strong id="mCjReferral">—</strong></div>
 <div class="metric"><span>Record CJ collegati ai click (campioni max 100)</span><strong id="mCjMatched">—</strong></div>
+<div class="metric"><span>Richieste pubblicitarie ricevute</span><strong id="mAdvertiserLeads">—</strong></div>
 </div>
 <div class="metric" style="margin-bottom:12px"><span>Valore vendite dichiarate dai partner esterni (non CJ)</span><strong id="mRevenue">—</strong></div>
 <p id="cjLastSync" class="muted">Sincronizzazione commissioni CJ: in attesa della prima esecuzione.</p>
 <h2 class="section-title">Registro attività</h2>
 <div class="table-wrap"><table><thead><tr><th>Data</th><th>Evento</th><th>Partner</th><th>Referral</th><th>Prodotto / ID</th><th>Vendita</th><th>Commissione CJ</th><th>Verifica</th></tr></thead><tbody id="eventRows"><tr><td colspan="8" class="empty">Nessun dato caricato.</td></tr></tbody></table></div>
+<h2 class="section-title">Richieste pubblicitarie</h2>
+<p class="muted">Richieste ricevute dal modulo pubblico. Lo stato “Attivo” va impostato solo dopo conferma manuale del pagamento: il sito non effettua addebiti automatici.</p>
+<div class="table-wrap"><table style="min-width:1120px"><thead><tr><th>Data</th><th>Attività</th><th>Email</th><th>Paese</th><th>Categoria</th><th>Piano</th><th>Descrizione</th><th>Stato</th><th>Azione</th></tr></thead><tbody id="advertiserLeadRows"><tr><td colspan="9" class="empty">Nessuna richiesta pubblicitaria ricevuta.</td></tr></tbody></table></div>
+<p id="advertiserLeadNotice" class="muted" role="status" aria-live="polite"></p>
 <div class="notice"><strong>Nota importante:</strong> i clic sono registrati da ZOVARO. Le transazioni e le commissioni CJ vengono importate dal Commission Detail API; le correzioni possono aggiungere importi negativi e i totali mostrati sono un campione recente, non un saldo definitivo. Il referral SID collega una vendita al clic solo quando CJ restituisce lo stesso identificativo. Il conteggio dei collegamenti confronta gli ultimi 100 click e gli ultimi 100 record CJ: è un indicatore del campione, non il totale storico. Le commissioni in attesa non sono ancora pagabili. I lead, gli appuntamenti e le vendite degli altri partner compaiono solo quando inviano aggiornamenti firmati. Una firma autentica il mittente, ma non costituisce prova indipendente della vendita.</div>
 </main>
 </div>
@@ -59,12 +64,60 @@ h1{font-size:clamp(27px,4vw,38px);margin:30px 0 5px;letter-spacing:-1px}.sub{col
 const $ = id => document.getElementById(id);
 function money(amount,currency){if(amount==null||amount==="")return "—";const n=Number(amount);try{return Number.isFinite(n)?new Intl.NumberFormat("it-IT",{style:"currency",currency:currency||"USD"}).format(n):"—"}catch{return String(n.toFixed(2))+" "+String(currency||"")}}
 function safe(value){return String(value??"—").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
-async function loadDashboard(){const response=await fetch("/api/lead-admin-events",{credentials:"same-origin",cache:"no-store"});const data=await response.json();if(response.status===401){showLogin();return}if(!response.ok)throw new Error(data.error||"Errore nel caricamento");const cj=data.cj_summary||{};$("mClicks").textContent=data.counts.clicks;$("mUpdates").textContent=data.counts.partner_updates;$("mLeads").textContent=data.counts.leads;$("mAppointments").textContent=data.counts.appointments;$("mWon").textContent=data.counts.closed_won;$("mCjRecords").textContent=data.counts.cj_commission_records??0;$("mCjSales").textContent=data.counts.cj_sale_orders??0;$("mCjSaleAmount").textContent=money(cj.sale_amount_usd,"USD");$("mCjCommission").textContent=money(cj.commission_amount_usd,"USD");$("mCjPending").textContent=money(cj.pending_commission_amount_usd,"USD");$("mCjReferral").textContent=(cj.records_with_referral_id??0)+" / "+(data.counts.cj_commission_records??0);$("mCjMatched").textContent=data.counts.cj_records_matching_clicks??0;$("mRevenue").textContent=Object.entries(data.reported_revenue_by_currency||{}).map(([currency,amount])=>money(amount,currency)).join(" · ")||"Nessun importo comunicato";$("cjLastSync").textContent=cj.last_synced_at?"Ultima sincronizzazione CJ: "+new Date(cj.last_synced_at).toLocaleString("it-IT"):"Sincronizzazione commissioni CJ: in attesa della prima esecuzione e della configurazione del token in Vercel."; $("lastUpdate").textContent="Ultimo aggiornamento: "+new Date(data.generated_at).toLocaleString("it-IT");$("eventRows").innerHTML=data.events.length?data.events.map(e=>{const date=e.received_at||e.occurred_at;const event=e.event_type==="outbound_click"?"Click in uscita":e.event_type==="cj_sale"?"Vendita CJ":e.event_type==="cj_lead"?"Lead CJ":e.event_type==="cj_commission"?"Commissione CJ":String(e.status||"Aggiornamento partner").replaceAll("_"," ");const partner=e.partner_name||e.partner_id;const commission=e.commission_amount_usd==null?"—":money(e.commission_amount_usd,"USD");const verification=e.event_type&&e.event_type.startsWith("cj_")?(e.validation_status||e.status||"Importato da CJ"):(e.verification||"registrato");return "<tr><td>"+safe(date?new Date(date).toLocaleString("it-IT"):"—")+"</td><td><span class='pill'>"+safe(event)+"</span></td><td>"+safe(partner)+"</td><td>"+safe(e.referral_id)+"</td><td>"+safe(e.item_id||e.partner_order_reference||"—")+"</td><td>"+safe(money(e.amount,e.currency))+"</td><td>"+safe(commission)+"</td><td>"+safe(verification)+"</td></tr>"}).join(""):"<tr><td colspan='8' class='empty'>Nessuna attività registrata ancora.</td></tr>"}
+async function loadDashboard(){const response=await fetch("/api/lead-admin-events",{credentials:"same-origin",cache:"no-store"});const data=await response.json();if(response.status===401){showLogin();return}if(!response.ok)throw new Error(data.error||"Errore nel caricamento");const cj=data.cj_summary||{};$("mClicks").textContent=data.counts.clicks;$("mUpdates").textContent=data.counts.partner_updates;$("mLeads").textContent=data.counts.leads;$("mAppointments").textContent=data.counts.appointments;$("mWon").textContent=data.counts.closed_won;$("mCjRecords").textContent=data.counts.cj_commission_records??0;$("mCjSales").textContent=data.counts.cj_sale_orders??0;$("mCjSaleAmount").textContent=money(cj.sale_amount_usd,"USD");$("mCjCommission").textContent=money(cj.commission_amount_usd,"USD");$("mCjPending").textContent=money(cj.pending_commission_amount_usd,"USD");$("mCjReferral").textContent=(cj.records_with_referral_id??0)+" / "+(data.counts.cj_commission_records??0);$("mCjMatched").textContent=data.counts.cj_records_matching_clicks??0;renderAdvertiserLeads(data.advertiser_leads||[],data.advertiser_lead_counts||{});$("mRevenue").textContent=Object.entries(data.reported_revenue_by_currency||{}).map(([currency,amount])=>money(amount,currency)).join(" · ")||"Nessun importo comunicato";$("cjLastSync").textContent=cj.last_synced_at?"Ultima sincronizzazione CJ: "+new Date(cj.last_synced_at).toLocaleString("it-IT"):"Sincronizzazione commissioni CJ: in attesa della prima esecuzione e della configurazione del token in Vercel."; $("lastUpdate").textContent="Ultimo aggiornamento: "+new Date(data.generated_at).toLocaleString("it-IT");$("eventRows").innerHTML=data.events.length?data.events.map(e=>{const date=e.received_at||e.occurred_at;const event=e.event_type==="outbound_click"?"Click in uscita":e.event_type==="cj_sale"?"Vendita CJ":e.event_type==="cj_lead"?"Lead CJ":e.event_type==="cj_commission"?"Commissione CJ":String(e.status||"Aggiornamento partner").replaceAll("_"," ");const partner=e.partner_name||e.partner_id;const commission=e.commission_amount_usd==null?"—":money(e.commission_amount_usd,"USD");const verification=e.event_type&&e.event_type.startsWith("cj_")?(e.validation_status||e.status||"Importato da CJ"):(e.verification||"registrato");return "<tr><td>"+safe(date?new Date(date).toLocaleString("it-IT"):"—")+"</td><td><span class='pill'>"+safe(event)+"</span></td><td>"+safe(partner)+"</td><td>"+safe(e.referral_id)+"</td><td>"+safe(e.item_id||e.partner_order_reference||"—")+"</td><td>"+safe(money(e.amount,e.currency))+"</td><td>"+safe(commission)+"</td><td>"+safe(verification)+"</td></tr>"}).join(""):"<tr><td colspan='8' class='empty'>Nessuna attività registrata ancora.</td></tr>"}
+function renderAdvertiserLeads(leads,counts){
+  $("mAdvertiserLeads").textContent=counts.total??leads.length;
+  const rows=$("advertiserLeadRows");
+  if(!Array.isArray(leads)||!leads.length){
+    rows.innerHTML="<tr><td colspan='9' class='empty'>Nessuna richiesta pubblicitaria ricevuta.</td></tr>";
+    return;
+  }
+  const statuses=[
+    ["new","Nuova"],["contacted","Contattato"],["approved","Approvata"],
+    ["awaiting_payment","In attesa pagamento"],["active","Attiva"],
+    ["paused","Sospesa"],["rejected","Rifiutata"],["expired","Scaduta"]
+  ];
+  rows.innerHTML=leads.map(lead=>{
+    const id=safe(lead.id);
+    const date=lead.created_at?new Date(lead.created_at).toLocaleString("it-IT"):"—";
+    const plan=lead.plan==="annual"?"US$99 / anno":"US$9,99 / mese";
+    const options=statuses.map(([value,label])=>"<option value='"+value+"' "+(lead.status===value?"selected":"")+">"+label+"</option>").join("");
+    const website=lead.website?"<a href='"+safe(lead.website)+"' target='_blank' rel='noopener'>Sito</a>":"—";
+    return "<tr><td>"+safe(date)+"</td><td><strong>"+safe(lead.business_name)+"</strong><br>"+website+"</td><td><a href='mailto:"+safe(lead.contact_email)+"'>"+safe(lead.contact_email)+"</a></td><td>"+safe(lead.country)+"</td><td>"+safe(lead.category)+"</td><td>"+plan+"</td><td><details><summary>Apri</summary><p>"+safe(lead.description)+"</p></details></td><td><select data-lead-status='"+id+"' aria-label='Stato richiesta "+id+"' style='max-width:170px;background:#06152a;color:white;border:1px solid #294766;border-radius:8px;padding:8px'>"+options+"</select></td><td><button type='button' data-save-lead='"+id+"'>Salva</button></td></tr>";
+  }).join("");
+}
+async function saveAdvertiserLeadStatus(id,status,button){
+  button.disabled=true;
+  $("advertiserLeadNotice").textContent="Salvataggio in corso…";
+  try{
+    const response=await fetch("/api/lead-admin-events",{
+      method:"POST",
+      credentials:"same-origin",
+      headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({action:"update_advertiser_lead_status",id,status})
+    });
+    const result=await response.json().catch(()=>({}));
+    if(!response.ok)throw new Error(result.error||"Aggiornamento non riuscito.");
+    $("advertiserLeadNotice").textContent="Stato della richiesta aggiornato.";
+    await loadDashboard();
+  }catch(error){
+    $("advertiserLeadNotice").textContent=error.message||"Errore di aggiornamento.";
+  }finally{
+    button.disabled=false;
+  }
+}
 function showLogin(){$("loginPanel").classList.remove("hidden");$("dashboard").classList.add("hidden");$("logout").classList.add("hidden")}
 function showDashboard(){$("loginPanel").classList.add("hidden");$("dashboard").classList.remove("hidden");$("logout").classList.remove("hidden");loadDashboard().catch(e=>{$("lastUpdate").textContent=e.message})}
 async function logout(){await fetch("/api/lead-admin-login",{method:"DELETE",credentials:"same-origin"}).catch(()=>{});showLogin()}
 $("loginForm").addEventListener("submit",async e=>{e.preventDefault();$("loginError").textContent="";try{const r=await fetch("/api/lead-admin-login",{method:"POST",headers:{"Content-Type":"application/json"},credentials:"same-origin",body:JSON.stringify({password:$("password").value})});const d=await r.json();if(!r.ok)throw new Error(d.error||"Accesso negato");$("password").value="";showDashboard()}catch(err){$("loginError").textContent=err.message}});
 $("refresh").addEventListener("click",()=>loadDashboard().catch(e=>$("lastUpdate").textContent=e.message));
+$("advertiserLeadRows").addEventListener("click",event=>{
+  const button=event.target.closest("[data-save-lead]");
+  if(!button)return;
+  const id=button.getAttribute("data-save-lead");
+  const select=[...$("advertiserLeadRows").querySelectorAll("[data-lead-status]")].find(item=>item.getAttribute("data-lead-status")===id);
+  if(select)saveAdvertiserLeadStatus(id,select.value,button);
+});
 $("logout").addEventListener("click",logout);$("logout2").addEventListener("click",logout);
 fetch("/api/lead-admin-events",{credentials:"same-origin",cache:"no-store"}).then(r=>{if(r.ok)showDashboard()}).catch(()=>{});
 </script>

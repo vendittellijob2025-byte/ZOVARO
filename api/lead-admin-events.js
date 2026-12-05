@@ -48,8 +48,8 @@ async function collectLatest(prefix, limit) {
 
 export default async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
-  if (req.method !== "GET") {
-    res.setHeader("Allow", "GET");
+  if (!["GET", "POST"].includes(req.method)) {
+    res.setHeader("Allow", "GET, POST");
     return res.status(405).json({ error: "Method not allowed" });
   }
 
@@ -57,6 +57,32 @@ export default async function handler(req, res) {
   const token = readCookie(req.headers.cookie, "zovaro_admin");
   if (!secret || secret.length < 32 || !verifySession(token, secret)) {
     return res.status(401).json({ error: "Sessione amministratore assente o scaduta." });
+  }
+
+  if (req.method === "POST") {
+    try {
+      if (!process.env.CLOUDFLARE_ACCOUNT_ID || !process.env.CLOUDFLARE_D1_DATABASE_ID || !process.env.CLOUDFLARE_API_TOKEN) {
+        return res.status(503).json({ error: "Archivio privato non configurato." });
+      }
+      let body = req.body || {};
+      if (typeof body === "string") body = JSON.parse(body);
+      const id = String(body.id || "").trim();
+      const status = String(body.status || "").trim();
+      const allowedStatuses = new Set(["new", "contacted", "approved", "awaiting_payment", "active", "paused", "rejected", "expired"]);
+      if (body.action !== "update_advertiser_lead_status" || !id || id.length > 100 || !allowedStatuses.has(status)) {
+        return res.status(400).json({ error: "Richiesta di aggiornamento non valida." });
+      }
+      await ensureClickSchema();
+      const updatedAt = new Date().toISOString();
+      await d1Query("UPDATE advertiser_leads SET status=?, updated_at=? WHERE id=?", [status, updatedAt, id]);
+      const updated = await d1Query("SELECT id,status,updated_at FROM advertiser_leads WHERE id=?", [id]);
+      const lead = updated.results?.[0];
+      if (!lead) return res.status(404).json({ error: "Richiesta pubblicitaria non trovata." });
+      return res.status(200).json({ success: true, lead });
+    } catch (error) {
+      console.error("ZOVARO advertiser lead status update error:", error);
+      return res.status(503).json({ error: "Impossibile aggiornare lo stato della richiesta." });
+    }
   }
 
   try {
@@ -76,9 +102,11 @@ export default async function handler(req, res) {
     let cjState = blobReads[3]?.status === "fulfilled" ? blobReads[3].value : null;
     let cjLedgerSource = "private_d1_store";
     let cjLedgerTotals = null;
+    let advertiserLeads = [];
+    let advertiserLeadCounts = { total: 0, new_count: 0, contacted_count: 0, approved_count: 0, awaiting_payment_count: 0, active_count: 0, rejected_count: 0, paused_count: 0, expired_count: 0 };
     if (process.env.CLOUDFLARE_ACCOUNT_ID && process.env.CLOUDFLARE_D1_DATABASE_ID && process.env.CLOUDFLARE_API_TOKEN) {
       await ensureClickSchema();
-      const [d1Records, d1State, d1Totals, d1PartnerRecords, d1PartnerTotals, d1ClickRecords, d1ClickTotals] = await Promise.all([
+      const [d1Records, d1State, d1Totals, d1PartnerRecords, d1PartnerTotals, d1ClickRecords, d1ClickTotals, d1AdvertiserLeads, d1AdvertiserLeadCounts] = await Promise.all([
         d1Query("SELECT record_json FROM cj_commissions ORDER BY COALESCE(posting_date,event_date) DESC LIMIT 100"),
         d1Query("SELECT state_key,state_value FROM cj_sync_state WHERE state_key IN (?,?)", ["last_synced_at", "max_commission_id"]),
         d1Query(`SELECT COUNT(*) AS total_records,
@@ -93,7 +121,18 @@ export default async function handler(req, res) {
         d1Query("SELECT record_json FROM partner_conversion_events ORDER BY occurred_at DESC LIMIT 100"),
         d1Query("SELECT COUNT(*) AS total_records, SUM(CASE WHEN status='lead' THEN 1 ELSE 0 END) AS leads, SUM(CASE WHEN status='appointment' THEN 1 ELSE 0 END) AS appointments, SUM(CASE WHEN status='closed_won' THEN 1 ELSE 0 END) AS closed_won FROM partner_conversion_events"),
         d1Query("SELECT record_json FROM outbound_click_events ORDER BY occurred_at DESC LIMIT 100"),
-        d1Query("SELECT COUNT(*) AS total_records FROM outbound_click_events")
+        d1Query("SELECT COUNT(*) AS total_records FROM outbound_click_events"),
+        d1Query("SELECT id,created_at,business_name,contact_email,country,website,category,plan,description,status,updated_at FROM advertiser_leads ORDER BY created_at DESC LIMIT 100"),
+        d1Query(`SELECT COUNT(*) AS total,
+          SUM(CASE WHEN status='new' THEN 1 ELSE 0 END) AS new_count,
+          SUM(CASE WHEN status='contacted' THEN 1 ELSE 0 END) AS contacted_count,
+          SUM(CASE WHEN status='approved' THEN 1 ELSE 0 END) AS approved_count,
+          SUM(CASE WHEN status='awaiting_payment' THEN 1 ELSE 0 END) AS awaiting_payment_count,
+          SUM(CASE WHEN status='active' THEN 1 ELSE 0 END) AS active_count,
+          SUM(CASE WHEN status='rejected' THEN 1 ELSE 0 END) AS rejected_count,
+          SUM(CASE WHEN status='paused' THEN 1 ELSE 0 END) AS paused_count,
+          SUM(CASE WHEN status='expired' THEN 1 ELSE 0 END) AS expired_count
+          FROM advertiser_leads`)
       ]);
       const parsed = (d1Records.results || []).map(row => {
         try { return JSON.parse(row.record_json); } catch { return null; }
@@ -110,6 +149,8 @@ export default async function handler(req, res) {
       cjState = { last_synced_at: stateMap.last_synced_at || null, max_commission_id: stateMap.max_commission_id || null };
       cjLedgerSource = "cloudflare_d1";
       cjLedgerTotals = d1Totals.results?.[0] || null;
+      advertiserLeads = d1AdvertiserLeads.results || [];
+      advertiserLeadCounts = d1AdvertiserLeadCounts.results?.[0] || advertiserLeadCounts;
       const partnerTotals = d1PartnerTotals.results?.[0] || {};
       var partnerLedgerTotals = partnerTotals;
     }
@@ -168,6 +209,8 @@ export default async function handler(req, res) {
         cj_records_matching_clicks: cjRecordsMatchingClicks
       },
       reported_revenue_by_currency: revenueByCurrency,
+      advertiser_leads: advertiserLeads,
+      advertiser_lead_counts: advertiserLeadCounts,
       cj_summary: {
         ledger_source: cjLedgerSource,
         last_synced_at: cjState?.last_synced_at || null,
