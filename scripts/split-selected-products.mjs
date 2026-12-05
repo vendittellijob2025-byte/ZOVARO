@@ -3,10 +3,10 @@ import fs from "node:fs/promises";
 const source = JSON.parse(await fs.readFile("data/selected-products.json","utf8"));
 const products = Array.isArray(source.products) ? source.products : [];
 const BATCH_SIZE = 6;
-const BATCH_COUNT = 3;
+const BATCH_COUNT = 1;
 
 if (products.length < BATCH_SIZE * BATCH_COUNT) {
-  throw new Error("Three SHOP category videos require 18 selected products; found " + products.length + ".");
+  throw new Error("One SHOP category video requires six selected products; found " + products.length + ".");
 }
 
 await fs.mkdir(".zovaro-shop-batches",{recursive:true});
@@ -24,15 +24,18 @@ for (let index=0; index<BATCH_COUNT; index++) {
   await fs.writeFile(".zovaro-shop-batches/products-"+(index+1)+".json",JSON.stringify({products:batch},null,2)+"\n","utf8");
   const titles=batch.map(product=>product.englishTitle||product.title||"Product discovery").slice(0,3);
   const hashtag=category.replace(/[^a-zA-Z0-9]+/g,"").slice(0,28)||"Shopping";
-  const caption="ZOVARO "+category+" finds. Shop partner offers: https://zovaro.vercel.app/ #ZOVARO #"+hashtag;
-  if(caption.length>150) throw new Error("SHOP caption exceeds TikTok 150-character limit for "+category);
+  const tiktokCaption="Shop "+category+" picks: https://zovaro.vercel.app/ #ZOVARO #Shopping";
+  const instagramCaption="Discover today's "+category+" selection on ZOVARO Worldwide. Check the current price, seller, territory and terms before purchase: https://zovaro.vercel.app/ #ZOVARO #"+hashtag+" #Shopping";
+  if(tiktokCaption.length>150) throw new Error("SHOP TikTok caption exceeds 150 characters for "+category);
   captions.push({
     video:"tiktok-video-"+(index+1)+".mp4",
     category,
-    caption,
+    caption:instagramCaption,
+    tiktokCaption,
+    instagramCaption,
     products:batch.map(product=>({title:product.englishTitle||product.title||"Product",advertiser:product.advertiserName||product.advertiser||"Retailer"}))
   });
   console.log("Prepared SHOP category video "+(index+1)+" ("+category+"): "+batch.length+" unique products.");
 }
-if(categoriesSeen.size!==BATCH_COUNT) throw new Error("Expected three distinct SHOP product categories.");
+if(categoriesSeen.size!==BATCH_COUNT) throw new Error("Expected exactly one SHOP category.");
 await fs.writeFile("zovaro-shop-videos/captions.json",JSON.stringify({createdAt:new Date().toISOString(),videos:captions},null,2)+"\n","utf8");

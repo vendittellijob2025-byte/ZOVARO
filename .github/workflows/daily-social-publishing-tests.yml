@@ -28,6 +28,7 @@ jobs:
       - name: Check daily social script syntax
         run: |
           node --check scripts/select-product.mjs
+          node --check scripts/preflight-product-images.mjs
           node --check scripts/split-selected-products.mjs
           node --check scripts/create-tiktok-video.mjs
           node --check scripts/create-category-videos.mjs
