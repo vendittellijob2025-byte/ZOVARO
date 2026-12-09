@@ -22,6 +22,8 @@ assert.match(publisher, /zovaro-advertisers-fixed-v2/);
 assert.match(publisher, /ZOVARO-ADVERTISERS-FIXED\.mp4/);
 assert.match(publisher, /pageInfo \{ hasNextPage endCursor \}/);
 assert.match(publisher, /SLOT CONFLICT — EXISTING POST PROTECTED/);
+assert.match(publisher, /BUFFER PREFLIGHT BLOCKED/);
+assert.match(publisher, /Preflight all eight slots before the first Buffer write/);
 assert.doesNotMatch(publisher, /editPost\(input:/);
 assert.doesNotMatch(publisher, /ownedByZovaro/);
 assert.doesNotMatch(publisher, /status:"updated"/);
