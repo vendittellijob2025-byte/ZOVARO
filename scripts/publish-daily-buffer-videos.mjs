@@ -108,6 +108,23 @@ for(let i=0;i<videos.length;i++){
   media.push({label,url:asset.browser_download_url});
   if(i===3)console.log("CREATED PERMANENT ADVERTISER VIDEO",asset.id,asset.browser_download_url);
 }
+// Preflight all eight slots before the first Buffer write. If even one slot is occupied
+// by a different post, abort the entire run so it cannot create a partial daily set.
+const preflightConflicts=[];
+for(const channel of [tt,ig]){
+  for(let i=0;i<videos.length;i++){
+    const [, ,caption]=videos[i];
+    const text=channel.service.toLowerCase()==="tiktok"?(tiktokCaptions[i]||caption.slice(0,150)):caption;
+    const dueAt=dueAtFor(slots[i]);
+    const expectedMediaUrl=media[i].url;
+    const already=existing.find(p=>p.channelId===channel.id&&p.text===text&&p.dueAt===dueAt&&p.assets?.some(asset=>asset.source===expectedMediaUrl));
+    const occupied=existing.find(p=>p.channelId===channel.id&&p.dueAt===dueAt);
+    if(occupied&&!already) preflightConflicts.push({channel:channel.name,slot:slots[i],postId:occupied.id});
+  }
+}
+if(preflightConflicts.length){
+  throw new Error("BUFFER PREFLIGHT BLOCKED — no posts were created; existing slots are protected: "+JSON.stringify(preflightConflicts));
+}
 const results=[];let failures=0;
 for(const channel of [tt,ig]){
   for(let i=0;i<videos.length;i++){
