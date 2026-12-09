@@ -38,6 +38,13 @@ const videos=[
   ["LUXURY · Luxury and prestige","zovaro-social-videos/ZOVARO-LUXURY-DAILY.mp4",String(luxuryVideo.caption||"Discover Luxury & Prestige on ZOVARO.")+" #ZOVARO #Luxury"],
   ["ADVERTISERS · Approved fixed creative",null,"Promote your business worldwide on ZOVARO: US$99/year (12 months paid once) or US$9.99/month. Details: https://zovaro.vercel.app/ #ZOVARO #Advertise"]
 ];
+const tiktokCaptions=[
+  null,
+  "ZOVARO JOBS: Explore verified openings and career guides. Guides are not vacancies. Check employer links: https://zovaro.vercel.app/?view=jobs #ZOVARO",
+  "Discover Luxury & Prestige on ZOVARO. Verify seller, availability and terms: https://zovaro.vercel.app/ #ZOVARO",
+  "Promote your business on ZOVARO: US$99/year or US$9.99/month. https://zovaro.vercel.app/ #ZOVARO"
+];
+if(tiktokCaptions.some(text=>text!==null&&text.length>150)) throw new Error("A TikTok category caption exceeds the 150-character limit.");
 async function gh(path,options={}){const r=await fetch("https://api.github.com"+path,{...options,headers:{Accept:"application/vnd.github+json",Authorization:"Bearer "+token,"X-GitHub-Api-Version":"2022-11-28",...(options.headers||{})},signal:AbortSignal.timeout(180000)});const d=r.status===204?null:await r.json().catch(()=>null);if(!r.ok)throw new Error("GitHub "+r.status+" "+path+": "+JSON.stringify(d));return d;}
 async function gql(query,label){const r=await fetch("https://api.buffer.com",{method:"POST",headers:{"Content-Type":"application/json",Authorization:"Bearer "+bufferToken},body:JSON.stringify({query}),signal:AbortSignal.timeout(60000)});const d=await r.json().catch(()=>({}));if(!r.ok||d.errors?.length)throw new Error(label+": "+JSON.stringify(d.errors||d));return d.data;}
 for(let i=0;i<videos.length;i++){if(i===3)continue;const file=videos[i][1];const st=await fs.stat(file).catch(()=>null);if(!st?.size)throw new Error("Required video missing: "+file);}
@@ -105,7 +112,7 @@ const results=[];let failures=0;
 for(const channel of [tt,ig]){
   for(let i=0;i<videos.length;i++){
     const [label,,caption]=videos[i];
-    const text=channel.service.toLowerCase()==="tiktok"?caption.slice(0,150):caption;
+    const text=channel.service.toLowerCase()==="tiktok"?(tiktokCaptions[i]||caption.slice(0,150)):caption;
     const dueAt=dueAtFor(slots[i]);
     const expectedMediaUrl=media[i].url;
     // Reuse only an exact match of caption, slot and video. A stale post
