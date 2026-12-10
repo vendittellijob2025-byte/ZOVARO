@@ -1283,3 +1283,33 @@ for (const [category, title, expected, context = {}] of subcategoryCases) {
 }
 console.log(JSON.stringify({ subcategoryTestCount: subcategoryCases.length, subcategoryFailures }, null, 2));
 if (subcategoryFailures.length) throw new Error("Product subcategory tests failed: " + subcategoryFailures.length);
+
+
+// Product-identity regressions: never let merchant-level Automotive defaults
+// override an industrial forklift attachment, a 3D-printer filter or bicycle tools.
+const identityCases = [
+  {
+    advertiser: { name: "Oedro" },
+    product: { title: "YITAMOTOR 6000lbs Forklift Jib Boom Crane Attachment, 3T Mobile Hoist Lifting Arm with 2 Hooks" },
+    category: "Industrial & Scientific",
+    subcategory: "Industrial Machinery > Material Handling"
+  },
+  {
+    advertiser: { name: "Creality" },
+    product: { title: "Creality K2 pro/k2 Accessories Hub - K2/K2 Pro/K2 Plus Air Filter" },
+    category: "Industrial & Scientific",
+    subcategory: "3D Printing & Additive Manufacturing > 3D Printer Accessories"
+  },
+  {
+    advertiser: { name: "Allegro.pl" },
+    product: { title: "Bike Hand metalowe łyżki do zdejmowania opon 3 szt" },
+    category: "Sports",
+    subcategory: "Cycling > Pumps & Repair"
+  }
+];
+for (const item of identityCases) {
+  assert.equal(categoryFor(item.advertiser, item.product), item.category, "Wrong root category for " + item.product.title);
+  assert.equal(subcategoryFor(item.category, item.product), item.subcategory, "Wrong subcategory for " + item.product.title);
+  assert.equal(treeHasPath(item.category, item.subcategory), true, "Missing taxonomy path for " + item.product.title);
+}
+console.log("Product identity regression cases passed: " + identityCases.length);
