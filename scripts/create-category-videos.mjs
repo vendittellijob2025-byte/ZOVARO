@@ -7,7 +7,7 @@ const execFileAsync = promisify(execFile);
 const ROOT = process.cwd();
 const OUTPUT = process.argv[2] || "zovaro-social-videos";
 const MODE = process.argv[3] || "all";
-if (!["all", "advertiser-only"].includes(MODE)) throw new Error("Unknown video mode: " + MODE);
+if (!["all", "advertiser-only", "daily-categories"].includes(MODE)) throw new Error("Unknown video mode: " + MODE);
 const WIDTH = 1080, HEIGHT = 1920, DURATION = 40, FPS = 30;
 const FONT = "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf";
 const MUSIC_DEFAULT = "assets/ZOVARO_AFFILIATE.MP3";
@@ -199,7 +199,7 @@ if (await fs.access(MUSIC_LUXURY).then(()=>true).catch(()=>false)) {
 
 }
 
-results.push(await makeVideo({
+if (MODE !== "daily-categories") results.push(await makeVideo({
   name:"ZOVARO-ADVERTISERS-DAILY",
   background:"assets/job-visual.png",
   music:MUSIC_DEFAULT,
