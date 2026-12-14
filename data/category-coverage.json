@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-13T13:23:24.506Z",
+  "generatedAt": "2026-12-14T07:54:28.804Z",
   "selectedProductCount": 20721,
-  "inventoryProductCount": 197016,
+  "inventoryProductCount": 201881,
   "uniqueAdvertiserCount": 24,
   "categories": [
     {
@@ -580,8 +580,8 @@
         {
           "name": "Car Accessories",
           "path": "Car Accessories",
-          "productCount": 1258,
-          "directProductCount": 1250,
+          "productCount": 1259,
+          "directProductCount": 1251,
           "children": [
             {
               "name": "Interior Accessories",
@@ -1047,7 +1047,7 @@
         {
           "name": "Car Parts",
           "path": "Car Parts",
-          "productCount": 147,
+          "productCount": 146,
           "directProductCount": 0,
           "children": [
             {
@@ -1074,8 +1074,8 @@
             {
               "name": "Filters",
               "path": "Car Parts > Filters",
-              "productCount": 7,
-              "directProductCount": 7,
+              "productCount": 6,
+              "directProductCount": 6,
               "children": []
             },
             {
@@ -1832,7 +1832,7 @@
     {
       "name": "Beauty",
       "productCount": 1817,
-      "unclassifiedProductCount": 273,
+      "unclassifiedProductCount": 276,
       "browseTree": [
         {
           "name": "Beauty Accessories & Tools",
@@ -1980,8 +1980,8 @@
         {
           "name": "Skincare",
           "path": "Skincare",
-          "productCount": 293,
-          "directProductCount": 15,
+          "productCount": 290,
+          "directProductCount": 16,
           "children": [
             {
               "name": "Neck & Décolleté",
@@ -2049,15 +2049,15 @@
             {
               "name": "Moisturizers",
               "path": "Skincare > Moisturizers",
-              "productCount": 66,
-              "directProductCount": 66,
+              "productCount": 63,
+              "directProductCount": 63,
               "children": []
             },
             {
               "name": "Serums & Essences",
               "path": "Skincare > Serums & Essences",
-              "productCount": 98,
-              "directProductCount": 98,
+              "productCount": 97,
+              "directProductCount": 97,
               "children": []
             },
             {
@@ -3733,13 +3733,13 @@
           "name": "Shoes",
           "path": "Shoes",
           "productCount": 983,
-          "directProductCount": 54,
+          "directProductCount": 52,
           "children": [
             {
               "name": "Sneakers",
               "path": "Shoes > Sneakers",
-              "productCount": 291,
-              "directProductCount": 291,
+              "productCount": 299,
+              "directProductCount": 299,
               "children": []
             },
             {
@@ -3759,8 +3759,8 @@
             {
               "name": "Sandals",
               "path": "Shoes > Sandals",
-              "productCount": 103,
-              "directProductCount": 103,
+              "productCount": 102,
+              "directProductCount": 102,
               "children": []
             },
             {
@@ -3787,15 +3787,15 @@
             {
               "name": "Slippers",
               "path": "Shoes > Slippers",
-              "productCount": 65,
-              "directProductCount": 65,
+              "productCount": 66,
+              "directProductCount": 66,
               "children": []
             },
             {
               "name": "Kids' Shoes",
               "path": "Shoes > Kids' Shoes",
-              "productCount": 25,
-              "directProductCount": 25,
+              "productCount": 19,
+              "directProductCount": 19,
               "children": []
             }
           ]
@@ -5998,13 +5998,13 @@
     {
       "name": "Industrial & Scientific",
       "productCount": 1780,
-      "unclassifiedProductCount": 1045,
+      "unclassifiedProductCount": 1048,
       "browseTree": [
         {
           "name": "Industrial Machinery",
           "path": "Industrial Machinery",
-          "productCount": 273,
-          "directProductCount": 244,
+          "productCount": 270,
+          "directProductCount": 241,
           "children": [
             {
               "name": "Manufacturing Equipment",
@@ -6167,8 +6167,8 @@
             {
               "name": "3D Printer Filament",
               "path": "3D Printing & Additive Manufacturing > 3D Printer Filament",
-              "productCount": 244,
-              "directProductCount": 244,
+              "productCount": 247,
+              "directProductCount": 247,
               "children": []
             },
             {
@@ -6181,22 +6181,22 @@
             {
               "name": "Laser Engraving Equipment",
               "path": "3D Printing & Additive Manufacturing > Laser Engraving Equipment",
-              "productCount": 24,
-              "directProductCount": 24,
+              "productCount": 25,
+              "directProductCount": 25,
               "children": []
             },
             {
               "name": "3D Printer Accessories",
               "path": "3D Printing & Additive Manufacturing > 3D Printer Accessories",
-              "productCount": 134,
-              "directProductCount": 134,
+              "productCount": 132,
+              "directProductCount": 132,
               "children": []
             },
             {
               "name": "Laser Engraving Materials",
               "path": "3D Printing & Additive Manufacturing > Laser Engraving Materials",
-              "productCount": 14,
-              "directProductCount": 14,
+              "productCount": 12,
+              "directProductCount": 12,
               "children": []
             }
           ]
@@ -10896,13 +10896,13 @@
     "taxonomyNodeCount": 1484,
     "usedTaxonomyNodeCount": 443,
     "emptyTaxonomyNodeCount": 1041,
-    "productsWithKnownSubcategory": 15900,
+    "productsWithKnownSubcategory": 15894,
     "productsWithInvalidSubcategory": 0,
-    "productsWithoutSubcategory": 4821,
+    "productsWithoutSubcategory": 4827,
     "unclassifiedByCategory": [
       {
         "category": "Industrial & Scientific",
-        "count": 1045
+        "count": 1048
       },
       {
         "category": "Books & Media",
@@ -10914,7 +10914,7 @@
       },
       {
         "category": "Beauty",
-        "count": 273
+        "count": 276
       },
       {
         "category": "Sports",
@@ -10974,8 +10974,8 @@
       }
     ],
     "classificationStatusCounts": {
-      "needs_classification": 4821,
-      "provisional": 15900
+      "needs_classification": 4827,
+      "provisional": 15894
     },
     "amazonReference": {
       "productsWithBrowsePath": 0,
@@ -10985,7 +10985,7 @@
     "mostUsedBrowsePaths": [
       {
         "path": "Automotive > Car Accessories",
-        "productCount": 1250
+        "productCount": 1251
       },
       {
         "path": "Home & Living > Home Décor",
@@ -11020,12 +11020,12 @@
         "productCount": 312
       },
       {
-        "path": "Sports > Padel",
-        "productCount": 293
+        "path": "Fashion > Shoes > Sneakers",
+        "productCount": 299
       },
       {
-        "path": "Fashion > Shoes > Sneakers",
-        "productCount": 291
+        "path": "Sports > Padel",
+        "productCount": 293
       },
       {
         "path": "Health & Wellness > Wellness > Alternative Therapies > Essential Oils",
@@ -11041,15 +11041,15 @@
       },
       {
         "path": "Industrial & Scientific > 3D Printing & Additive Manufacturing > 3D Printer Filament",
-        "productCount": 244
-      },
-      {
-        "path": "Industrial & Scientific > Industrial Machinery",
-        "productCount": 244
+        "productCount": 247
       },
       {
         "path": "Sports > Sports Apparel > Sports Footwear",
         "productCount": 244
+      },
+      {
+        "path": "Industrial & Scientific > Industrial Machinery",
+        "productCount": 241
       },
       {
         "path": "Babies > Baby Clothing > Baby Sleepwear",
@@ -11093,7 +11093,7 @@
       },
       {
         "path": "Industrial & Scientific > 3D Printing & Additive Manufacturing > 3D Printer Accessories",
-        "productCount": 134
+        "productCount": 132
       },
       {
         "path": "Accessible & Adaptive Living > Mobility & Independence",
@@ -11109,7 +11109,7 @@
       },
       {
         "path": "Fashion > Shoes > Sandals",
-        "productCount": 103
+        "productCount": 102
       },
       {
         "path": "Fashion > Accessories > Hair Accessories",
@@ -11129,7 +11129,7 @@
       },
       {
         "path": "Beauty > Skincare > Serums & Essences",
-        "productCount": 98
+        "productCount": 97
       },
       {
         "path": "Books & Media > Books",
@@ -11188,16 +11188,12 @@
         "productCount": 68
       },
       {
-        "path": "Beauty > Skincare > Moisturizers",
+        "path": "Fashion > Shoes > Slippers",
         "productCount": 66
       },
       {
         "path": "Arts, Crafts & Sewing > Sewing & Textiles > Fabrics",
         "productCount": 66
-      },
-      {
-        "path": "Fashion > Shoes > Slippers",
-        "productCount": 65
       },
       {
         "path": "TVs & Home Cinema > Televisions",
@@ -11209,6 +11205,10 @@
       },
       {
         "path": "Musical Instruments & Studio > Instruments > Wind Instruments",
+        "productCount": 63
+      },
+      {
+        "path": "Beauty > Skincare > Moisturizers",
         "productCount": 63
       },
       {
@@ -11228,12 +11228,12 @@
         "productCount": 56
       },
       {
-        "path": "Fashion > Shoes",
+        "path": "Food & Grocery > Beverages > Tea",
         "productCount": 54
       },
       {
-        "path": "Food & Grocery > Beverages > Tea",
-        "productCount": 54
+        "path": "Fashion > Shoes",
+        "productCount": 52
       },
       {
         "path": "Books & Media > Books > Fiction",
@@ -11368,7 +11368,7 @@
         "productCount": 26
       },
       {
-        "path": "Fashion > Shoes > Kids' Shoes",
+        "path": "Industrial & Scientific > 3D Printing & Additive Manufacturing > Laser Engraving Equipment",
         "productCount": 25
       },
       {
@@ -11376,11 +11376,11 @@
         "productCount": 24
       },
       {
-        "path": "Industrial & Scientific > 3D Printing & Additive Manufacturing > Laser Engraving Equipment",
+        "path": "Fashion > Men's Clothing > T-Shirts & Polos",
         "productCount": 24
       },
       {
-        "path": "Fashion > Men's Clothing > T-Shirts & Polos",
+        "path": "Toys & Games > Dolls & Figures > Action Figures",
         "productCount": 24
       }
     ],
@@ -12748,6 +12748,16 @@
     ],
     "missingSubcategoryExamples": [
       {
+        "title": "Filtre à air K2 / K2 Pro / K2 Plus",
+        "brand": "Creality FR",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "Compatible K2 / K2 Pro / K2 Plus Filtration efficace pour un environnement d’impression plus propre Remplacement facile pour un entretien pratique Dimensions de l’emballage : 200 ×",
+        "category": "Industrial & Scientific"
+      },
+      {
         "title": "Wheels wheel Scaffolding Scaffolding 4 PCS/900 Kg",
         "brand": "Rader",
         "advertiser": "Allegro.pl",
@@ -12768,23 +12778,13 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "\"Unicornio\" Kit de boquillas de intercambio rápido",
-        "brand": "Creality ES",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "Instalación rápida: diseño integrado totalmente metálico para un montaje y desmontaje rápidos Impresión de alto flujo: logra un caudal máximo de hasta 30 mm³/s, y admite impresión ",
-        "category": "Industrial & Scientific"
-      },
-      {
         "title": "Orange Safety Glasses",
         "brand": "",
         "advertiser": "Allegro.pl",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "<p><b>OrtoSklep oferuje:</b></p><p>Ochronne okulary pomarańczowe. Lekkie, o nowoczesnym kształcie.</p><p>POLY CARBON LENSES</p>",
+        "description": "<p><b>OrtoSklep offers:</b></p><p>Protective orange glasses. Light, with a modern shape.</p><p>POLY CARBON LENSES</p>",
         "category": "Industrial & Scientific"
       },
       {
@@ -12794,7 +12794,7 @@
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "<p><b>OrtoSklep oferuje:</b></p><p>Ochronne okulary transparentne ( przeźroczyste ).</p><p>Lekkie, o nowoczesnym kształcie.</p><p>POLY CARBON LENSES</p>",
+        "description": "<p><b>OrtoSklep offers:</b></p><p>Protective transparent glasses.</p><p>Light, with a modern shape.</p><p>POLY CARBON LENSES</p>",
         "category": "Industrial & Scientific"
       },
       {
@@ -12814,7 +12814,7 @@
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Zestaw sklapeli 50 elementów",
+        "description": "Set of 50 pieces of clapperboard",
         "category": "Industrial & Scientific"
       },
       {
@@ -12828,43 +12828,23 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Chamber AIカメラ（K2／K2 Pro対応）",
-        "brand": "Creality JP",
+        "title": "K2 Pro / K2 KI-Kammer-Kamera",
+        "brand": "Creality DE",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "AI検知・タイムラプス撮影・24時間監視対応のビルドチャンバー用AIカメラ。",
+        "description": "Klares Bild & realistisches Video:Echtzeit-Visualisierung des Druckstatus über Creality Cloud oder Creality Print. 24/7 Dauerüberwachung:Behalten Sie Ihren Drucker jederzeit und üb",
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Creality Falcon A1C Grabador Láser con Cámara IA - 5W",
-        "brand": "Creality MX",
+        "title": "Creality Falcon A1C Graveur Laser avec Caméra IA - Falcon A1C (IA) 10W",
+        "brand": "Creality FR",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Cámara Inteligente y Reconocimiento Automático: La cámara HD integrada permite el posicionamiento automático y el reconocimiento de materiales para una configuración más rápida y u",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "Creality Falcon A1C Grabador Láser con Cámara IA - 10W",
-        "brand": "Creality ES",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "Cámara Inteligente y Reconocimiento Automático: La cámara HD integrada permite el posicionamiento automático y el reconocimiento de materiales para una configuración más rápida y u",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "Kit de Boquillas para Impresora 3D 0.4mm 5 PCS",
-        "brand": "Creality ES",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "Modelos Compatibles: Ender-3/ Ender-3 V2/ Ender-3 Pro/ Ender-3 S1/ Ender-3 S1 Pro/Ender-3 S1 Plus/Ender-2 Pro/Ender-5 Plus /Ender-6 /CR-5 Pro/CR-5 Pro H / CR-10 Smart/CR-10 Smart P",
+        "description": "[Offres spéciales] 1. 10 % de remise avec carte cadeau En savoir plus 2. 10 % avec le programme de reprise Voir le programme [Caractéristiques principales] Caméra intelligente et r",
         "category": "Industrial & Scientific"
       },
       {
@@ -12968,43 +12948,73 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Funda Térmica para impresora 3D - Grande",
+        "title": "Enceinte multifonctionnelle pour imprimante 3D - Grande : 70 × 75 × 90 cm",
+        "brand": "Creality FR",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "Points forts Isolation thermique pour maintenir une température d’impression stable Conception ignifuge pour une utilisation plus sûre Protection contre l’eau et la poussière pour ",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "Creality K2 SE 16-Farben-3D-Drucker - K2 SE 4C",
+        "brand": "Creality DE",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "Hauptmerkmale Drucken in bis zu 16 FarbenEin CFS unterstützt 4 Filamentspulen. Durch die Erweiterung auf insgesamt 4 CFS-Einheiten können Sie Modelle in bis zu 16 Farben oder Mater",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "Creality K2 Combo Multicolor-Flaggschiff-3D-Drucker - K2 (ohne CFS)",
+        "brand": "Creality DE",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "Erschwinglich, kompakt und einsteigerfreundlich. Bis zu 16 Farben. Ein Drucker.Vier integrierte CFS-Einheiten ermöglichen echten Mehrfarb-3D-Druck mit bis zu 16 Farben – ohne Nacha",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "Creality WIFI Smart Kit 2.0 with Camera and 8G TF Card",
+        "brand": "Creality UK",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "Cloud Slicing – Slice models remotely and send print files directly to your 3D printer. Bluetooth & Network Control – Connect and control your printer with flexible connectivity op",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "Creality Cámara de IA para K1",
         "brand": "Creality ES",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Aislamiento térmico para imprimir a temperatura constante Material resistente a la flama, para una impresión más segura Fácil de instalar y de remover Diseño optimizado Tamaño pequ",
+        "description": "Calidad HD y vídeo realista La cámara IA mantiene una vigilancia atenta Filmación Time-lapse Fácil de instalar Compatible con impresora 3D Creality K1/K1 Max",
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Creality K2 SE Combo Impresora 3D - K2 SE 4C",
+        "title": "Creality K2 Combo Impresora 3D - K2 Combo",
+        "brand": "Creality MX",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "🔥Más vendido: impresora 3D para principiantes, lista para usar, multicolor, con funciones de IA y estable incluso en gran formato. 🎉Reseña y Recompensa: 📝 Envía una reseña del p",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "K1C Impresora 3D (Versión 2025)",
         "brand": "Creality ES",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "✨16 colores × alta velocidad × máxima estabilidad. Todo en una sola máquina. Características Clave: Hasta 16 Colores: Un CFS admite 4 bobinas de filamento; al combinarlo con 3 unid",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "Creality Smart Kit 2.0 With TF Card",
-        "brand": "Creality CA",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "Enrich 3D Printing Gameplay with Creality Cloud Remote Monitoring Time-lapse Photography, Capture Wonderful Moments Bluetooth Config Network, Simple Operation Printing Log Upload R",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "Ender-3 V3 SE Impresora 3D",
-        "brand": "Creality ES",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "Características principales Impresión 3D fiable para todos los makers Impresión fluida y estable: Resultados consistentes para el uso diario. Montaje sencillo: Configuración rápida",
+        "description": "⚠️ Aviso Importante：La versión 2025 de la impresora K1C ya no es compatible con el kit de actualización multicolor para la serie K1 ni con el módulo CFS antiguo.Si desea pasar a la",
         "category": "Industrial & Scientific"
       },
       {
@@ -13048,27 +13058,27 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Piezas de Repuesto para K2 Plus - Ventilador axial",
+        "title": "Piezas de Repuesto para Serie K2 - Ventilador Axial (Serie K2)",
+        "brand": "Creality MX",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "Piezas de Repuesto para Serie K2 - Ventilador Axial (Serie K2)",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "Buffer de Filamento",
         "brand": "Creality ES",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Piezas de Repuesto para K2 Plus - Ventilador axial",
+        "description": "Buffer de Filamento",
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Buffer Kit for CFS",
-        "brand": "Creality CA",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "Buffer Kit for CFS",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "Interface Créator Knomi Hi – Affichage Visuel & Contrôles Personnalisés",
+        "title": "Knomi Hi Creator Interface – Visual Display & Custom Controls",
         "brand": "Creality FR",
         "advertiser": "Creality",
         "productType": "",
@@ -13078,13 +13088,13 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "K2 Plus/K2 Pro Ersatzteile - CFS 485 Kabel-45cm",
-        "brand": "Creality DE",
+        "title": "Creality 485 Cable for CFS - 45cm",
+        "brand": "Creality AU",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Bitte besuchen Sie die Creality-Wiki für spezifische Installationsschritte. Bei Zweifeln kontaktieren Sie bitte den Kundenservice: store.de@creality.com",
+        "description": "Creality 485 Cable for CFS - 45cm",
         "category": "Industrial & Scientific"
       },
       {
@@ -13098,33 +13108,23 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "HALOT-MAGE S 14K Impresora 3D de Resina",
-        "brand": "Creality ES",
+        "title": "Halot-Mage S 14K Imprimante 3D à Résine",
+        "brand": "Creality FR",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Impresionante Pantalla LCD de 14K Fuente de Luz Integral 3.0 Amplio Volumen de Construcción Modo Ultrarrápido “DYNAX”: 3-4 veces más rápido Purificador de aire inteligente",
+        "description": "Un écran 14K époustouflant, tout à fait exquis Vitesse de 3 à 4 fois plus rapide Fidélité de niveau professionnel, source lumineuse intégrale 3.0 Expérience d'impression intelligen",
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Piezas de Repuesto para Serie K2 - Tapa Frontal del Extrusor (K2 Pro/K2 Plus)",
+        "title": "Creality Ender-3 V3 Neo Combo Impresora 3D - Ender-3 V3 Neo Combo",
         "brand": "Creality MX",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Piezas de Repuesto para Serie K2 - Tapa Frontal del Extrusor (K2 Pro/K2 Plus)",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "Creality HALOT X1 MAX 16K Impresora 3D de resina gran formato",
-        "brand": "Creality ES",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "La Creality HALOT-X1 Max es una impresora 3D de resina de gran formato, diseñada para imprimir con gran nivel de detalle y producir de forma eficiente. Combina una resolución 16K, ",
+        "description": "Imprime rápido y con estabilidad. El extrusor Sprite 2 y la compensación de vibraciones ayudan a lograr impresiones 3D más uniformes. Imprime hasta en 4 colores con el Combo. El CF",
         "category": "Industrial & Scientific"
       },
       {
@@ -13139,82 +13139,102 @@
       },
       {
         "title": "Portable Electronic Keyboard Kit",
-        "brand": "Creality UK",
+        "brand": "Creality CA",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Non-printed parts of Portable Electronic Keyboard Kit Includes all essential parts to avoid mismatches",
+        "description": "The Electronic Keyboard contains non-3D printed parts. You will need to print the frame and assemble by yourself. To download the model file and get more information, please visit ",
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Enceinte multifonctionnelle pour imprimante 3D - Petite : 48 × 60 × 72 cm",
-        "brand": "Creality FR",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "Points forts Isolation thermique pour maintenir une température d’impression stable Conception ignifuge pour une utilisation plus sûre Protection contre l’eau et la poussière pour ",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "Piezas de Repuesto para CFS - Kit de pantalla",
-        "brand": "Creality ES",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "Compatibilidad: Compatible con K2 Plus y Creality Hi Comunicación fiable: Garantiza una transferencia de datos estable y eficiente entre la impresora 3D K2 Plus y el sistema de fil",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "Colección de Serie K1 - K1 SE",
-        "brand": "Creality MX",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "Colección de Serie K1 - K1 SE",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "Piezas de Repuesto para K2 Plus - Placa base secundaria",
-        "brand": "Creality ES",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "Piezas de Repuesto para K2 Plus - Placa base secundaria",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "Série SPARKX i7 Imprimante 3D - i7 Color Combo ( i7 Modèle seul + CFS Lite )",
-        "brand": "Creality FR",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "[Offres spéciales] 1. 10 % de remise avec carte cadeau 👉 En savoir plus 2. Abonnement Creality Cloud offert : 3 mois d’accès aux modèles et ressources. 👉 Cliquez ici 3. 6 % de ré",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "Cortador de Filamento Creality - Pack de 10",
-        "brand": "Creality ES",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "El corte preciso garantiza una impresión fluida Duradero y confiable Fácil mantenimiento y reemplazo",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "K2 Plus/ K2 Pro 3D-Drucker Ersatzteile - Tool Kit",
+        "title": "Ender-5 Max 3D-Drucker - Ender-5 Max",
         "brand": "Creality DE",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "K2 Plus/ K2 Pro 3D-Drucker Ersatzteile - Tool Kit",
+        "description": "Robuster Metallrahmen mit 36-Punkt-Autoleveling Branchenführende Geschwindigkeit von bis zu 700 mm/s für einen CoreXY-Drucker 400*400*400 mm Bauvolumen für größere oder mehrere Dru",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "Pièces Détachées pour CFS - Kit Écran",
+        "brand": "Creality FR",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "Pièces Détachées pour CFS - Kit Écran",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "Piezas de Repuesto para CFS - Placa Base",
+        "brand": "Creality MX",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "Piezas de Repuesto para CFS - Placa Base",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "Serie Creality SPARKX i7 Impresora 3D - i7 Nano Combo",
+        "brand": "Creality ES",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "1️⃣ 10 % de descuento con el programa de recompra – [Ver el programa]2️⃣ 5 % de descuento con tarjeta de regalo – [Más información]3️⃣ 6 % de descuento para estudiantes – [Verifica",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "3Dプリンター用反り防止・密着サポートアクセサリー - 3Dプリンター用ビルドプレート接着剤",
+        "brand": "Creality JP",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "3Dプリンター用反り防止・密着サポートアクセサリーセット スティックのり・熱伝導グリス・潤滑グリスを1セットにした便利なメンテナンスキット。造形品質の向上と日常メンテナンスに最適。 Creality 熱伝導グリス 高い熱伝導性で効率的な放熱を実現。 絶縁性・非腐食性で安全に使用可能。 環境に配慮した無毒設計で、幅広い温度環境に対応。 Creality 潤滑グ",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "K2 Plus 用ローワーコンピュータマザーボード",
+        "brand": "Creality JP",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "Lower computer Mainboard",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "Pièces Détachées pour K2/K2 PRO/K2 PLUS - Racleur de Buse K2 Plus",
+        "brand": "Creality FR",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "Retrouvez les pièces détachées compatibles avec les imprimantes 3D de la série K2, K2 Pro et K2 Plus. Chaque pièce est conçue pour répondre aux besoins spécifiques de votre imprima",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "Creality Filament Cutter - Pack of 10",
+        "brand": "Creality ES",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "Precise cutting ensures smooth printing Durable and reliable Easy maintenance and replacement",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "Pièces Détachées pour K2/K2 PRO/K2 PLUS - Kit d'Outils",
+        "brand": "Creality FR",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "Retrouvez les pièces détachées compatibles avec les imprimantes 3D de la série K2, K2 Pro et K2 Plus. Chaque pièce est conçue pour répondre aux besoins spécifiques de votre imprima",
         "category": "Industrial & Scientific"
       },
       {
@@ -13244,27 +13264,27 @@
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Verlängerte Herstellergarantie bis zu 24 Monate Konsistente Qualitätssicherungsstandards Individueller technischer Support Kundendienst der Website",
+        "description": "Extended manufacturer's warranty up to 24 months Consistent quality assurance standards Individual technical support Website customer service",
         "category": "Industrial & Scientific"
       },
       {
-        "title": "PioCreat Geruchsarmes Hartes Harz - 1KG - Klar",
-        "brand": "Creality DE",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "Geruchsarm · Schnelldruckend · Geringes Schwindmaß · Hohe Präzision & Härte Einsatzgebiete: Ideal für in Serie gefertigte Produkte wie Modellbau, Lehr- und Lernmittel, Spielzeugdes",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "PioCreat 16K Standard Resin 1KG - Sea Mist Gray",
+        "title": "PioCreat Low Odor Rigid Resin-1KG - Clear",
         "brand": "Creality EU",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Key Features: Ultra-High 16K Standard Resin — Extreme DetailDesigned for 16K high-definition printing, producing ultra-sharp lines and fine textures. Smooth Surface & Minimal Layer",
+        "description": "Key Feautres: Low-Odor Rigid Resin — Comfortable PrintingFormulated to minimise unpleasant smells while printing, improving workshop comfort. High Rigidity & DetailDelivers stiff, ",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "PioCreat 16K Resina Estándar 1KG - Gris Marino Suave",
+        "brand": "Creality ES",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "Rendimiento Rápido y Sin Esfuerzo La fórmula de baja viscosidad combinada con una rápida velocidad de exposición permite impresiones suaves y de alta velocidad, con liberación fáci",
         "category": "Industrial & Scientific"
       },
       {
@@ -13288,13 +13308,13 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Cable de Datos de 4,5 m para Raptor/Sermoon",
-        "brand": "Creality ES",
+        "title": "Raptor/Sermoon Series 4.5m Data Cable",
+        "brand": "Creality AU",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Características principales: Nombre del producto: Cable USB 3.0 y alimentación de 4,5 m para Raptor Tipos de conectores: USB Tipo-A, USB Tipo-C, DC hembra Longitud del cable: 4,5 m",
+        "description": "Raptor/Sermoon Series 4.5m Data Cable",
         "category": "Industrial & Scientific"
       },
       {
@@ -13314,27 +13334,17 @@
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Cable de pantalla_197,67 × 22,8 × 0,12_1 Modelos compatibles: K2 Pro / K2",
+        "description": "Screen cable_197.67 × 22.8 × 0.12_1 Compatible models: K2 Pro / K2",
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Buse en Alliage de Cuivre pour Ender-5 Max",
-        "brand": "Creality FR",
+        "title": "Kit de Bloque Calefactor Cerámico para K2 SE",
+        "brand": "Creality ES",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Points forts Alliage de cuivre haute conductivité thermique : Assure un chauffage rapide et uniforme de la buse pour une extrusion plus fluide. Haute dureté et résistance à l’usure",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "Kit de Bloc Chauffant Céramique pour K2 SE",
-        "brand": "Creality DE",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "Caractéristiques Principales Performance de Transfert Thermique Rapide — La conception du bloc chauffant en céramique améliore l'efficacité thermique pour un chauffage plus rapide ",
+        "description": "Características principales: Transferencia de calor rápida — El diseño del bloque calefactor cerámico mejora la eficiencia térmica, permitiendo un calentamiento más rápido y una ex",
         "category": "Industrial & Scientific"
       },
       {
@@ -13368,13 +13378,13 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "PioCreat Water-washable Resin 2.0 1KG - Clear",
-        "brand": "Creality UK",
+        "title": "PioCreat Résine Lavable à l’Eau 2.0 – 1 kg - Transparent",
+        "brand": "Creality FR",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Key Features: Water-Washable UV Resin — Easy Cleanup :Rinse prints directly with water — no alcohol needed, making post-processing safer and more cost-effective. Balanced Strength ",
+        "description": "Nettoyage facile et sûrLa résine lavable à l’eau PioCreat élimine le besoin d’alcool : il suffit de rincer vos impressions à l’eau pour un processus simple et écologique. Avec sa f",
         "category": "Industrial & Scientific"
       },
       {
@@ -13408,13 +13418,23 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Falcon Series Walnut Plywood Sheets - 300x300x5mm（6pcs）",
-        "brand": "Creality USA",
+        "title": "Hoja de madera contrachapada de nogal - 300*300*5mm（6pcs）",
+        "brand": "Creality ES",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "High-quality basswood plywood that does not warp or deform DIY as home decoration, children's toys, mini business, holiday decoration, educational tools, etc. Precise Size. Error o",
+        "description": "Contrachapado de tilo de alta calidad que no se curva ni se deforma Hazlo tú mismo como decoración del hogar, juguetes para niños, pequeños negocios, decoración navideña, herramien",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "K2 Plus スロート冷却ファン - K2 Plus throat cooling fan",
+        "brand": "Creality JP",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "K2 Plus スロート冷却ファン - K2 Plus throat cooling fan",
         "category": "Industrial & Scientific"
       },
       {
@@ -13428,13 +13448,13 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "光造形用高速レジン - Transparent",
-        "brand": "Creality JP",
+        "title": "Résine Rapide LCD Durcie aux UV, 1kg - Transparent",
+        "brand": "Creality FR",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "高速印刷速度、迅速な硬化、優れた流動性 堅牢なモデル、良好な柔軟性と剛性、超高速でも精度を保つ 高い印刷成功率、低収縮率と熱発散 低臭気、簡単にクリーンアップ可能 広範な互換性",
+        "description": "Impression plus rapide, durcissement rapide et excellente fluidité Taux de réussite élevé, faible retrait et faible dégagement de chaleur Faible odeur et nettoyage facile Large com",
         "category": "Industrial & Scientific"
       },
       {
@@ -13578,13 +13598,13 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "CFS-Creality Sistema de Filamento",
-        "brand": "Creality MX",
+        "title": "CFS-Creality Filament System",
+        "brand": "Creality ES",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "16 colores, aumenta tu creatividad Soporte Snap-away Activado Sensores para inteligencia avanzada En la caja: CFS, tampón de filamento, tubos de PTFE, cables 485, cable de alimenta",
+        "description": "Habilitando la impresión 3D multicolor Gestión inteligente de filamentos Almacenamiento de Filamentos a Prueba de Humedad Compratible con K2 PLUS",
         "category": "Industrial & Scientific"
       },
       {
@@ -13608,43 +13628,43 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Kit de bloc chauffant en céramique Creality Hi",
+        "title": "Kit de bloque calefactor cerámico Creality Hi",
+        "brand": "Creality ES",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "Calentamiento uniforme de 360° – Elemento calefactor cerámico integrado para un aumento rápido y homogéneo de la temperatura. Desmontaje rápido – Diseño totalmente metálico con boq",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "Revo Creality Ceramic HotEnd Kit",
+        "brand": "Creality CA",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "High quality - manufactured in Great Britain by E3D Efficient Heating and Uniform Heating All-metal Heatbreak Toolless Nozzle Change All-in-one Design Wide Compatibility Print Temp",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "Kit de Tube Téflon Série K1 – 2 m (Ø 2,5 mm)",
         "brand": "Creality FR",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Chauffage uniforme 360° – Résistance chauffante céramique intégrée pour une montée en température rapide et homogène. Démontage rapide – Design tout-en-métal avec buse et heat brea",
+        "description": "Compatible avec : K1, K1C, K1 Max, Ender-3 V3",
         "category": "Industrial & Scientific"
       },
       {
-        "title": "E3D Revo Creality Ceramic HotEnd Kit",
-        "brand": "Creality EU",
+        "title": "3Dプリンター用反り防止・密着サポートアクセサリー - 熱伝導グリス",
+        "brand": "Creality JP",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "High quality - manufactured in Great Britain by E3D Efficient Heating High Temperature Printing Easy to Install Safe and Reliable Compatible Models：Ender-3 Pro_Ender-3_Ender-3 V2_E",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "K1-Serie Teflon Tube Kit 2M",
-        "brand": "Creality DE",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "K1-Serie Teflon Tube Kit 2M",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "Thermal Grease",
-        "brand": "Creality EU",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "High thermal conductivity Non-conductive & Non-corrosive Non-toxic & Eco-friendly Excellent temperature performance",
+        "description": "3Dプリンター用反り防止・密着サポートアクセサリーセット スティックのり・熱伝導グリス・潤滑グリスを1セットにした便利なメンテナンスキット。造形品質の向上と日常メンテナンスに最適。 Creality 熱伝導グリス 高い熱伝導性で効率的な放熱を実現。 絶縁性・非腐食性で安全に使用可能。 環境に配慮した無毒設計で、幅広い温度環境に対応。 Creality 潤滑グ",
         "category": "Industrial & Scientific"
       },
       {
@@ -13654,17 +13674,17 @@
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Compacto y ligero Relación de reducción 6.25:1 Doble engranaje para una alimentación suave Sensor integrado para detección de rotura de filamento",
+        "description": "Compact and lightweight 6.25:1 reduction ratio Double gear for smooth feeding Integrated sensor for filament breakage detection",
         "category": "Industrial & Scientific"
       },
       {
-        "title": "セラミック加熱・一体型ノズル搭載のレッドスプリンクラーキット",
-        "brand": "Creality JP",
+        "title": "Bloc Chauffant Céramique pour Ender-3 V3 / V3 Plus",
+        "brand": "Creality FR",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Sprinkler head kitSprinkler Kit_Red_Integrated Nozzle_Ceramic Heating 対応機種：Ender-3 V3 / Ender-3 V3 Plus",
+        "description": "Travailler avec Ender-3 V3、Ender-3 V3 Plus",
         "category": "Industrial & Scientific"
       },
       {
@@ -13684,7 +13704,7 @@
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Bitte besuchen Sie die Creality-Wiki für spezifische Installationsschritte. Bei Zweifeln kontaktieren Sie bitte den Kundenservice: store.de@creality.com",
+        "description": "Please visit the Creality wiki for specific installation steps. If you have any doubts, please contact customer service: store.de@creality.com",
         "category": "Industrial & Scientific"
       },
       {
@@ -13748,13 +13768,13 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "PioCreat Résine Rigide à Faible Odeur – 1 kg - Blanc",
-        "brand": "Creality FR",
+        "title": "PioCreat Low Odor Rigid Resin-1KG - White",
+        "brand": "Creality EU",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Faible odeur, vitesse d’impression rapide, faible retrait, haute précision et grande dureté.Convient pour la production en série de produits tels que modèles de garage, enseignemen",
+        "description": "Key Feautres: Low-Odor Rigid Resin — Comfortable PrintingFormulated to minimise unpleasant smells while printing, improving workshop comfort. High Rigidity & DetailDelivers stiff, ",
         "category": "Industrial & Scientific"
       },
       {
@@ -13788,16 +13808,6 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "K2 Plus/ K2 Pro 3D-Drucker Ersatzteile - Strain Gauge_Leveling Sensor",
-        "brand": "Creality DE",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "K2 Plus/ K2 Pro 3D-Drucker Ersatzteile - Strain Gauge_Leveling Sensor",
-        "category": "Industrial & Scientific"
-      },
-      {
         "title": "Worry-Free Purchase - GBP165.99 / This purchase is backed by Seel’s worry-free protection.",
         "brand": "Creality UK",
         "advertiser": "Creality",
@@ -13818,13 +13828,13 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "460*346mm Honeycomb Workbench for Falcon A1",
-        "brand": "Creality CA",
+        "title": "Honeycomb Workbench for A1/A1 Pro",
+        "brand": "Creality AU",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Protecting tabletops from laser, and avoiding fire and yellowing of objects",
+        "description": "Protecting tabletops from laser，and avoiding fire and yellowing of objects Compatible Models: Creality Falcon A1/A1 Pro",
         "category": "Industrial & Scientific"
       },
       {
@@ -13838,13 +13848,13 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "CFSワークスタンド",
-        "brand": "Creality JP",
+        "title": "Creality CFS Workstand",
+        "brand": "Creality CA",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "省スペースで効率的に収納・取り出しができるCFS専用ワークスタンド。 省スペース設計：設置面積を抑え、作業環境をすっきり整理 引き出し式2段構造：スムーズに引き出せて、工具や材料へのアクセスが簡単 耐荷重15kg：しっかりとした構造で安定した使用感 金属製ダンパースライド：静かで滑らかな開閉動作 アルマイト加工仕上げ：耐久性と高級感を両立",
+        "description": "Save Space, Quick Access Dual-Layer Pull-Out Design Load Capacity up to 15Kg Metal Damping Slides Anodizing Process",
         "category": "Industrial & Scientific"
       },
       {
@@ -13889,12 +13899,12 @@
       },
       {
         "title": "K2 Pro Mainboard",
-        "brand": "Creality UK",
+        "brand": "Creality EU",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "K2 Pro Mainboard_CR3NN200401C13_32",
+        "description": "K2 Pro Mainboard_CR3NN200401C13_32 Compatible Models: K2 Pro",
         "category": "Industrial & Scientific"
       },
       {
@@ -13918,7 +13928,17 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Kit de bricolage-La Roue de la Fortune",
+        "title": "Extrudeur DXC",
+        "brand": "Creality FR",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "Extrusion stable & alimentation fluide :Engrenages hélicoïdaux pour une prise multi-points, réduisant l’usure du filament de 60 % et limitant les marques de déformation. Double eng",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "DIY kit-The Wheel of Fortune",
         "brand": "Creality FR",
         "advertiser": "Creality",
         "productType": "",
@@ -13928,43 +13948,43 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Mechanical Bionic Dolphin Kit-016",
-        "brand": "Creality CA",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "Mechanical Bionic Dolphin Kit-016",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "5W CR-Laser Falcon Engraver - Falcon 5W Upgrade Package",
-        "brand": "Creality USA",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "Limited-time Offer: Use This Code FAL05 to enjoy Extra $20 OFF! Create Artwork on Multiple Materials: wood, PVC, bamboo, acrylic,matte stainless steel, metallic painted surface, an",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "2025年 11周年記念Makerバッグ",
+        "title": "バイオニックメカドルフィンモデルキット",
         "brand": "Creality JP",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "2025年 11周年記念Makerバッグ",
+        "description": "Mechanical Bionic Dolphin Kit",
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Creality Brass Sheets Set for Laser Engraving (6pcs)",
-        "brand": "Creality AU",
+        "title": "CR-Laser Falcon Engraver 5W - Falcon 5W+Honeycomb+Type-C cable)",
+        "brand": "Creality CA",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "1. Two Brass Sheet ThicknessesIncludes two 2mm sheets and four 0.5mm sheets for different engraving and crafting needs. 2. 150 × 150mm SheetsEach brass sheet measures 150 × 150mm, ",
+        "description": "Up to 0.1 mm High Precision Quick Focusing Quick and Accurate Starting Point Location Protective to Users' Health Create Artwork on Multiple Materials",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "Produits dérivés – Édition Anniversaire 2025 Creality - Sac en toile",
+        "brand": "Creality FR",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "🎉 Célébrez l’anniversaire Creality avec une collection exclusive 2025 !✨ Stickers thématiques, casquette tendance, magnets de frigo, puzzle en acrylique et sac en toile.🛍️ Des ac",
+        "category": "Industrial & Scientific"
+      },
+      {
+        "title": "真鍮プレート",
+        "brand": "Creality JP",
+        "advertiser": "Creality",
+        "productType": "",
+        "googleProductCategory": "",
+        "sourceCategory": "Industrial & Scientific",
+        "description": "6枚入り 150x150x2mm_2pcs 150x150x0.5mm_4pcs",
         "category": "Industrial & Scientific"
       },
       {
@@ -13975,16 +13995,6 @@
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
         "description": "*CFS Lite・CFS Miniは、どちらもSPARKX i7に対応しています。 4色マルチカラー印刷対応4色・4種類のフィラメントに対応し、鮮やかで表現力豊かな3Dモデルを造形できます。 密閉設計＋湿度管理ストレージCFS Liteは密閉式チャンバーを採用し、乾燥剤収納スペースと温湿度センサーを搭載。フィラメントを乾燥した最適な状態で保管できます。CF",
-        "category": "Industrial & Scientific"
-      },
-      {
-        "title": "HP-TPU - White / 1kg",
-        "brand": "Creality CA",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "Flexibility : finished model has uniform color, elasticity flexibility, smoothness and fitness Fast Printing : farewell to insufficient extrusion, fast printing speed of 120mm/s ,3",
         "category": "Industrial & Scientific"
       },
       {
@@ -14008,16 +14018,6 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "HP-TPU - Transparent",
-        "brand": "Creality JP",
-        "advertiser": "Creality",
-        "productType": "",
-        "googleProductCategory": "",
-        "sourceCategory": "Industrial & Scientific",
-        "description": "～高速印刷可能な次世代フレキシブル素材～ ✨ 新感覚の触覚体験を実現 ・高い柔軟性 - ゴムのような弾力性で可動部品に最適・反り・変形なし - 精密な造形が可能 ⚡ 業界突破の120mm/s高速印刷 ・通常TPU比3-5倍の高速印刷 - 生産効率を大幅向上・詰まり知らずの滑らかな押出し - 安定した造形を実現 🛡️ 優れた耐久性と仕上がり ・高い耐衝撃性 ",
-        "category": "Industrial & Scientific"
-      },
-      {
         "title": "(Live Exclusive)HP-TPU - White / 1kg",
         "brand": "Creality CA",
         "advertiser": "Creality",
@@ -14028,23 +14028,23 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Creality Premium T-Shirt aus Baumwolle – Weich & Bequem - 6XL(EU 3XL) / Schwarz",
+        "title": "Creality Premium Cotton T-Shirt - Soft & Comfortable - 6XL (EU 3XL) / Black",
         "brand": "Creality DE",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "👕 Creality Jubiläums-Design T-Shirt🌿 100% weiche, atmungsaktive Baumwolle✨ Maximale Bewegungsfreiheit & Tragekomfort🔥 Vielseitiger Style: Sport, Freizeit, Reisen, Wochenende",
+        "description": "👕 Creality anniversary design T-shirt🌿 100% soft, breathable cotton✨ Maximum freedom of movement & comfort🔥 Versatile style: sports, leisure, travel, weekend",
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Creality Premium Cotton T-shirt--Soft & Comfortable - Black-4XL",
-        "brand": "Creality AU",
+        "title": "Creality Premium Cotton T-shirt--Soft & Comfortable - 4XL / Black",
+        "brand": "Creality EU",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "100% Cotton Soft and comfortable fit with easy movement Creality logo and prints Perfect for workouts, running, vacations, weekends, etc",
+        "description": "👕 Creality Birthday Theme T-Shirt🌿 100% Soft & Breathable Cotton✨ Absolute Comfort, Freedom of Movement🔥 Versatile Style: Sports, Leisure, Travel, Weekends",
         "category": "Industrial & Scientific"
       },
       {
@@ -14058,13 +14058,13 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Creality Premium Cotton T-shirt--Soft & Comfortable - XL / White",
-        "brand": "Creality EU",
+        "title": "2025年 11周年記念Tシャツ - White(XL)",
+        "brand": "Creality JP",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "👕 Creality Birthday Theme T-Shirt🌿 100% Soft & Breathable Cotton✨ Absolute Comfort, Freedom of Movement🔥 Versatile Style: Sports, Leisure, Travel, Weekends",
+        "description": "2025年 11周年記念Tシャツ - White(XL)",
         "category": "Industrial & Scientific"
       },
       {
@@ -14088,18 +14088,18 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Creality Premium Cotton T-shirt--Soft & Comfortable - XL / Black",
-        "brand": "Creality EU",
+        "title": "2025年 11周年記念Tシャツ - Black(XL)",
+        "brand": "Creality JP",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "👕 Creality Birthday Theme T-Shirt🌿 100% Soft & Breathable Cotton✨ Absolute Comfort, Freedom of Movement🔥 Versatile Style: Sports, Leisure, Travel, Weekends",
+        "description": "2025年 11周年記念Tシャツ - Black(XL)",
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Creality Premium Cotton T-shirt--Soft & Comfortable(White) - 6XL",
-        "brand": "Creality USA",
+        "title": "Creality Premium Cotton T-shirt--Soft & Comfortable - White-6XL",
+        "brand": "Creality AU",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
@@ -14158,8 +14158,8 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Creality Premium Cotton T-shirt--Soft & Comfortable - White-5XL",
-        "brand": "Creality AU",
+        "title": "Creality Premium Cotton T-shirt--Soft & Comfortable(White) - 5XL",
+        "brand": "Creality USA",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
@@ -14208,13 +14208,13 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "2025年 11周年記念Tシャツ - Black(3XL)",
+        "title": "2025 11th Anniversary T-shirt - Black(3XL)",
         "brand": "Creality JP",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "2025年 11周年記念Tシャツ - Black(3XL)",
+        "description": "2025 11th Anniversary T-shirt - Black(3XL)",
         "category": "Industrial & Scientific"
       },
       {
@@ -14238,13 +14238,13 @@
         "category": "Industrial & Scientific"
       },
       {
-        "title": "Creality T-Shirt à Manches Courtes 100% coton (blanc)",
+        "title": "Creality Short Sleeve T-Shirt 100% cotton (white)",
         "brand": "Creality FR",
         "advertiser": "Creality",
         "productType": "",
         "googleProductCategory": "",
         "sourceCategory": "Industrial & Scientific",
-        "description": "Creality T-Shirt à Manches Courtes 100% coton (blanc)",
+        "description": "Creality Short Sleeve T-Shirt 100% cotton (white)",
         "category": "Industrial & Scientific"
       }
     ]
@@ -14516,7 +14516,7 @@
     "gamingConsoles": 179,
     "fashionClothing": 159,
     "tennisShoes": 47,
-    "fashionSneakers": 291,
+    "fashionSneakers": 299,
     "sportsFootwear": 244
   },
   "productCompleteness": {
