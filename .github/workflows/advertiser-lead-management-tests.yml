@@ -1,0 +1,36 @@
+name: ZOVARO - Test advertiser lead management
+
+on:
+  pull_request:
+    branches:
+      - main
+    paths:
+      - "api/advertiser-lead.js"
+      - "api/lead-admin-events.js"
+      - "lib/cj-d1.js"
+      - "index.html"
+      - "lead-sales-dashboard.html"
+      - "privacy.html"
+      - "cloudflare/d1/schema.sql"
+      - "scripts/test-advertiser-lead-management.mjs"
+      - ".github/workflows/advertiser-lead-management-tests.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate-advertiser-leads:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Check API and D1 helper syntax
+        run: |
+          node --check api/advertiser-lead.js
+          node --check api/lead-admin-events.js
+          node --check lib/cj-d1.js
+          node --check scripts/test-advertiser-lead-management.mjs
+      - name: Verify public form, privacy notice and admin controls
+        run: node scripts/test-advertiser-lead-management.mjs

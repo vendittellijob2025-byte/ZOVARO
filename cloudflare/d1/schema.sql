@@ -77,3 +77,32 @@ CREATE TABLE IF NOT EXISTS app_records (
   uploaded_at TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS idx_app_records_uploaded_at ON app_records(uploaded_at);
+
+
+-- Private advertiser enquiries. No payment is taken at form submission.
+CREATE TABLE IF NOT EXISTS advertiser_leads (
+  id TEXT PRIMARY KEY,
+  business_name TEXT NOT NULL,
+  contact_email TEXT NOT NULL,
+  email_normalized TEXT NOT NULL,
+  country TEXT NOT NULL,
+  website TEXT,
+  category TEXT NOT NULL,
+  plan TEXT NOT NULL CHECK(plan IN ('monthly','annual')),
+  description TEXT NOT NULL,
+  consent_at TEXT NOT NULL,
+  status TEXT NOT NULL DEFAULT 'new'
+    CHECK(status IN ('new','contacted','approved','awaiting_payment','active','paused','rejected','expired')),
+  source TEXT NOT NULL DEFAULT 'website',
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL
+);
+
+CREATE INDEX IF NOT EXISTS idx_advertiser_leads_created
+  ON advertiser_leads(created_at);
+
+CREATE INDEX IF NOT EXISTS idx_advertiser_leads_status
+  ON advertiser_leads(status, created_at);
+
+CREATE INDEX IF NOT EXISTS idx_advertiser_leads_email_created
+  ON advertiser_leads(email_normalized, created_at);
