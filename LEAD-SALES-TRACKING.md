@@ -10,7 +10,7 @@ Two serverless endpoints have been added under `/api`. Vercel serves files in th
 
 - Accepts only HTTPS destinations whose exact hostname is listed in `ZOVARO_PARTNER_DOMAINS`.
 - Writes the event to the private Cloudflare D1 click ledger before redirecting.
-- If first-party analytics storage is temporarily unavailable, the affiliate redirect still proceeds; the failure is logged for diagnostics.
+- The route fails closed: if the click cannot be durably written to D1, it returns HTTP `503` and does not redirect to the affiliate. If the destination hostname is not allowlisted, it returns HTTP `403` and does not redirect.
 - Stores partner ID, referral ID, item ID, source, campaign, destination hostname and timestamp; it does not store visitor names, email addresses, phone numbers or IP addresses in the event.
 - The referral ID is an attribution reference. For CJ links, the same value is now also passed as the `SID` query parameter so it can be returned as the publisher-only `shopperId` field in CJ Commission Detail records.
 
@@ -31,9 +31,9 @@ The product modal preserves readable IDs for the current joined CJ advertisers a
 - Rexing (CJ advertiser ID `5357356`)
 - eCosmetics.com (CJ advertiser ID `5384937`)
 
-A product is routed through the recorder only when its original CJ URL is HTTPS and its hostname matches the server-side allowlist. The verified CJ tracking hosts currently include `www.dpbolvw.net`, `www.tkqlhce.com`, `www.anrdoezrs.net`, `www.jdoqocy.com`, and `www.kqzyfj.com`; the last host was confirmed in 1,289 valid CJ product links and has been added to both the frontend and server allowlists. Other valid CJ URLs continue directly to CJ rather than being blocked. The recorder stores a unique click event, appends the same referral ID as CJ's `SID` parameter to the affiliate tracking URL, and redirects to CJ. CJ's official publisher tracking examples show the `SID` parameter, and the Commission Detail API exposes the publisher-only `shopperId` field. The commission sync stores that value as the referral ID when CJ returns it. Only clicks made after this change is deployed can carry the new SID; older clicks cannot be matched retroactively. Per-referral matching is reported only when the returned `shopperId` exactly matches a ZOVARO referral ID.
+The frontend sends eligible product destinations through the recorder. The server accepts only HTTPS URLs whose hostname is in the server-side allowlist. The current CJ tracking hosts are `www.dpbolvw.net`, `www.tkqlhce.com`, `www.anrdoezrs.net`, `www.jdoqocy.com`, and `www.kqzyfj.com`. The live catalog check on 1 December 2026 found 22,097 product click URLs and all 22,097 used one of these five allowlisted hosts. An HTTPS URL on any other host is rejected with HTTP `403`; it does not bypass the recorder or redirect directly. Add a new host to both allowlists only after verifying the joined advertiser, tracking host and approved relationship. The recorder stores a unique click event, appends the same referral ID as CJ's `SID` parameter to the affiliate tracking URL, and redirects to CJ only after the D1 write succeeds. CJ's official publisher tracking examples show the `SID` parameter, and the Commission Detail API exposes the publisher-only `shopperId` field. The commission sync stores that value as the referral ID when CJ returns it. Only clicks made after this change is deployed can carry the new SID; older clicks cannot be matched retroactively. Per-referral matching is reported only when the returned `shopperId` exactly matches a ZOVARO referral ID.
 
-Products from other advertisers, networks, and direct partners continue to use their existing destination URLs and are not routed through the CJ mapping until their partner identity and tracking host are verified.
+Non-CJ products do not receive a CJ `SID`. Their destination URLs still pass through the same first-party recorder and are accepted only when their exact HTTPS hostname is configured in `ZOVARO_PARTNER_DOMAINS`. Until the partner identity, approval and tracking host are verified and allowlisted, the recorder returns HTTP `403` and does not redirect.
 
 ### 2. CJ commission reconciliation
 
@@ -111,7 +111,7 @@ Do not configure a partner until its identity, destination hostname, attribution
 
 ## Not yet complete / production blockers
 
-- CJ click recording covers the current seven joined advertisers and generates stable tracking IDs for future CJ advertisers automatically. A product is routed through ZOVARO only when its HTTPS CJ tracking hostname is allowlisted; other valid CJ links continue directly to CJ. The same unique referral ID is added as `SID` for CJ reconciliation.
+- CJ click recording is enabled for live catalog products whose HTTPS tracking hostname is in the allowlist. The 1 December 2026 catalog check confirmed that all 22,097 current product click URLs use one of the five allowlisted CJ hosts. This is a point-in-time check and must be repeated after future feed changes. Unallowlisted destinations fail closed rather than bypassing ZOVARO.
 - No dealer is yet configured to send signed conversion postbacks.
 - Cloudflare D1 now provides transactional tables and unique constraints for CJ commissions, click events and signed partner conversions. The dashboard still shows a limited recent-event sample; payout reconciliation across non-CJ networks, retention/deletion controls and the complete privacy notice remain separate work.
 - The D1 commission table is the persistent commission ledger. The dashboard's event feed is a recent sample, not a lifetime event export. Amounts must still be reconciled against each network's official report, correction status and payout statement before being treated as payable.
