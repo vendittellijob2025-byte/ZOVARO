@@ -3,9 +3,9 @@ import fs from "node:fs/promises";
 const CATALOG_PATH = "data/catalog.json";
 const SELECTED_PATH = "data/selected-product.json";
 const SELECTED_PRODUCTS_PATH = "data/selected-products.json";
-const DAILY_PRODUCT_TARGET = 18;
+const DAILY_PRODUCT_TARGET = 6;
 const PRODUCTS_PER_VIDEO = 6;
-const DAILY_SHOP_VIDEO_COUNT = 3;
+const DAILY_SHOP_VIDEO_COUNT = 1;
 
 const catalogText =
   await fs.readFile(
@@ -59,7 +59,11 @@ const allValidProducts =
       typeof product.englishTitle === "string" &&
       product.englishTitle.trim() &&
       typeof product.englishCategory === "string" &&
-      product.englishCategory.trim()
+      product.englishCategory.trim() &&
+      Number.isFinite(Number(product.price)) &&
+      Number(product.price) > 0 &&
+      String(product.currency || "").trim() &&
+      String(product.advertiserName || product.advertiser || product.advertiserId || "").trim()
     );
 
   });
@@ -203,9 +207,9 @@ const regularProducts =
 
 
 /* =========================================================
-   THREE DISTINCT PRODUCT-CATEGORY BATCHES
-   Six products per category video. Prefer unique advertisers
-   within each batch and rotate categories deterministically.
+   ONE DAILY SHOP CATEGORY VIDEO
+   Six products from one category. Prefer unique advertisers
+   and rotate away from products used in the previous 30 days.
    ========================================================= */
 
 const categoryPools = new Map();
@@ -222,7 +226,7 @@ const eligibleCategories = [...categoryPools.entries()]
 
 if (eligibleCategories.length < DAILY_SHOP_VIDEO_COUNT) {
   throw new Error(
-    "Three distinct SHOP category videos require at least three categories with six eligible products each; found " +
+    "One SHOP video requires at least one category with six eligible products; found " +
     eligibleCategories.length + " eligible categories."
   );
 }
@@ -268,7 +272,7 @@ for (const category of selectedCategories) {
 }
 
 if (selectedProducts.length !== DAILY_PRODUCT_TARGET) {
-  throw new Error("Expected exactly " + DAILY_PRODUCT_TARGET + " products across three SHOP categories.");
+  throw new Error("Expected exactly " + DAILY_PRODUCT_TARGET + " products in one SHOP category.");
 }
 /* =========================================================
    ENGLISH CONTENT
@@ -457,7 +461,7 @@ console.log(
 );
 
 console.log(
-  `Selected ${selectedData.length} products for three distinct SHOP category videos.`
+  `Selected ${selectedData.length} products for one SHOP category video.`
 );
 
 console.log(
