@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-13",
+  "updatedAt": "2026-12-01",
   "notice": "Career guides describe common duties and skills. They are not advertisements for live vacancies.",
   "categories": [
     {
@@ -1083,6 +1083,251 @@
             "Safety",
             "Work orders",
             "Public service"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Aviation & Aerospace",
+      "roles": [
+        {
+          "title": "Aircraft Maintenance Technician",
+          "summary": "Inspect, maintain and repair aircraft structures, engines or systems in line with approved maintenance procedures and aviation safety requirements.",
+          "skills": [
+            "Aircraft maintenance training or licence",
+            "Technical manuals",
+            "Inspection procedures",
+            "Aviation safety compliance"
+          ]
+        },
+        {
+          "title": "Flight Operations Coordinator",
+          "summary": "Coordinate flight schedules, crew information, ground handling and operational updates while following airline and airport procedures.",
+          "skills": [
+            "Operations coordination",
+            "Scheduling",
+            "Aviation regulations",
+            "Clear communication"
+          ]
+        },
+        {
+          "title": "Aerospace Systems Engineer",
+          "summary": "Support the design, integration and testing of aerospace systems, components and engineering documentation.",
+          "skills": [
+            "Systems engineering",
+            "CAD or simulation tools",
+            "Testing and validation",
+            "Technical documentation"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Maritime & Offshore",
+      "roles": [
+        {
+          "title": "Marine Engineer",
+          "summary": "Maintain and troubleshoot vessel propulsion, auxiliary machinery and onboard engineering systems under maritime safety procedures.",
+          "skills": [
+            "Marine engineering qualification",
+            "Engine maintenance",
+            "Fault diagnosis",
+            "Maritime safety"
+          ]
+        },
+        {
+          "title": "Offshore Operations Coordinator",
+          "summary": "Coordinate personnel, equipment, logistics and operational schedules for offshore projects while tracking safety requirements.",
+          "skills": [
+            "Offshore safety training",
+            "Logistics coordination",
+            "Scheduling",
+            "Incident reporting"
+          ]
+        },
+        {
+          "title": "Vessel Operations Specialist",
+          "summary": "Coordinate vessel schedules, port calls, cargo documentation and communication between shipping operators and port partners.",
+          "skills": [
+            "Maritime documentation",
+            "Shipping logistics",
+            "Port operations",
+            "Stakeholder communication"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Real Estate & Property",
+      "roles": [
+        {
+          "title": "Property Manager",
+          "summary": "Oversee rental properties, tenant communications, maintenance requests, inspections and lease administration in accordance with local regulations.",
+          "skills": [
+            "Property management",
+            "Lease administration",
+            "Maintenance coordination",
+            "Local tenancy rules"
+          ]
+        },
+        {
+          "title": "Leasing Consultant",
+          "summary": "Respond to rental enquiries, arrange property viewings, assess applications and guide prospective tenants through leasing procedures.",
+          "skills": [
+            "Customer service",
+            "Property marketing",
+            "Application processing",
+            "Local licensing requirements"
+          ]
+        },
+        {
+          "title": "Real Estate Research Analyst",
+          "summary": "Analyse property-market data, comparable sales and rental trends to prepare evidence-based market and investment reports.",
+          "skills": [
+            "Market research",
+            "Comparable-property analysis",
+            "Financial analysis",
+            "Report writing"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Energy & Utilities",
+      "roles": [
+        {
+          "title": "Renewable Energy Technician",
+          "summary": "Install, inspect and maintain renewable-energy equipment such as solar or wind systems while following electrical and site-safety procedures.",
+          "skills": [
+            "Electrical safety",
+            "Equipment maintenance",
+            "Technical diagnostics",
+            "Site safety"
+          ]
+        },
+        {
+          "title": "Energy Analyst",
+          "summary": "Analyse energy consumption, market information and performance data to support forecasting, efficiency and operational decisions.",
+          "skills": [
+            "Data analysis",
+            "Energy markets",
+            "Spreadsheet or BI tools",
+            "Performance reporting"
+          ]
+        },
+        {
+          "title": "Utilities Operations Engineer",
+          "summary": "Support the safe operation and improvement of electricity, water or gas infrastructure, equipment and service processes.",
+          "skills": [
+            "Engineering fundamentals",
+            "Asset management",
+            "Safety standards",
+            "Incident response"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Environment & Sustainability",
+      "roles": [
+        {
+          "title": "Environmental Consultant",
+          "summary": "Assess environmental impacts, review compliance requirements and prepare technical recommendations for projects and organisations.",
+          "skills": [
+            "Environmental science",
+            "Regulatory research",
+            "Field sampling",
+            "Technical report writing"
+          ]
+        },
+        {
+          "title": "Sustainability Analyst",
+          "summary": "Collect and analyse emissions, waste and resource-use data to support sustainability targets and ESG reporting.",
+          "skills": [
+            "ESG reporting",
+            "Data analysis",
+            "Carbon accounting",
+            "Stakeholder communication"
+          ]
+        },
+        {
+          "title": "Conservation Project Coordinator",
+          "summary": "Coordinate conservation activities, field teams, permits and community partners while tracking project milestones and outcomes.",
+          "skills": [
+            "Project coordination",
+            "Ecological monitoring",
+            "GIS basics",
+            "Community engagement"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Sports & Recreation",
+      "roles": [
+        {
+          "title": "Sports Coach",
+          "summary": "Plan and deliver training sessions, develop athlete skills and monitor progress while maintaining safeguarding and safety standards.",
+          "skills": [
+            "Coaching qualification",
+            "Sport-specific knowledge",
+            "Safeguarding",
+            "Performance feedback"
+          ]
+        },
+        {
+          "title": "Recreation Program Coordinator",
+          "summary": "Organise community sports and recreation programmes, facilities, schedules, registrations and event operations.",
+          "skills": [
+            "Programme planning",
+            "Event coordination",
+            "Facility scheduling",
+            "Participant safety"
+          ]
+        },
+        {
+          "title": "Fitness Trainer",
+          "summary": "Assess client goals and deliver safe exercise programmes, coaching and progress reviews within professional scope.",
+          "skills": [
+            "Personal-training certification",
+            "Exercise programming",
+            "First aid",
+            "Client assessment"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Travel & Tourism",
+      "roles": [
+        {
+          "title": "Travel Consultant",
+          "summary": "Help customers plan trips, compare itineraries and coordinate transport, accommodation and travel documentation.",
+          "skills": [
+            "Reservation systems",
+            "Destination knowledge",
+            "Customer service",
+            "Travel documentation"
+          ]
+        },
+        {
+          "title": "Tour Operations Coordinator",
+          "summary": "Coordinate tour itineraries, guides, transport, supplier arrangements and operational details for travel experiences.",
+          "skills": [
+            "Itinerary planning",
+            "Supplier coordination",
+            "Risk awareness",
+            "Customer communication"
+          ]
+        },
+        {
+          "title": "Hospitality Reservations Specialist",
+          "summary": "Manage accommodation reservations, availability, rates and guest requests across booking systems and service channels.",
+          "skills": [
+            "Reservation systems",
+            "Rate management",
+            "Guest service",
+            "Attention to detail"
           ]
         }
       ]

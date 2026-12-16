@@ -7,7 +7,11 @@ on:
       - main
     paths:
       - "data/career-guides.json"
+      - "data/remote-jobs.json"
       - "data/curated-jobs.json"
+      - "scripts/sync-global-remote-jobs.mjs"
+      - "scripts/validate-global-job-feed.mjs"
+      - "scripts/test-global-job-category-taxonomy.mjs"
       - "index.html"
       - "marketplace.js"
       - "job.html"
@@ -28,7 +32,12 @@ on:
     branches:
       - main
     paths:
+      - "data/career-guides.json"
+      - "data/remote-jobs.json"
       - "data/curated-jobs.json"
+      - "scripts/sync-global-remote-jobs.mjs"
+      - "scripts/validate-global-job-feed.mjs"
+      - "scripts/test-global-job-category-taxonomy.mjs"
       - "scripts/verify-curated-jobs.mjs"
       - ".github/workflows/verify-curated-jobs.yml"
 
@@ -59,12 +68,19 @@ jobs:
           node --check api/marketplace.js
           node --check scripts/verify-curated-jobs.mjs
           node --check scripts/validate-jobs-portal.mjs
+          node --check scripts/sync-global-remote-jobs.mjs
+          node --check scripts/validate-global-job-feed.mjs
+          node --check scripts/test-global-job-category-taxonomy.mjs
           node --check scripts/create-category-videos.mjs
           node --check scripts/select-product.mjs
           node --check scripts/create-tiktok-video.mjs
           node --check scripts/split-selected-products.mjs
       - name: Validate portal data and routes
         run: node scripts/validate-jobs-portal.mjs
+      - name: Validate global remote job feed categories
+        run: node scripts/validate-global-job-feed.mjs
+      - name: Test remote job category taxonomy
+        run: node scripts/test-global-job-category-taxonomy.mjs
       - name: Verify official employer sources
         run: node scripts/verify-curated-jobs.mjs
       - name: Create or update review PR for verification results
