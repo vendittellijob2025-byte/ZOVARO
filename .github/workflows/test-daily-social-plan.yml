@@ -1,0 +1,40 @@
+name: ZOVARO - Test daily social publishing plan
+
+on:
+  push:
+    branches:
+      - fix/daily-social-four-categories
+    paths:
+      - "scripts/create-category-videos.mjs"
+      - "scripts/publish-daily-buffer-videos.mjs"
+      - "scripts/test-daily-social-plan.mjs"
+      - ".github/workflows/daily-social-publishing.yml"
+      - ".github/workflows/test-daily-social-plan.yml"
+  pull_request:
+    paths:
+      - "scripts/create-category-videos.mjs"
+      - "scripts/publish-daily-buffer-videos.mjs"
+      - "scripts/test-daily-social-plan.mjs"
+      - ".github/workflows/daily-social-publishing.yml"
+      - ".github/workflows/test-daily-social-plan.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 24
+      - name: Check JavaScript syntax
+        run: |
+          node --check scripts/create-category-videos.mjs
+          node --check scripts/publish-daily-buffer-videos.mjs
+          node --check scripts/test-daily-social-plan.mjs
+      - name: Verify four-category plan and immutable Buffer queue
+        run: node scripts/test-daily-social-plan.mjs
