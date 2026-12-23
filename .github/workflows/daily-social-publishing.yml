@@ -12,6 +12,7 @@ on:
       - "scripts/split-selected-products.mjs"
       - "scripts/create-tiktok-video.mjs"
       - "scripts/publish-daily-buffer-videos.mjs"
+      - ".github/workflows/daily-social-publishing.yml"
   schedule:
     - cron: "0 11 * * *"
 
@@ -49,7 +50,7 @@ jobs:
             if [ "$i" -eq 1 ]; then OUTPUT="data/tiktok-video.mp4"; else OUTPUT="zovaro-shop-videos/tiktok-video-$i.mp4"; fi
             SELECTED_PRODUCTS_PATH=".zovaro-shop-batches/products-$i.json" VIDEO_OUTPUT_PATH="$OUTPUT" node scripts/create-tiktok-video.mjs
           done
-      - name: Generate the fixed ADVERTISERS subscription video
+      - name: Generate daily JOBS, LUXURY and ADVERTISERS videos
         run: node scripts/create-category-videos.mjs zovaro-social-videos all
       - name: Verify three distinct SHOP videos and correct advertiser prices
         run: |
@@ -74,7 +75,7 @@ jobs:
           tesseract /tmp/zovaro-monthly.png stdout 2>/dev/null | tr '[:lower:]' '[:upper:]' > /tmp/zovaro-monthly.txt
           grep -Eq '99.*YEAR|YEAR.*99' /tmp/zovaro-annual.txt
           grep -Eq '9[.,]99.*MONTH|MONTH.*9[.,]99' /tmp/zovaro-monthly.txt
-      - name: Publish exactly eight posts to Buffer
+      - name: Publish exactly twelve posts to Buffer
         env:
           BUFFER_API_TOKEN: ${{ secrets.BUFFER_API_TOKEN }}
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
