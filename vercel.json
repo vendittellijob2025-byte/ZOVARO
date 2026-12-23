@@ -4,5 +4,11 @@
       "path": "/api/tiktok-maintenance",
       "schedule": "0 3 * * *"
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/api/jobs",
+      "destination": "/api/marketplace?route=jobs"
+    }
   ]
 }
