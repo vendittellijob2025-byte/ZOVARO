@@ -15,7 +15,7 @@ const localHour = Number(new Intl.DateTimeFormat("en-GB", {
 // Daily automation runs at 06:00 Colombia: use today's slots. A manual
 // rerun after 08:00 schedules the next complete day's set instead.
 const targetDate = bogotaDate(localHour < 8 ? 0 : 1);
-const slots=["08:00","12:00","17:00","21:00"];
+const slots=["08:00","10:00","12:00","17:00","19:00","21:00"];
 const dueAtFor=(time)=>new Date(targetDate+"T"+time+":00-05:00").toISOString();
 // Keep one release and its exact video URLs per local publishing day.
 // Same-day reruns reuse the already-uploaded videos and cannot duplicate posts.
@@ -35,6 +35,13 @@ videos.push([
   "zovaro-social-videos/ZOVARO-ADVERTISERS-DAILY.mp4",
   "Promote your business worldwide on ZOVARO: US$99/year (12 months paid once) or US$9.99/month. Details: https://zovaro.vercel.app/ #ZOVARO #Advertise"
 ]);
+const categoryPackage=JSON.parse(await fs.readFile("zovaro-social-videos/captions.json","utf8"));
+for(const expected of ["ZOVARO-JOBS-DAILY.mp4","ZOVARO-LUXURY-DAILY.mp4"]){
+  const item=(categoryPackage.videos||[]).find(video=>video.file===expected);
+  const file="zovaro-social-videos/"+expected;
+  if(!item||!item.caption)throw new Error("Missing generated social caption for "+expected);
+  videos.push([expected.includes("JOBS")?"JOBS · Daily opportunities":"LUXURY · Daily discoveries",file,String(item.caption)+" "+(item.hashtags||[]).join(" ")]);
+}
 async function gh(path,options={}){const r=await fetch("https://api.github.com"+path,{...options,headers:{Accept:"application/vnd.github+json",Authorization:"Bearer "+token,"X-GitHub-Api-Version":"2022-11-28",...(options.headers||{})},signal:AbortSignal.timeout(180000)});const d=r.status===204?null:await r.json().catch(()=>null);if(!r.ok)throw new Error("GitHub "+r.status+" "+path+": "+JSON.stringify(d));return d;}
 async function gql(query,label){const r=await fetch("https://api.buffer.com",{method:"POST",headers:{"Content-Type":"application/json",Authorization:"Bearer "+bufferToken},body:JSON.stringify({query}),signal:AbortSignal.timeout(60000)});const d=await r.json().catch(()=>({}));if(!r.ok||d.errors?.length)throw new Error(label+": "+JSON.stringify(d.errors||d));return d.data;}
 for(const [,file,,url] of videos){if(url)continue;const st=await fs.stat(file).catch(()=>null);if(!st?.size)throw new Error("Required video missing: "+file);}
@@ -67,7 +74,7 @@ const media=[];
 for(let i=0;i<videos.length;i++){
   const [label,file,,existingUrl]=videos[i];
   if(existingUrl){media.push({label,url:existingUrl});continue;}
-  if(i<3){
+  if(i!==3){
     const dailyFilename="daily-"+String(i+1).padStart(2,"0")+"-"+file.split("/").pop();
     const previousAsset=(dailyAssets||[]).find(asset=>asset.name===dailyFilename);
     if(previousAsset){
@@ -159,9 +166,9 @@ const scheduled=results.filter(x=>x.status==="scheduled"||x.status==="already_sc
 console.log(JSON.stringify({
   targetDate, timezone:"America/Bogota", channels:[tt.name,ig.name],
   scheduled, failed:failures,
-  dailyCreativeRule:"three distinct SHOP product categories + same fixed ADVERTISERS creative"
+  dailyCreativeRule:"three distinct SHOP categories + fixed ADVERTISERS + daily JOBS + daily LUXURY"
 },null,2));
-if (scheduled !== 8 || results.length !== 8) {
-  console.error("INCOMPLETE DAILY SCHEDULE: expected exactly 8 confirmed Buffer posts.");
+if (scheduled !== 12 || results.length !== 12) {
+  console.error("INCOMPLETE DAILY SCHEDULE: expected exactly 12 confirmed Buffer posts.");
   process.exitCode = 1;
 }
