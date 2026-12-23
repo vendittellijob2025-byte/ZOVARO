@@ -1,6 +1,7 @@
 import crypto from "node:crypto";
 import { del, get, list, put } from "../lib/zovaro-store.js";
 import { moderationDecision, websiteDomain } from "../lib/marketplace-moderation.js";
+import jobsRoute from "../lib/jobs-route.js";
 
 const rateLimits = new Map();
 const EMAIL_RE = /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i;
@@ -290,6 +291,7 @@ export default async function handler(req,res) {
   res.setHeader("Cache-Control","no-store");
   res.setHeader("X-Content-Type-Options","nosniff");
   const url=new URL(req.url||"/","https://zovaro.vercel.app");
+  if (url.searchParams.get("route")==="jobs") return jobsRoute(req,res);
   if (req.method==="GET") {
     if (url.searchParams.get("admin")==="1") {
       try { return await handleAdminGet(req,res); }
