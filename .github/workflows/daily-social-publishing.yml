@@ -50,7 +50,7 @@ jobs:
             SELECTED_PRODUCTS_PATH=".zovaro-shop-batches/products-$i.json" VIDEO_OUTPUT_PATH="$OUTPUT" node scripts/create-tiktok-video.mjs
           done
       - name: Generate the fixed ADVERTISERS subscription video
-        run: node scripts/create-category-videos.mjs zovaro-social-videos advertiser-only
+        run: node scripts/create-category-videos.mjs zovaro-social-videos all
       - name: Verify three distinct SHOP videos and correct advertiser prices
         run: |
           set -euo pipefail
@@ -58,7 +58,9 @@ jobs:
           SHOP2=zovaro-shop-videos/tiktok-video-2.mp4
           SHOP3=zovaro-shop-videos/tiktok-video-3.mp4
           ADS=zovaro-social-videos/ZOVARO-ADVERTISERS-DAILY.mp4
-          for FILE in "$SHOP1" "$SHOP2" "$SHOP3" "$ADS"; do
+          JOBS=zovaro-social-videos/ZOVARO-JOBS-DAILY.mp4
+          LUXURY=zovaro-social-videos/ZOVARO-LUXURY-DAILY.mp4
+          for FILE in "$SHOP1" "$SHOP2" "$SHOP3" "$ADS" "$JOBS" "$LUXURY"; do
             test -s "$FILE"
             DURATION=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$FILE")
             awk -v d="$DURATION" 'BEGIN { if (d < 38 || d > 42) exit 1 }'
