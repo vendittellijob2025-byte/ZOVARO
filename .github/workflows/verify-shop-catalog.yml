@@ -46,7 +46,7 @@ jobs:
           node --check app.js
           node --check app-cj-loader.js
           node --check lib/product-category.js
-          node --check api/jobs.js
+          node --check lib/jobs-route.js
           node --check scripts/reclassify-catalog-categories.mjs
           node --check scripts/validate-product-category-rules.mjs
           node --check scripts/report-category-coverage.mjs
