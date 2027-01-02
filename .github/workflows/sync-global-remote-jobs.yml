@@ -16,6 +16,7 @@ on:
 
 permissions:
   contents: write
+  pull-requests: write
 
 concurrency:
   group: zovaro-global-jobs-sync-${{ github.ref }}
@@ -40,21 +41,23 @@ jobs:
           node --check scripts/sync-global-remote-jobs.mjs
           node --check scripts/validate-global-job-feed.mjs
           node --check marketplace.js
-          node --check api/jobs.js
       - name: Synchronize public global remote job sources
         run: node scripts/sync-global-remote-jobs.mjs
       - name: Validate source attribution, country eligibility and categories
         run: node scripts/validate-global-job-feed.mjs
-      - name: Commit refreshed job listings
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/remote-jobs.json
-          if git diff --cached --quiet; then
-            echo "No global job feed changes."
-            exit 0
-          fi
-          git commit -m "chore: refresh attributed global remote job listings"
-          git fetch origin main
-          git rebase origin/main
-          git push origin HEAD:main
+      - name: Create or update draft PR for refreshed job listings
+        uses: peter-evans/create-pull-request@v7
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          add-paths: data/remote-jobs.json
+          commit-message: "chore: refresh attributed global remote job listings"
+          branch: jobs/daily-feed-updates
+          delete-branch: false
+          title: "JOBS: review refreshed global remote listings"
+          body: |
+            Automated refresh of attributed remote job listings for human review.
+            Verify each vacancy is still open, country/timezone eligibility, source attribution,
+            canonical applicationLink and salary fields before merging.
+            This workflow creates or updates a draft PR only; it never pushes job data to main,
+            merges a PR or deploys production.
+          draft: true
